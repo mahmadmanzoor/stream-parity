@@ -1,0 +1,2 @@
+data: {"candidates": [{"content": {"parts": [{"text": "{\"title\":\"THE NAME OF THE WIND\",\"author\":{\"first_name\":\"Patrick\",\"last_name\":\"Rothfuss\"},\"rating\":7}"}],"role": "model"},"finishReason": "STOP","index": 0}],"usageMetadata": {"promptTokenCount": 11,"candidatesTokenCount": 29,"totalTokenCount": 216,"promptTokensDetails": [{"modality": "TEXT","tokenCount": 11}],"thoughtsTokenCount": 176},"modelVersion": "gemini-2.5-flash","responseId": "1JpgabD1EL3AqtsPzcGYkQw"}
+

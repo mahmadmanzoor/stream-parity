@@ -1,0 +1,1 @@
+{"max_tokens": 16000, "model": "claude-sonnet-4-0", "tools": [{"name": "get_book_info", "description": "Look up book information by ISBN.", "input_schema": {"properties": {"isbn": {"title": "Isbn", "type": "string"}}, "required": ["isbn"], "additionalProperties": false, "type": "object"}, "cache_control": {"type": "ephemeral"}}], "stream": true}

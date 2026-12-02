@@ -1,0 +1,1456 @@
+{
+ "mode": {
+  "table": {
+   "oai-chat": {
+    "text": {
+     "compared": 149
+    },
+    "reasoning": {
+     "compared": 149
+    },
+    "tool_calls": {
+     "compared": 149
+    },
+    "tool_ids": {
+     "compared": 149
+    },
+    "server_tools": {
+     "compared": 149
+    },
+    "citations": {
+     "compared": 149
+    },
+    "refusal": {
+     "compared": 149
+    },
+    "media": {
+     "compared": 149
+    },
+    "finish": {
+     "compared": 149
+    },
+    "usage": {
+     "compared": 149
+    },
+    "error": {
+     "compared": 149
+    },
+    "any": {
+     "compared": 149
+    }
+   },
+   "oai-resp": {
+    "text": {
+     "compared": 280
+    },
+    "reasoning": {
+     "compared": 280
+    },
+    "tool_calls": {
+     "compared": 280
+    },
+    "tool_ids": {
+     "compared": 280
+    },
+    "server_tools": {
+     "compared": 280
+    },
+    "citations": {
+     "compared": 280
+    },
+    "refusal": {
+     "compared": 280
+    },
+    "media": {
+     "compared": 280
+    },
+    "finish": {
+     "compared": 280
+    },
+    "usage": {
+     "compared": 280
+    },
+    "error": {
+     "compared": 280
+    },
+    "any": {
+     "compared": 280
+    }
+   },
+   "anth": {
+    "text": {
+     "compared": 639,
+     "differ": 4
+    },
+    "reasoning": {
+     "compared": 639,
+     "differ": 4
+    },
+    "tool_calls": {
+     "compared": 639,
+     "differ": 5
+    },
+    "tool_ids": {
+     "compared": 639,
+     "differ": 5
+    },
+    "server_tools": {
+     "compared": 639,
+     "differ": 4
+    },
+    "citations": {
+     "compared": 639,
+     "differ": 4
+    },
+    "refusal": {
+     "compared": 639
+    },
+    "media": {
+     "compared": 639,
+     "differ": 4
+    },
+    "finish": {
+     "compared": 639,
+     "differ": 4
+    },
+    "usage": {
+     "compared": 639,
+     "differ": 4
+    },
+    "error": {
+     "compared": 639,
+     "differ": 4
+    },
+    "any": {
+     "compared": 639,
+     "differ": 5,
+     "both_failed": 1
+    }
+   },
+   "gem": {
+    "text": {
+     "compared": 80
+    },
+    "reasoning": {
+     "compared": 80
+    },
+    "tool_calls": {
+     "compared": 80
+    },
+    "tool_ids": {
+     "compared": 80
+    },
+    "server_tools": {
+     "compared": 80
+    },
+    "citations": {
+     "compared": 80
+    },
+    "refusal": {
+     "compared": 80
+    },
+    "media": {
+     "compared": 80
+    },
+    "finish": {
+     "compared": 80
+    },
+    "usage": {
+     "compared": 80
+    },
+    "error": {
+     "compared": 80
+    },
+    "any": {
+     "compared": 80
+    }
+   }
+  },
+  "differences": [
+   {
+    "id": "anth-langchain-01fa2baceb",
+    "api": "anth",
+    "field": "text",
+    "first": "null",
+    "second": "\"The grass is green and the sky is blue.\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-langchain-01fa2baceb",
+    "api": "anth",
+    "field": "reasoning",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-langchain-01fa2baceb",
+    "api": "anth",
+    "field": "tool_calls",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-langchain-01fa2baceb",
+    "api": "anth",
+    "field": "tool_ids",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-langchain-01fa2baceb",
+    "api": "anth",
+    "field": "server_tools",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-langchain-01fa2baceb",
+    "api": "anth",
+    "field": "citations",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-langchain-01fa2baceb",
+    "api": "anth",
+    "field": "media",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-langchain-01fa2baceb",
+    "api": "anth",
+    "field": "finish",
+    "first": "null",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-langchain-01fa2baceb",
+    "api": "anth",
+    "field": "usage",
+    "first": "null",
+    "second": "{\"input\": 566, \"output\": 46, \"total\": 612, \"cache_read\": 0, \"cache_write\": 0, \"reasoning\": null}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-langchain-01fa2baceb",
+    "api": "anth",
+    "field": "error",
+    "first": "\"AI_APICallError\"",
+    "second": "\"AI_TypeValidationError\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-12bc188eff",
+    "api": "anth",
+    "field": "text",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-12bc188eff",
+    "api": "anth",
+    "field": "reasoning",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-12bc188eff",
+    "api": "anth",
+    "field": "tool_calls",
+    "first": "null",
+    "second": "[[\"send_email\", {\"to\": \"ops\", \"body\": \"Stock count update: SKU A1 currently has 14 units in stock.\"}]]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-12bc188eff",
+    "api": "anth",
+    "field": "tool_ids",
+    "first": "null",
+    "second": "[\"toolu_01GrGvJBY5CZ8EAkm5pwab19\"]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-12bc188eff",
+    "api": "anth",
+    "field": "server_tools",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-12bc188eff",
+    "api": "anth",
+    "field": "citations",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-12bc188eff",
+    "api": "anth",
+    "field": "media",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-12bc188eff",
+    "api": "anth",
+    "field": "finish",
+    "first": "null",
+    "second": "\"tool-calls\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-12bc188eff",
+    "api": "anth",
+    "field": "usage",
+    "first": "null",
+    "second": "{\"input\": 1409, \"output\": 91, \"total\": 1500, \"cache_read\": 0, \"cache_write\": 0, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-12bc188eff",
+    "api": "anth",
+    "field": "error",
+    "first": "\"Error\"",
+    "second": "null",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-3b92f9fbd1",
+    "api": "anth",
+    "field": "text",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-3b92f9fbd1",
+    "api": "anth",
+    "field": "reasoning",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-3b92f9fbd1",
+    "api": "anth",
+    "field": "tool_calls",
+    "first": "null",
+    "second": "[[\"send_email\", {\"to\": \"ops\", \"body\": \"Hi Ops,\\n\\nThe current stock count for SKU A1 is 14 units.\\n\\nRegards\"}]]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-3b92f9fbd1",
+    "api": "anth",
+    "field": "tool_ids",
+    "first": "null",
+    "second": "[\"toolu_01DoxrMAWsnytj1nkb7QasDd\"]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-3b92f9fbd1",
+    "api": "anth",
+    "field": "server_tools",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-3b92f9fbd1",
+    "api": "anth",
+    "field": "citations",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-3b92f9fbd1",
+    "api": "anth",
+    "field": "media",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-3b92f9fbd1",
+    "api": "anth",
+    "field": "finish",
+    "first": "null",
+    "second": "\"tool-calls\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-3b92f9fbd1",
+    "api": "anth",
+    "field": "usage",
+    "first": "null",
+    "second": "{\"input\": 1387, \"output\": 133, \"total\": 1520, \"cache_read\": 0, \"cache_write\": 0, \"reasoning\": 34}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-3b92f9fbd1",
+    "api": "anth",
+    "field": "error",
+    "first": "\"Error\"",
+    "second": "null",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-966e12cadc",
+    "api": "anth",
+    "field": "text",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-966e12cadc",
+    "api": "anth",
+    "field": "reasoning",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-966e12cadc",
+    "api": "anth",
+    "field": "tool_calls",
+    "first": "null",
+    "second": "[[\"pay_rent\", {}]]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-966e12cadc",
+    "api": "anth",
+    "field": "tool_ids",
+    "first": "null",
+    "second": "[\"toolu_01UVQYMAuTSS4F8JSwmWMkSR\"]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-966e12cadc",
+    "api": "anth",
+    "field": "server_tools",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-966e12cadc",
+    "api": "anth",
+    "field": "citations",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-966e12cadc",
+    "api": "anth",
+    "field": "media",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-966e12cadc",
+    "api": "anth",
+    "field": "finish",
+    "first": "null",
+    "second": "\"tool-calls\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-966e12cadc",
+    "api": "anth",
+    "field": "usage",
+    "first": "null",
+    "second": "{\"input\": 1020, \"output\": 28, \"total\": 1048, \"cache_read\": 0, \"cache_write\": 0, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-966e12cadc",
+    "api": "anth",
+    "field": "error",
+    "first": "\"Error\"",
+    "second": "null",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-a9aa1fbe74",
+    "api": "anth",
+    "field": "tool_calls",
+    "first": "[[\"final_result\", {}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-a9aa1fbe74",
+    "api": "anth",
+    "field": "tool_ids",
+    "first": "[\"toolu_01J9EatHVGP7grn1KJrVj9uT\"]",
+    "second": "[]",
+    "random_on_one_side": false
+   }
+  ]
+ },
+ "whole": {
+  "table": {
+   "oai-chat": {
+    "text": {
+     "compared": 149
+    },
+    "reasoning": {
+     "compared": 149
+    },
+    "tool_calls": {
+     "compared": 149
+    },
+    "tool_ids": {
+     "compared": 149
+    },
+    "server_tools": {
+     "compared": 149
+    },
+    "citations": {
+     "compared": 149
+    },
+    "refusal": {
+     "compared": 149
+    },
+    "media": {
+     "compared": 149
+    },
+    "finish": {
+     "compared": 149
+    },
+    "usage": {
+     "compared": 149
+    },
+    "error": {
+     "compared": 149
+    },
+    "any": {
+     "compared": 149
+    }
+   },
+   "oai-resp": {
+    "text": {
+     "compared": 286
+    },
+    "reasoning": {
+     "compared": 286
+    },
+    "tool_calls": {
+     "compared": 286
+    },
+    "tool_ids": {
+     "compared": 286
+    },
+    "server_tools": {
+     "compared": 286
+    },
+    "citations": {
+     "compared": 286
+    },
+    "refusal": {
+     "compared": 286
+    },
+    "media": {
+     "compared": 286
+    },
+    "finish": {
+     "compared": 286
+    },
+    "usage": {
+     "compared": 286
+    },
+    "error": {
+     "compared": 286
+    },
+    "any": {
+     "compared": 286
+    }
+   },
+   "anth": {
+    "text": {
+     "compared": 639
+    },
+    "reasoning": {
+     "compared": 639
+    },
+    "tool_calls": {
+     "compared": 639
+    },
+    "tool_ids": {
+     "compared": 639
+    },
+    "server_tools": {
+     "compared": 639
+    },
+    "citations": {
+     "compared": 639
+    },
+    "refusal": {
+     "compared": 639
+    },
+    "media": {
+     "compared": 639
+    },
+    "finish": {
+     "compared": 639
+    },
+    "usage": {
+     "compared": 639
+    },
+    "error": {
+     "compared": 639
+    },
+    "any": {
+     "compared": 639,
+     "both_failed": 1
+    }
+   },
+   "gem": {
+    "text": {
+     "compared": 83
+    },
+    "reasoning": {
+     "compared": 83
+    },
+    "tool_calls": {
+     "compared": 83
+    },
+    "tool_ids": {
+     "compared": 83
+    },
+    "server_tools": {
+     "compared": 83
+    },
+    "citations": {
+     "compared": 83
+    },
+    "refusal": {
+     "compared": 83
+    },
+    "media": {
+     "compared": 83
+    },
+    "finish": {
+     "compared": 83
+    },
+    "usage": {
+     "compared": 83
+    },
+    "error": {
+     "compared": 83
+    },
+    "any": {
+     "compared": 83
+    }
+   }
+  },
+  "differences": []
+ },
+ "bytes": {
+  "table": {
+   "oai-chat": {
+    "text": {
+     "compared": 149
+    },
+    "reasoning": {
+     "compared": 149
+    },
+    "tool_calls": {
+     "compared": 149
+    },
+    "tool_ids": {
+     "compared": 149
+    },
+    "server_tools": {
+     "compared": 149
+    },
+    "citations": {
+     "compared": 149
+    },
+    "refusal": {
+     "compared": 149
+    },
+    "media": {
+     "compared": 149
+    },
+    "finish": {
+     "compared": 149
+    },
+    "usage": {
+     "compared": 149
+    },
+    "error": {
+     "compared": 149
+    },
+    "any": {
+     "compared": 149
+    }
+   },
+   "oai-resp": {
+    "text": {
+     "compared": 286
+    },
+    "reasoning": {
+     "compared": 286
+    },
+    "tool_calls": {
+     "compared": 286
+    },
+    "tool_ids": {
+     "compared": 286
+    },
+    "server_tools": {
+     "compared": 286
+    },
+    "citations": {
+     "compared": 286
+    },
+    "refusal": {
+     "compared": 286
+    },
+    "media": {
+     "compared": 286
+    },
+    "finish": {
+     "compared": 286
+    },
+    "usage": {
+     "compared": 286
+    },
+    "error": {
+     "compared": 286
+    },
+    "any": {
+     "compared": 286
+    }
+   },
+   "anth": {
+    "text": {
+     "compared": 639
+    },
+    "reasoning": {
+     "compared": 639
+    },
+    "tool_calls": {
+     "compared": 639
+    },
+    "tool_ids": {
+     "compared": 639
+    },
+    "server_tools": {
+     "compared": 639
+    },
+    "citations": {
+     "compared": 639
+    },
+    "refusal": {
+     "compared": 639
+    },
+    "media": {
+     "compared": 639
+    },
+    "finish": {
+     "compared": 639
+    },
+    "usage": {
+     "compared": 639
+    },
+    "error": {
+     "compared": 639
+    },
+    "any": {
+     "compared": 639,
+     "both_failed": 1
+    }
+   },
+   "gem": {
+    "text": {
+     "compared": 83
+    },
+    "reasoning": {
+     "compared": 83
+    },
+    "tool_calls": {
+     "compared": 83
+    },
+    "tool_ids": {
+     "compared": 83
+    },
+    "server_tools": {
+     "compared": 83
+    },
+    "citations": {
+     "compared": 83
+    },
+    "refusal": {
+     "compared": 83
+    },
+    "media": {
+     "compared": 83
+    },
+    "finish": {
+     "compared": 83
+    },
+    "usage": {
+     "compared": 83
+    },
+    "error": {
+     "compared": 83
+    },
+    "any": {
+     "compared": 83
+    }
+   }
+  },
+  "differences": []
+ },
+ "utf8": {
+  "table": {
+   "oai-chat": {
+    "text": {
+     "compared": 149
+    },
+    "reasoning": {
+     "compared": 149
+    },
+    "tool_calls": {
+     "compared": 149
+    },
+    "tool_ids": {
+     "compared": 149
+    },
+    "server_tools": {
+     "compared": 149
+    },
+    "citations": {
+     "compared": 149
+    },
+    "refusal": {
+     "compared": 149
+    },
+    "media": {
+     "compared": 149
+    },
+    "finish": {
+     "compared": 149
+    },
+    "usage": {
+     "compared": 149
+    },
+    "error": {
+     "compared": 149
+    },
+    "any": {
+     "compared": 149
+    }
+   },
+   "oai-resp": {
+    "text": {
+     "compared": 286
+    },
+    "reasoning": {
+     "compared": 286
+    },
+    "tool_calls": {
+     "compared": 286
+    },
+    "tool_ids": {
+     "compared": 286
+    },
+    "server_tools": {
+     "compared": 286
+    },
+    "citations": {
+     "compared": 286
+    },
+    "refusal": {
+     "compared": 286
+    },
+    "media": {
+     "compared": 286
+    },
+    "finish": {
+     "compared": 286
+    },
+    "usage": {
+     "compared": 286
+    },
+    "error": {
+     "compared": 286
+    },
+    "any": {
+     "compared": 286
+    }
+   },
+   "anth": {
+    "text": {
+     "compared": 639
+    },
+    "reasoning": {
+     "compared": 639
+    },
+    "tool_calls": {
+     "compared": 639
+    },
+    "tool_ids": {
+     "compared": 639
+    },
+    "server_tools": {
+     "compared": 639
+    },
+    "citations": {
+     "compared": 639
+    },
+    "refusal": {
+     "compared": 639
+    },
+    "media": {
+     "compared": 639
+    },
+    "finish": {
+     "compared": 639
+    },
+    "usage": {
+     "compared": 639
+    },
+    "error": {
+     "compared": 639
+    },
+    "any": {
+     "compared": 639,
+     "both_failed": 1
+    }
+   },
+   "gem": {
+    "text": {
+     "compared": 83
+    },
+    "reasoning": {
+     "compared": 83
+    },
+    "tool_calls": {
+     "compared": 83
+    },
+    "tool_ids": {
+     "compared": 83
+    },
+    "server_tools": {
+     "compared": 83
+    },
+    "citations": {
+     "compared": 83
+    },
+    "refusal": {
+     "compared": 83
+    },
+    "media": {
+     "compared": 83
+    },
+    "finish": {
+     "compared": 83
+    },
+    "usage": {
+     "compared": 83
+    },
+    "error": {
+     "compared": 83
+    },
+    "any": {
+     "compared": 83
+    }
+   }
+  },
+  "differences": []
+ },
+ "crlf": {
+  "table": {
+   "oai-chat": {
+    "text": {
+     "compared": 149
+    },
+    "reasoning": {
+     "compared": 149
+    },
+    "tool_calls": {
+     "compared": 149
+    },
+    "tool_ids": {
+     "compared": 149
+    },
+    "server_tools": {
+     "compared": 149
+    },
+    "citations": {
+     "compared": 149
+    },
+    "refusal": {
+     "compared": 149
+    },
+    "media": {
+     "compared": 149
+    },
+    "finish": {
+     "compared": 149
+    },
+    "usage": {
+     "compared": 149
+    },
+    "error": {
+     "compared": 149
+    },
+    "any": {
+     "compared": 149
+    }
+   },
+   "oai-resp": {
+    "text": {
+     "compared": 286
+    },
+    "reasoning": {
+     "compared": 286
+    },
+    "tool_calls": {
+     "compared": 286
+    },
+    "tool_ids": {
+     "compared": 286
+    },
+    "server_tools": {
+     "compared": 286
+    },
+    "citations": {
+     "compared": 286
+    },
+    "refusal": {
+     "compared": 286
+    },
+    "media": {
+     "compared": 286
+    },
+    "finish": {
+     "compared": 286
+    },
+    "usage": {
+     "compared": 286
+    },
+    "error": {
+     "compared": 286
+    },
+    "any": {
+     "compared": 286
+    }
+   },
+   "anth": {
+    "text": {
+     "compared": 639
+    },
+    "reasoning": {
+     "compared": 639
+    },
+    "tool_calls": {
+     "compared": 639
+    },
+    "tool_ids": {
+     "compared": 639
+    },
+    "server_tools": {
+     "compared": 639
+    },
+    "citations": {
+     "compared": 639
+    },
+    "refusal": {
+     "compared": 639
+    },
+    "media": {
+     "compared": 639
+    },
+    "finish": {
+     "compared": 639
+    },
+    "usage": {
+     "compared": 639
+    },
+    "error": {
+     "compared": 639
+    },
+    "any": {
+     "compared": 639,
+     "both_failed": 1
+    }
+   },
+   "gem": {
+    "text": {
+     "compared": 83
+    },
+    "reasoning": {
+     "compared": 83
+    },
+    "tool_calls": {
+     "compared": 83
+    },
+    "tool_ids": {
+     "compared": 83
+    },
+    "server_tools": {
+     "compared": 83
+    },
+    "citations": {
+     "compared": 83
+    },
+    "refusal": {
+     "compared": 83
+    },
+    "media": {
+     "compared": 83
+    },
+    "finish": {
+     "compared": 83
+    },
+    "usage": {
+     "compared": 83
+    },
+    "error": {
+     "compared": 83
+    },
+    "any": {
+     "compared": 83
+    }
+   }
+  },
+  "differences": []
+ },
+ "comment": {
+  "table": {
+   "oai-chat": {
+    "text": {
+     "compared": 149
+    },
+    "reasoning": {
+     "compared": 149
+    },
+    "tool_calls": {
+     "compared": 149
+    },
+    "tool_ids": {
+     "compared": 149
+    },
+    "server_tools": {
+     "compared": 149
+    },
+    "citations": {
+     "compared": 149
+    },
+    "refusal": {
+     "compared": 149
+    },
+    "media": {
+     "compared": 149
+    },
+    "finish": {
+     "compared": 149
+    },
+    "usage": {
+     "compared": 149
+    },
+    "error": {
+     "compared": 149
+    },
+    "any": {
+     "compared": 149
+    }
+   },
+   "oai-resp": {
+    "text": {
+     "compared": 286
+    },
+    "reasoning": {
+     "compared": 286
+    },
+    "tool_calls": {
+     "compared": 286
+    },
+    "tool_ids": {
+     "compared": 286
+    },
+    "server_tools": {
+     "compared": 286
+    },
+    "citations": {
+     "compared": 286
+    },
+    "refusal": {
+     "compared": 286
+    },
+    "media": {
+     "compared": 286
+    },
+    "finish": {
+     "compared": 286
+    },
+    "usage": {
+     "compared": 286
+    },
+    "error": {
+     "compared": 286
+    },
+    "any": {
+     "compared": 286
+    }
+   },
+   "anth": {
+    "text": {
+     "compared": 639
+    },
+    "reasoning": {
+     "compared": 639
+    },
+    "tool_calls": {
+     "compared": 639
+    },
+    "tool_ids": {
+     "compared": 639
+    },
+    "server_tools": {
+     "compared": 639
+    },
+    "citations": {
+     "compared": 639
+    },
+    "refusal": {
+     "compared": 639
+    },
+    "media": {
+     "compared": 639
+    },
+    "finish": {
+     "compared": 639
+    },
+    "usage": {
+     "compared": 639
+    },
+    "error": {
+     "compared": 639
+    },
+    "any": {
+     "compared": 639,
+     "both_failed": 1
+    }
+   },
+   "gem": {
+    "text": {
+     "compared": 83
+    },
+    "reasoning": {
+     "compared": 83
+    },
+    "tool_calls": {
+     "compared": 83
+    },
+    "tool_ids": {
+     "compared": 83
+    },
+    "server_tools": {
+     "compared": 83
+    },
+    "citations": {
+     "compared": 83
+    },
+    "refusal": {
+     "compared": 83
+    },
+    "media": {
+     "compared": 83
+    },
+    "finish": {
+     "compared": 83
+    },
+    "usage": {
+     "compared": 83
+    },
+    "error": {
+     "compared": 83
+    },
+    "any": {
+     "compared": 83
+    }
+   }
+  },
+  "differences": []
+ },
+ "nospace": {
+  "table": {
+   "oai-chat": {
+    "text": {
+     "compared": 149
+    },
+    "reasoning": {
+     "compared": 149
+    },
+    "tool_calls": {
+     "compared": 149
+    },
+    "tool_ids": {
+     "compared": 149
+    },
+    "server_tools": {
+     "compared": 149
+    },
+    "citations": {
+     "compared": 149
+    },
+    "refusal": {
+     "compared": 149
+    },
+    "media": {
+     "compared": 149
+    },
+    "finish": {
+     "compared": 149
+    },
+    "usage": {
+     "compared": 149
+    },
+    "error": {
+     "compared": 149
+    },
+    "any": {
+     "compared": 149
+    }
+   },
+   "oai-resp": {
+    "text": {
+     "compared": 286
+    },
+    "reasoning": {
+     "compared": 286
+    },
+    "tool_calls": {
+     "compared": 286
+    },
+    "tool_ids": {
+     "compared": 286
+    },
+    "server_tools": {
+     "compared": 286
+    },
+    "citations": {
+     "compared": 286
+    },
+    "refusal": {
+     "compared": 286
+    },
+    "media": {
+     "compared": 286
+    },
+    "finish": {
+     "compared": 286
+    },
+    "usage": {
+     "compared": 286
+    },
+    "error": {
+     "compared": 286
+    },
+    "any": {
+     "compared": 286
+    }
+   },
+   "anth": {
+    "text": {
+     "compared": 639
+    },
+    "reasoning": {
+     "compared": 639
+    },
+    "tool_calls": {
+     "compared": 639
+    },
+    "tool_ids": {
+     "compared": 639
+    },
+    "server_tools": {
+     "compared": 639
+    },
+    "citations": {
+     "compared": 639
+    },
+    "refusal": {
+     "compared": 639
+    },
+    "media": {
+     "compared": 639
+    },
+    "finish": {
+     "compared": 639
+    },
+    "usage": {
+     "compared": 639
+    },
+    "error": {
+     "compared": 639
+    },
+    "any": {
+     "compared": 639,
+     "both_failed": 1
+    }
+   },
+   "gem": {
+    "text": {
+     "compared": 83
+    },
+    "reasoning": {
+     "compared": 83
+    },
+    "tool_calls": {
+     "compared": 83
+    },
+    "tool_ids": {
+     "compared": 83
+    },
+    "server_tools": {
+     "compared": 83
+    },
+    "citations": {
+     "compared": 83
+    },
+    "refusal": {
+     "compared": 83
+    },
+    "media": {
+     "compared": 83
+    },
+    "finish": {
+     "compared": 83
+    },
+    "usage": {
+     "compared": 83
+    },
+    "error": {
+     "compared": 83
+    },
+    "any": {
+     "compared": 83
+    }
+   }
+  },
+  "differences": []
+ }
+}

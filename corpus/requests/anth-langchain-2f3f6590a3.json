@@ -1,0 +1,1 @@
+{"max_tokens": 64000, "model": "claude-sonnet-4-5-20250929", "mcp_servers": [{"type": "url", "url": "https://mcp.deepwiki.com/mcp", "name": "deepwiki", "authorization_token": "PLACEHOLDER"}], "stream": true, "tools": [{"type": "mcp_toolset", "mcp_server_name": "deepwiki"}]}

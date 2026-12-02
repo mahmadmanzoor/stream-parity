@@ -1,0 +1,1 @@
+{"id": "msg_3196a1cc08de4d76b85b8f5777c0d42b", "content": [{"text": "pong", "type": "text"}], "model": "claude-opus-4-5-20251101", "role": "assistant", "stop_details": null, "stop_reason": "end_turn", "stop_sequence": null, "type": "message", "usage": {"input_tokens": 61, "output_tokens": 2}}

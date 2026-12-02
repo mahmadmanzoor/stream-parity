@@ -1,0 +1,69 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-opus-5-5","id":"msg_011CgHxw5Yfeq2hANvTAe5Kv","type":"message","role":"assistant","content":[],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":1055,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"output_tokens":4,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null} }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"thinking","thinking":"","signature":""}          }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":""}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"signature_delta","signature":"CAQS+wQKEAgTGAI4AUIIdGhpbmtpbmcSDH4eWLORyrNHDMfprRoMhr6WWnkWS82kho54IjANdXu9kbvYivpfmhR0eTLdmBMU3LvKzIO9Bpe2HtjroQlDUJz6Q6J6kIZQl95WTCYqmAQ7m2ph8SrGh7xlB9q1PdAxfSqhA1jhaI11PeXQvgB9pE0QN/tOm9g4RisGNs+nim1NDi46s3kwCpUNgdc/FcHyLqVKgtm9VEqOGM9ZHM7vrqrOzi0rN5dcmKa5uAhiQa6IU54Ethwp8CZS9YYy5yOgI32zonfWXgZGob3GBZS4EatMiZTHzRNAMt086fSwNDiNWNVXsLycfCqpL5XYiuvDI4+o6M5FCtI7s86+N1m39h51EnwB5M2n68JfGclyEVcs76efvsPxGzhUobec6lqDmG/P36QcclTGCLZU39uXjrcPGCuCfAAO8yKqO0SGdQE6Z371Eknt6/PVXpXB/TPqlzVN1gOCZ5/rDDYNtsXTGIIrDXXj35Nv2O2w5IkC5JSh41+561yYN02eA/WkSVTRGNB9ZWeE3HgVBFI2hIDwaVjYv5+L56sumeYc5xcySMvFpAkHBCsCWgSHLdWdw1GDcETCtDCeeKoEv2CyoSkGmYeZzeCTG6yXQaA49G5p/ZCtjQgLgGpKk536KmNg2QtO7TDZBfmBnQ+ETxOaS9rwcSlWr+QB0YXXA/vy6Ox3hA+B7Y0+w5Vz/4jFsdpUOhHTY7GNaBtXXl+m/rwH09BI7n6fOm5IGoFoWZNEIVcsoX9RgyIh2jwEtCmMLlW9FqhSXZIfoTUhCJYCDCsjHjKtxdMyeeXHoPeyEt7hJQyPiJKgFFJ774UybhgB"}   }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0}
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"text","text":""}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"I sent the"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" \""}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"starting\" status update"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" and searched for a r"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ent t"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ool at the same time."} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" The search found `"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"pay_rent`, which"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" I used to pay this month's"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" rent,"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" and it confirmed the pay"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ment went"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" through."}}
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1   }
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"end_turn","stop_sequence":null,"stop_details":null,"container":null},"usage":{"input_tokens":1055,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":66,"output_tokens_details":{"thinking_tokens":5}}            }
+
+event: message_stop
+data: {"type":"message_stop"            }
+

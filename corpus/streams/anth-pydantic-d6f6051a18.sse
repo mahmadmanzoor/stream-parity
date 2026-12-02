@@ -1,0 +1,39 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-sonnet-5-5","id":"msg_011CgNPX6tHsZyoNZUM5iFSd","type":"message","role":"assistant","content":[],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":15,"cache_creation_input_tokens":0,"cache_read_input_tokens":3578,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"output_tokens":3,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null}             }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"thinking","thinking":"","signature":""}     }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":""}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"signature_delta","signature":"CAQSrQgKEAgTGAI4AUIIdGhpbmtpbmcSDFtY5rcaiX/cmRf3WRoMmj8QWg+BX1dWlV/2IjAz3oo6kBSEf/DupPk/4NlLA15d3Dn/NwlPM2IY1iRho2ZqPKoPfTPUDEogiIF0uZoqygd9swpuhztBQP82A3WxbiG4k0A1Gtmkkd7lYkxQHoVKGQLtyP/Zp0a+FAC+uBpZq4RlurnoF52GVv74mImOv+WMAU4l1WQPUyvj14xUvER3S2/AcJu0o3wxaNRVE4HeCPn+4senLppwBYKgaLgmJfla301p6tyL9kBcQvkiPkWEgKrmN4MtsabBCiWal82u6ntza54BwjYxXTiplfNP6Ho4OnWXsgANF70aeEsn9foqmqgxFxZjJ34aHOvYFBDuVyIwQ7GKLtYJCKwqCeK+Za4+4X9nm1nDayq1HUYk+/Lbo57ejPNFCJT+SnUtcFl4FmmocEOl/peHvLHJ5smZYgDZepPB7NOhrVrB5H/ToW2ztedRIcd/HgQKlk9GZ/mn4Fc6wG6KX1PPYhccxoxRiHgRBH7XmHeRY2LpyZBdBwMvphzmchyzhogA2h5LLtqUZgpna3SuMVhSI66p1ewWR7dNGzbhby12IfAxO4PJJfvmEdy3NN9ZTEusNmRFq15/v2hhUCMIqLqe+gcc+xOhyjuFGRfDoW3IXf/OH2iyn6ozLlpx4TacH+Ql5MciQb4xar+LLHUIybbp/ShvzUK6TxyU+xScELaGUqzoC501RJROYKXst2eyMroGSZae/wvnhx1GXwhNnESs2KABT4Tl0faRPjmqr5kW7fC2lOazWvnDO8UqP6We6pJgS9F07mGqZmXT+hPYOIfDw98aIgaKmCIBboJ0CgR3A5AnMuqBqkWup0SLjKbcOuHRF1o5EW3LCQKcH0DSpweKGoBseginsdJ/skH03C1NFRetyudGgV+gxk4PCGqA2d7PvaGC2aUBKXk5FqvEzF+KgoDoXBDzk930easN9g3q5TMGRusvKxasA9FAIbZ6mgnZ9X9Yh39v65UnPhJsSmh2CKeUGUV+J7EPGWLOnJ9+dofchstyquvotxdFA7A9Yx7JDea+9wjlrR/ykeGtLbB0GH7QfscTgdgTyHliZpK56WNUp02IoNUWdX2izDqTZ6m/ncX37BqrOlRHjxCbLFupN3VXTzCJkz83yVBb6olMHuQSzcgPVY9pt1XIpsU8SCgeI9k9dpCnV81cvi6Kv+dZHxv4H5x2dYanxniAJNYu76Bt+1lKYCZ+gBQCnkNupBtR0eEcAEXFBCvFvYR3kj2zon+JoKDYVoMYlUdbAHjAyfwdTIcpfv2+I15zmrJmqDZKLccXE04D+uwSfNBljfBvdxwulVdZUIeJZ+ZcCefyxfOjlNTrlREdHvAv2Aau0zTogTUbXwo7/kVBJKQKUmlJxrboGAE="}          }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0}
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"text","text":""}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"Python"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" agent framework by Pyd"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"antic."}           }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1       }
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"end_turn","stop_sequence":null,"stop_details":null,"container":null},"usage":{"input_tokens":15,"cache_creation_input_tokens":0,"cache_read_input_tokens":3578,"output_tokens":187,"output_tokens_details":{"thinking_tokens":172}}}
+
+event: message_stop
+data: {"type":"message_stop"              }
+

@@ -1,0 +1,1 @@
+{"max_tokens": 128000, "model": "claude-opus-5-5", "stream": true, "tool_choice": {"type": "auto"}, "tools": [{"name": "style_guide", "description": "Fetch the project style guide.", "input_schema": {"type": "object", "properties": {}}}]}

@@ -1,0 +1,1 @@
+{"max_tokens": 128000, "model": "claude-sonnet-4-6", "mcp_servers": [{"type": "url", "url": "https://mcp.deepwiki.com/mcp", "name": "deepwiki"}], "temperature": 1.0, "tools": [{"type": "mcp_toolset", "mcp_server_name": "deepwiki"}], "stream": true}

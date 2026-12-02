@@ -1,0 +1,144 @@
+event: response.created
+data: {"type":"response.created","response":{"id":"resp_034b8204f19870b80069689d8466748190861645af0f0a9526","object":"response","created_at":1768463748,"status":"in_progress","background":false,"completed_at":null,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-4o-2024-08-06","output":[],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":null,"summary":null},"safety_identifier":null,"service_tier":"auto","store":true,"temperature":1.0,"text":{"format":{"type":"json_object"},"verbosity":"medium"},"tool_choice":"auto","tools":[{"type":"function","description":"Look up book information by ISBN.","name":"get_book_info","parameters":{"properties":{"isbn":{"title":"Isbn","type":"string"}},"required":["isbn"],"additionalProperties":false,"type":"object"},"strict":true}],"top_logprobs":0,"top_p":1.0,"truncation":"disabled","usage":null,"user":null,"metadata":{}},"sequence_number":0}
+
+event: response.in_progress
+data: {"type":"response.in_progress","response":{"id":"resp_034b8204f19870b80069689d8466748190861645af0f0a9526","object":"response","created_at":1768463748,"status":"in_progress","background":false,"completed_at":null,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-4o-2024-08-06","output":[],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":null,"summary":null},"safety_identifier":null,"service_tier":"auto","store":true,"temperature":1.0,"text":{"format":{"type":"json_object"},"verbosity":"medium"},"tool_choice":"auto","tools":[{"type":"function","description":"Look up book information by ISBN.","name":"get_book_info","parameters":{"properties":{"isbn":{"title":"Isbn","type":"string"}},"required":["isbn"],"additionalProperties":false,"type":"object"},"strict":true}],"top_logprobs":0,"top_p":1.0,"truncation":"disabled","usage":null,"user":null,"metadata":{}},"sequence_number":1}
+
+event: response.output_item.added
+data: {"type":"response.output_item.added","item":{"id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","type":"message","status":"in_progress","content":[],"role":"assistant"},"output_index":0,"sequence_number":2}
+
+event: response.content_part.added
+data: {"type":"response.content_part.added","content_index":0,"item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","output_index":0,"part":{"type":"output_text","annotations":[],"logprobs":[],"text":""},"sequence_number":3}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"{\n","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"eyAeg8eoTwNaLd","output_index":0,"sequence_number":4}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" ","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"e00J26BrKoX3pzQ","output_index":0,"sequence_number":5}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" \"","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"nyhoNkkTRAHKUJ","output_index":0,"sequence_number":6}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"title","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"VIFoyT6jLJd","output_index":0,"sequence_number":7}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"\":","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"agQErHagvK8roU","output_index":0,"sequence_number":8}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" \"","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"kGkCt3nT92Hsgw","output_index":0,"sequence_number":9}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"Mist","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"ThcfIfRtJDlV","output_index":0,"sequence_number":10}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"born","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"PThSVkyrxsR9","output_index":0,"sequence_number":11}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":":","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"UHdLQIRNaJbHlE9","output_index":0,"sequence_number":12}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" The","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"XMxWq16UJI2b","output_index":0,"sequence_number":13}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" Final","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"laIGqhhZlM","output_index":0,"sequence_number":14}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" Empire","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"JrVuxwlhF","output_index":0,"sequence_number":15}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"\",\n","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"uYbETIeqJsoYy","output_index":0,"sequence_number":16}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" ","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"gtfPBgex623vXpp","output_index":0,"sequence_number":17}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" \"","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"EBoIE4DAxDSZkE","output_index":0,"sequence_number":18}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"author","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"nLtvTXQlyu","output_index":0,"sequence_number":19}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"\":","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"EHGaeDerh8S3v5","output_index":0,"sequence_number":20}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" \"","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"kzqK1BHmJSHXb0","output_index":0,"sequence_number":21}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"Br","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"WVNJeMb4cdxCaw","output_index":0,"sequence_number":22}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"andon","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"inRW4t0uies","output_index":0,"sequence_number":23}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" Sand","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"ZE2VhXxAgja","output_index":0,"sequence_number":24}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"erson","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"61lDM1ti2Bs","output_index":0,"sequence_number":25}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"\",\n","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"UoNWFSOblSE29","output_index":0,"sequence_number":26}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" ","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"Ocu3C1QPPXM2Rpe","output_index":0,"sequence_number":27}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" \"","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"Fj2ZCGef35mVjZ","output_index":0,"sequence_number":28}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"pages","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"9S7XOAGQmvz","output_index":0,"sequence_number":29}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"\":","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"vPNONy5fJzYwsC","output_index":0,"sequence_number":30}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" ","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"PKXzAnhtNn6LK5d","output_index":0,"sequence_number":31}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"544","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"fnBlKPSIMKCxe","output_index":0,"sequence_number":32}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":",\n","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"yn1JcLAgTgGe5o","output_index":0,"sequence_number":33}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" ","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"AKZA0PejGXPBnkD","output_index":0,"sequence_number":34}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" \"","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"kQ6aPJtiWlCRaW","output_index":0,"sequence_number":35}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"publication","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"jS3VR","output_index":0,"sequence_number":36}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"_year","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"LUJcDeb68Ac","output_index":0,"sequence_number":37}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"\":","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"n4Oum8jeIwX7kN","output_index":0,"sequence_number":38}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" ","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"U3JLGP32gKpjN67","output_index":0,"sequence_number":39}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"200","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"jEpbjGoY0F7g2","output_index":0,"sequence_number":40}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"6","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"JbjNpnxgH1tQP6t","output_index":0,"sequence_number":41}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"\n","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"aaDx6uV0y16Rnjl","output_index":0,"sequence_number":42}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"}","item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"obfuscation":"yh94iM8bklXwnzn","output_index":0,"sequence_number":43}
+
+event: response.output_text.done
+data: {"type":"response.output_text.done","content_index":0,"item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","logprobs":[],"output_index":0,"sequence_number":44,"text":"{\n  \"title\": \"Mistborn: The Final Empire\",\n  \"author\": \"Brandon Sanderson\",\n  \"pages\": 544,\n  \"publication_year\": 2006\n}"}
+
+event: response.content_part.done
+data: {"type":"response.content_part.done","content_index":0,"item_id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","output_index":0,"part":{"type":"output_text","annotations":[],"logprobs":[],"text":"{\n  \"title\": \"Mistborn: The Final Empire\",\n  \"author\": \"Brandon Sanderson\",\n  \"pages\": 544,\n  \"publication_year\": 2006\n}"},"sequence_number":45}
+
+event: response.output_item.done
+data: {"type":"response.output_item.done","item":{"id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","type":"message","status":"completed","content":[{"type":"output_text","annotations":[],"logprobs":[],"text":"{\n  \"title\": \"Mistborn: The Final Empire\",\n  \"author\": \"Brandon Sanderson\",\n  \"pages\": 544,\n  \"publication_year\": 2006\n}"}],"role":"assistant"},"output_index":0,"sequence_number":46}
+
+event: response.completed
+data: {"type":"response.completed","response":{"id":"resp_034b8204f19870b80069689d8466748190861645af0f0a9526","object":"response","created_at":1768463748,"status":"completed","background":false,"completed_at":1768463749,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-4o-2024-08-06","output":[{"id":"msg_034b8204f19870b80069689d84ca5481908e80e8456079fef6","type":"message","status":"completed","content":[{"type":"output_text","annotations":[],"logprobs":[],"text":"{\n  \"title\": \"Mistborn: The Final Empire\",\n  \"author\": \"Brandon Sanderson\",\n  \"pages\": 544,\n  \"publication_year\": 2006\n}"}],"role":"assistant"}],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":null,"summary":null},"safety_identifier":null,"service_tier":"default","store":true,"temperature":1.0,"text":{"format":{"type":"json_object"},"verbosity":"medium"},"tool_choice":"auto","tools":[{"type":"function","description":"Look up book information by ISBN.","name":"get_book_info","parameters":{"properties":{"isbn":{"title":"Isbn","type":"string"}},"required":["isbn"],"additionalProperties":false,"type":"object"},"strict":true}],"top_logprobs":0,"top_p":1.0,"truncation":"disabled","usage":{"input_tokens":277,"input_tokens_details":{"cached_tokens":0},"output_tokens":42,"output_tokens_details":{"reasoning_tokens":0},"total_tokens":319},"user":null,"metadata":{}},"sequence_number":47}
+

@@ -1,0 +1,1 @@
+{"max_tokens": 5000, "model": "claude-3-7-sonnet-latest", "stream": true, "thinking": {"type": "enabled", "budget_tokens": 2000}}

@@ -1,0 +1,1 @@
+{"max_tokens": 1024, "model": "claude-sonnet-4-5-20250929", "context_management": {"edits": [{"type": "clear_tool_uses_20250919", "trigger": {"type": "input_tokens", "value": 10}, "clear_at_least": {"type": "input_tokens", "value": 5}}]}, "stream": true, "tools": [{"type": "web_search_20250305", "name": "web_search"}]}

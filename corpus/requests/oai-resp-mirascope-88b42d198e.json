@@ -1,0 +1,1 @@
+{"model": "gpt-4o", "stream": true, "text": {"format": {"type": "json_schema", "name": "int", "schema": {"description": "Wrapper for primitive type int", "properties": {"output": {"title": "Output", "type": "integer"}}, "required": ["output"], "title": "intOutput", "type": "object", "additionalProperties": false}, "strict": true}}}

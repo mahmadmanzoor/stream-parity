@@ -1,0 +1,1 @@
+{"generationConfig": {"responseMimeType": "application/json", "responseSchema": {"properties": {"instructions": {"title": "Instructions", "type": "STRING"}}, "required": ["instructions"], "title": "FentanylHandbook", "type": "OBJECT"}}}

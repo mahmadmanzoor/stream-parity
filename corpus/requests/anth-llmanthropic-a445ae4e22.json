@@ -1,0 +1,1 @@
+{"max_tokens": 8192, "model": "claude-haiku-4-5-20251001", "temperature": 1.0, "tools": [{"name": "pelican_name_generator", "description": "", "input_schema": {"properties": {}, "type": "object"}}], "stream": true}

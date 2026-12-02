@@ -1,0 +1,108 @@
+\section{Background}
+\label{sec:background}
+\textbf{Two ways to deliver one response.} All four wire formats we study let the caller choose. A normal request returns one JSON document. A streaming request returns the same response as server-sent events (SSE)~\cite{sse}: text arrives in small deltas, tool-call arguments arrive as fragments of a JSON string, and usage counts arrive at the end. The formats differ in how the pieces fit together. OpenAI Chat Completions sends chunks whose \texttt{delta} objects are merged field by field. Anthropic Messages sends typed events: a \texttt{message\_start} with the message shell, then start, delta and stop events for each content block, then a \texttt{message\_delta} with the stop reason and final usage. Gemini sends a sequence of chunks, each a well-formed \texttt{GenerateContentResponse} that holds part of the answer. The OpenAI Responses API sends item and delta events and closes with a \texttt{response.completed} event that carries the whole response object again.
+
+\textbf{Two code paths in every SDK.} An SDK that hides these formats has to implement each one twice: a parser for the JSON document, and a state machine that rebuilds the same result from events. The two share little code. A field added to one path and forgotten in the other gives a result that depends on a flag the developer thinks of as a display choice.
+
+\textbf{The transport is allowed to vary.} SSE is a text protocol with some freedom~\cite{sse}. Lines may end in LF, CRLF or CR. A line that starts with a colon is a comment and must be ignored; proxies and gateways use such lines as keep-alives. The space after a field's colon is optional. TCP may cut the byte stream anywhere, including inside a multi-byte UTF-8 character. None of this changes the events, so none of it should change the result.
+
+\section{Method}
+\label{sec:method}
+Figure~\ref{fig:method} shows the pipeline. We collect recorded streams, build the equivalent JSON body for each, replay both through each SDK, and compare.
+
+\begin{figure}[t]
+\centering
+\resizebox{\columnwidth}{!}{\input{fig_method}}
+\caption{The test rig. One recorded stream is served two ways. Nothing has to be known about the correct result; the two results only have to agree.}
+\label{fig:method}
+\end{figure}
+
+\subsection{Corpus}
+Open-source LLM tools keep recordings of real API traffic to test against, as HTTP cassettes or fixture files. We took every recorded streaming response for the four wire formats from the test suites of \nRepos{} projects (Table~\ref{tab:sources}), pinned by commit. A recording was kept when it was a successful (HTTP 200) stream from the provider's own public endpoint, complete, and carried a single answer. Of \nCandidates{} candidate streams, \nStreams{} distinct ones remained (Table~\ref{tab:corpus}). Left out were \nExclCodex{} recordings of the ChatGPT Codex backend, which is not the public API, \nExclDuplicate{} exact duplicates, \nExclNotApi{} files in other formats, and \nExclOther{} streams that carry more than one message or choice, an error event, function-call arguments streamed in fragments (Gemini), or a request for a follow-up call. The release lists every exclusion with its reason. \nReqRecorded{} of them came with the request that produced them. They cover \nModels{} model names.
+
+The recordings were made by other projects for their own purposes. Most are cassettes written by a recording HTTP client; the files from the Vercel AI SDK repository are fixture files, and some fixtures and cassettes were shortened or written by hand. Hand-shortened Responses fixtures are caught by a check described in Section~\ref{sec:body}. Hand-made files in the other formats are not detected automatically, and a finding that rests on one says so. Streams are stored as their sequence of events and written back with LF line endings, so the replayed baseline carries the recorded events but not necessarily the recorded bytes.
+
+\begin{table}[t]
+\caption{Where the recordings come from}
+\label{tab:sources}
+\centering\footnotesize
+\begin{tabular}{@{}lrl@{}}
+\toprule
+Repository & Streams & Form \\
+\midrule
+\tabinput{tables/sources}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\caption{The corpus by wire format, with the number of streams that contain each kind of content}
+\label{tab:corpus}
+\centering\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Wire format & Streams & Models & Text & Reas. & Tool & Server & Cit. \\
+\midrule
+\tabinput{tables/corpus}
+\bottomrule
+\end{tabular}
+\\[2pt]\raggedright Reas.: reasoning or thinking content. Tool: client-side function calls. Server: provider-executed tools such as web search or code execution. Cit.: citations or grounding.
+\end{table}
+
+\subsection{The equivalent body}
+\label{sec:body}
+For each stream we need the JSON document the provider would have sent for the same response without streaming. We do not write that conversion ourselves where the provider has already defined it.
+
+\emph{OpenAI Responses.} The terminal event of a stream contains the full response object. We use it as is.
+
+\emph{Anthropic Messages and OpenAI Chat Completions.} Both vendors ship an accumulator in their official Python SDK that folds stream events into the final message object. We run it over the stream and serialise the result. As a check we wrote a second accumulator for each format from the API reference alone and compared the two outputs. They agree on all \nAnth{} Anthropic streams and on \nChatAgree{} of \nChat{} Chat Completions streams. The \nChatReset{} disagreements exposed a defect in the official OpenAI accumulator, described in Section~\ref{sec:oracle-findings}; for those streams the body keeps the value the stream carried.
+
+\emph{Gemini.} Google ships no accumulator. We join the chunks with one rule: adjacent text parts of the same kind are concatenated, and every other field takes the value from the last chunk that has it. Results for Gemini rest on this rule.
+
+Three checks keep bad oracles out. (1) A Responses stream states most content twice, in deltas and in the terminal object. We verify that the two agree. \nRespInconsistent{} streams fail, among them the hand-shortened fixtures, and are left out of the mode relation. In \nRespOpaque{} more streams the only disagreement is ciphertext (\texttt{encrypted\_content}) that the API re-encrypts each time it sends it; these stay in. (2) \nGemAmbiguous{} Gemini streams carry grounding metadata in several chunks, so the last-value rule may not give the real body; they are left out. (3) An Anthropic stream gives the per-TTL breakdown of cache writes only in its first event while the total can change in the last. In \nAnthStale{} streams the two no longer add up, so the body omits the breakdown. After these checks \nModeEligible{} recordings enter the mode relation; all \nStreams{} enter the transport relation, which needs no body.
+
+\subsection{Replay}
+A small server answers the four endpoints from the corpus. The base URL names the recording, so each SDK sends the real model name and takes the same model-specific branches it would in production. A streaming request receives the recorded events; a non-streaming request receives the equivalent body. A URL segment selects how the stream is written to the socket.
+
+SDK parsing can depend on the request: declared tools decide how tool results are matched, and thinking settings decide how content is shaped. Each harness therefore replays the recorded request settings through the SDK's public options: client tools with their real names and schemas, provider-executed tools, thinking or reasoning settings, and the output token limit. For the \nReqInferred{} recordings without a stored request, the tools are inferred from the response. Every call sends the one-word prompt ``replay''; the original messages are not sent. Tool choice, structured-output settings, sampling parameters, beta flags, context-management settings and other request options are not replayed. Both calls on a recording get identical options, apart from the stream flag and, where the SDK has such an option, the request for streamed usage.
+
+\subsection{Two relations}
+\textbf{Mode parity.} Let $r$ be a recorded response, $s(r)$ its stream and $b(r)$ its equivalent body. For an SDK with a non-streaming call $G$ and a streaming call $S$,
+\[ G(b(r)) = S(s(r)). \]
+\textbf{Transport invariance.} Let $t$ be a rewrite of the byte stream that keeps the SSE events unchanged. Then
+\[ S(t(s(r))) = S(s(r)). \]
+We use six rewrites: the whole stream in one write (\textsf{whole}); writes cut at pseudo-random byte offsets (\textsf{bytes}); a cut inside every multi-byte UTF-8 character (\textsf{utf8}); CRLF line endings (\textsf{crlf}); a comment line before every event (\textsf{comment}); and no space after the field colon (\textsf{nospace}). The baseline writes one event per write.
+
+Both are metamorphic relations~\cite{chen1998,segura2016}: they relate two runs of the program and need no expected output, which sidesteps the oracle problem~\cite{barr2015}. A violation shows only that the two runs differ. Which side is wrong, if either, is decided by reading the code.
+
+\subsection{SDKs under test}
+We test four SDKs that normalise several providers behind one interface (Table~\ref{tab:sdks}), each through its documented public calls, with retries off. For the streaming call we use the SDK's own way of producing a final result from a stream, never our own aggregation. LiteLLM is tested through its Chat Completions interface for all four formats, which for the Responses API means its Chat-to-Responses bridge. The official OpenAI and Anthropic SDKs are not test subjects, because their accumulators define the body.
+
+\begin{table}[t]
+\caption{SDKs under test and the pair of calls compared}
+\label{tab:sdks}
+\centering\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}llll@{}}
+\toprule
+SDK & Version & Not streamed & Streamed \\
+\midrule
+Vercel AI SDK & 7.0.187 & \texttt{generateText} & \texttt{streamText} \\
+LiteLLM & 1.111.1 & \texttt{completion} & \texttt{completion(stream)} + \\
+ & & & \texttt{stream\_chunk\_builder} \\
+LangChain & core 1.8.5 & \texttt{invoke} & \texttt{stream}, chunks added \\
+Pydantic AI & 2.66.0 & \texttt{model\_request} & \texttt{model\_request\_stream} \\
+\bottomrule
+\end{tabular}
+\\[2pt]\raggedright Provider packages: \texttt{@ai-sdk/openai} 4.0.127, \texttt{@ai-sdk/anthropic} 4.0.113, \texttt{@ai-sdk/google} 4.0.130; \texttt{langchain-openai} 1.8.5, \texttt{langchain-anthropic} 1.7.13, \texttt{langchain-google-genai} 4.5.4 on \texttt{google-genai} 3.6.1. Node.js 24.21, Python 3.12.15.
+\end{table}
+
+\subsection{What is compared}
+\label{sec:core}
+The four SDKs return different objects, and each attaches metadata of its own. To compare like with like we project every result onto a \emph{core view}: the answer text; the reasoning text; client tool calls as (name, arguments), with arguments parsed when the SDK returns them as a JSON string; the tool-call ids; the names of provider-executed tool calls; the number of citations; the refusal text, where the SDK keeps it apart from the answer; the number of generated files or images; the finish reason; six token counts (input, output, total, cache read, cache write, reasoning); and the error, if the call raised or the stream reported one. A recording violates a relation when any core field differs. Differences outside the core view (provider metadata, response ids, raw content block layout) are not counted.
+
+Three controls protect the comparison. \emph{Repeat runs:} every baseline run is made twice. A core field that changes between two identical runs is generated locally at random, for example an id the SDK invents when the provider sent none. Such a field is ignored when it is random on both sides of a relation and counted as a difference when it is random on one side only, since one mode then keeps the provider's value and the other replaces it. \emph{Request audit:} the server logs each request, so we can confirm that a non-streaming call really asked for JSON and a streaming call for a stream. \emph{Both sides fail:} when the SDK raises on both sides there is no result to compare and the recording is left out.
+
+\subsection{Triage}
+Every violating recording was traced to the code path that produces the difference in the installed version of the SDK, and assigned to one cause. A cause is attributed to the SDK when both runs received the same information and the SDK turned it into different results; to a library \emph{upstream} of the SDK when the code at fault is in a dependency; to the \emph{oracle} when the body we derived is not what the provider would send; and to the \emph{harness} when our configuration produced it. SDK and upstream causes are reported as findings; the others are reported in Section~\ref{sec:threats} with counts. A second pass, run independently and instructed to refute the first, re-derived every cause from the code and the data.

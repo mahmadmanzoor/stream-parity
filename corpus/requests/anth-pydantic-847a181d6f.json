@@ -1,0 +1,1 @@
+{"max_tokens": 4096, "model": "claude-sonnet-4-5", "stream": true, "tools": [{"name": "web_fetch", "type": "web_fetch_20250910", "max_uses": 1, "allowed_domains": null, "blocked_domains": null, "citations": {"enabled": true}, "max_content_tokens": null}]}

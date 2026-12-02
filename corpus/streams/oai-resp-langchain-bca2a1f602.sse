@@ -1,0 +1,60 @@
+event: response.created
+data: {"type":"response.created","response":{"id":"resp_037807fc6b0a7cf20069ad6dc3aa0081939eed39a43bb3d521","object":"response","created_at":1772973507,"status":"in_progress","background":false,"completed_at":null,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-5.4-2026-03-05","output":[],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":"none","summary":null},"safety_identifier":null,"service_tier":"auto","store":true,"temperature":1.0,"text":{"format":{"type":"text"},"verbosity":"medium"},"tool_choice":"auto","tools":[{"type":"function","defer_loading":true,"description":"Get the current weather for a location.","name":"get_weather","parameters":{"properties":{"location":{"type":"string"}},"required":["location"],"type":"object","additionalProperties":false},"strict":true},{"type":"function","defer_loading":true,"description":"Get a recipe for chicken soup.","name":"get_recipe","parameters":{"properties":{"query":{"type":"string"}},"required":["query"],"type":"object","additionalProperties":false},"strict":true},{"type":"tool_search","description":null,"parameters":null}],"top_logprobs":0,"top_p":0.98,"truncation":"disabled","usage":null,"user":null,"metadata":{}},"sequence_number":0}
+
+event: response.in_progress
+data: {"type":"response.in_progress","response":{"id":"resp_037807fc6b0a7cf20069ad6dc3aa0081939eed39a43bb3d521","object":"response","created_at":1772973507,"status":"in_progress","background":false,"completed_at":null,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-5.4-2026-03-05","output":[],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":"none","summary":null},"safety_identifier":null,"service_tier":"auto","store":true,"temperature":1.0,"text":{"format":{"type":"text"},"verbosity":"medium"},"tool_choice":"auto","tools":[{"type":"function","defer_loading":true,"description":"Get the current weather for a location.","name":"get_weather","parameters":{"properties":{"location":{"type":"string"}},"required":["location"],"type":"object","additionalProperties":false},"strict":true},{"type":"function","defer_loading":true,"description":"Get a recipe for chicken soup.","name":"get_recipe","parameters":{"properties":{"query":{"type":"string"}},"required":["query"],"type":"object","additionalProperties":false},"strict":true},{"type":"tool_search","description":null,"parameters":null}],"top_logprobs":0,"top_p":0.98,"truncation":"disabled","usage":null,"user":null,"metadata":{}},"sequence_number":1}
+
+event: response.output_item.added
+data: {"type":"response.output_item.added","item":{"id":"msg_037807fc6b0a7cf20069ad6dc409808193ad18a61d69658198","type":"message","status":"in_progress","content":[],"phase":"final_answer","role":"assistant"},"output_index":0,"sequence_number":2}
+
+event: response.content_part.added
+data: {"type":"response.content_part.added","content_index":0,"item_id":"msg_037807fc6b0a7cf20069ad6dc409808193ad18a61d69658198","output_index":0,"part":{"type":"output_text","annotations":[],"logprobs":[],"text":""},"sequence_number":3}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"It","item_id":"msg_037807fc6b0a7cf20069ad6dc409808193ad18a61d69658198","logprobs":[],"obfuscation":"yZa2dkH2ppw9KO","output_index":0,"sequence_number":4}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"’s","item_id":"msg_037807fc6b0a7cf20069ad6dc409808193ad18a61d69658198","logprobs":[],"obfuscation":"qaKAMXp76yFDRJ","output_index":0,"sequence_number":5}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" currently","item_id":"msg_037807fc6b0a7cf20069ad6dc409808193ad18a61d69658198","logprobs":[],"obfuscation":"ITdQ3l","output_index":0,"sequence_number":6}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" sunny","item_id":"msg_037807fc6b0a7cf20069ad6dc409808193ad18a61d69658198","logprobs":[],"obfuscation":"xmJZQs6YPc","output_index":0,"sequence_number":7}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" and","item_id":"msg_037807fc6b0a7cf20069ad6dc409808193ad18a61d69658198","logprobs":[],"obfuscation":"alJH8G8UOXt6","output_index":0,"sequence_number":8}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" ","item_id":"msg_037807fc6b0a7cf20069ad6dc409808193ad18a61d69658198","logprobs":[],"obfuscation":"wYeq26eHj6VAEoE","output_index":0,"sequence_number":9}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"72","item_id":"msg_037807fc6b0a7cf20069ad6dc409808193ad18a61d69658198","logprobs":[],"obfuscation":"Yey2IoDv5EEjHx","output_index":0,"sequence_number":10}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"°F","item_id":"msg_037807fc6b0a7cf20069ad6dc409808193ad18a61d69658198","logprobs":[],"obfuscation":"94fO6JlrKbCQCC","output_index":0,"sequence_number":11}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" in","item_id":"msg_037807fc6b0a7cf20069ad6dc409808193ad18a61d69658198","logprobs":[],"obfuscation":"ZRrgNtSdntTMl","output_index":0,"sequence_number":12}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" San","item_id":"msg_037807fc6b0a7cf20069ad6dc409808193ad18a61d69658198","logprobs":[],"obfuscation":"FfyXAxT7OzlM","output_index":0,"sequence_number":13}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" Francisco","item_id":"msg_037807fc6b0a7cf20069ad6dc409808193ad18a61d69658198","logprobs":[],"obfuscation":"AMy6xG","output_index":0,"sequence_number":14}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":".","item_id":"msg_037807fc6b0a7cf20069ad6dc409808193ad18a61d69658198","logprobs":[],"obfuscation":"lKae43GxLjcBbJo","output_index":0,"sequence_number":15}
+
+event: response.output_text.done
+data: {"type":"response.output_text.done","content_index":0,"item_id":"msg_037807fc6b0a7cf20069ad6dc409808193ad18a61d69658198","logprobs":[],"output_index":0,"sequence_number":16,"text":"It’s currently sunny and 72°F in San Francisco."}
+
+event: response.content_part.done
+data: {"type":"response.content_part.done","content_index":0,"item_id":"msg_037807fc6b0a7cf20069ad6dc409808193ad18a61d69658198","output_index":0,"part":{"type":"output_text","annotations":[],"logprobs":[],"text":"It’s currently sunny and 72°F in San Francisco."},"sequence_number":17}
+
+event: response.output_item.done
+data: {"type":"response.output_item.done","item":{"id":"msg_037807fc6b0a7cf20069ad6dc409808193ad18a61d69658198","type":"message","status":"completed","content":[{"type":"output_text","annotations":[],"logprobs":[],"text":"It’s currently sunny and 72°F in San Francisco."}],"phase":"final_answer","role":"assistant"},"output_index":0,"sequence_number":18}
+
+event: response.completed
+data: {"type":"response.completed","response":{"id":"resp_037807fc6b0a7cf20069ad6dc3aa0081939eed39a43bb3d521","object":"response","created_at":1772973507,"status":"completed","background":false,"completed_at":1772973508,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-5.4-2026-03-05","output":[{"id":"msg_037807fc6b0a7cf20069ad6dc409808193ad18a61d69658198","type":"message","status":"completed","content":[{"type":"output_text","annotations":[],"logprobs":[],"text":"It’s currently sunny and 72°F in San Francisco."}],"phase":"final_answer","role":"assistant"}],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":"none","summary":null},"safety_identifier":null,"service_tier":"default","store":true,"temperature":1.0,"text":{"format":{"type":"text"},"verbosity":"medium"},"tool_choice":"auto","tools":[{"type":"function","defer_loading":true,"description":"Get the current weather for a location.","name":"get_weather","parameters":{"properties":{"location":{"type":"string"}},"required":["location"],"type":"object","additionalProperties":false},"strict":true},{"type":"function","defer_loading":true,"description":"Get a recipe for chicken soup.","name":"get_recipe","parameters":{"properties":{"query":{"type":"string"}},"required":["query"],"type":"object","additionalProperties":false},"strict":true},{"type":"tool_search","description":null,"parameters":null}],"top_logprobs":0,"top_p":0.98,"truncation":"disabled","usage":{"input_tokens":624,"input_tokens_details":{"cached_tokens":0},"output_tokens":16,"output_tokens_details":{"reasoning_tokens":0},"total_tokens":640},"user":null,"metadata":{}},"sequence_number":19}
+

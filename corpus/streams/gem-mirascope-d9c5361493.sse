@@ -1,0 +1,6 @@
+data: {"candidates": [{"content": {"parts": [{"text": "I"}],"role": "model"},"index": 0}],"usageMetadata": {"promptTokenCount": 231,"candidatesTokenCount": 1,"totalTokenCount": 232,"promptTokensDetails": [{"modality": "TEXT","tokenCount": 231}]},"modelVersion": "gemini-2.5-flash","responseId": "MJnyaJjVAfmLqtsP2Mf--Ao"}
+
+data: {"candidates": [{"content": {"parts": [{"text": " have retrieved the secrets for the provided passwords.\nFor the password \"mellon\", the"}],"role": "model"},"index": 0}],"usageMetadata": {"promptTokenCount": 231,"candidatesTokenCount": 19,"totalTokenCount": 250,"promptTokensDetails": [{"modality": "TEXT","tokenCount": 231}]},"modelVersion": "gemini-2.5-flash","responseId": "MJnyaJjVAfmLqtsP2Mf--Ao"}
+
+data: {"candidates": [{"content": {"parts": [{"text": " secret is: \"Welcome to Moria!\"\nFor the password \"radiance\", the secret is: \"Life before Death\""}],"role": "model"},"finishReason": "STOP","index": 0}],"usageMetadata": {"promptTokenCount": 231,"candidatesTokenCount": 45,"totalTokenCount": 276,"promptTokensDetails": [{"modality": "TEXT","tokenCount": 231}]},"modelVersion": "gemini-2.5-flash","responseId": "MJnyaJjVAfmLqtsP2Mf--Ao"}
+

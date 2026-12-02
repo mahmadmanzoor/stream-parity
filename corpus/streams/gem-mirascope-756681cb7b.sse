@@ -1,0 +1,2 @@
+data: {"candidates": [{"content": {"parts": [{"text": "I don't remember."}],"role": "model"},"finishReason": "STOP","index": 0}],"usageMetadata": {"promptTokenCount": 365,"candidatesTokenCount": 6,"totalTokenCount": 448,"promptTokensDetails": [{"modality": "TEXT","tokenCount": 365}],"thoughtsTokenCount": 77},"modelVersion": "gemini-2.5-flash","responseId": "jKRgacW8KtGnqtsPq5PK2A8"}
+

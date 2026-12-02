@@ -1,0 +1,1 @@
+{"max_tokens": 128000, "model": "claude-haiku-5-5", "stream": true, "tool_choice": {"type": "auto"}, "tools": [{"name": "retrieve_entity_info", "description": "Get the knowledge about the given entity.", "input_schema": {"additionalProperties": false, "properties": {"name": {"type": "string"}}, "required": ["name"], "type": "object"}}]}

@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini", "stream": true, "max_completion_tokens": 5, "stream_options": {"include_usage": true}}

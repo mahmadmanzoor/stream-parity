@@ -1,0 +1,111 @@
+{
+ "_order": [
+  "AI-1",
+  "AI-2",
+  "AI-3",
+  "LL-1",
+  "LL-11",
+  "LL-3",
+  "LL-4",
+  "LL-5",
+  "LL-6",
+  "LL-7",
+  "LL-8",
+  "LL-9",
+  "LL-10",
+  "LC-2",
+  "LC-3",
+  "LC-5",
+  "LC-6",
+  "LC-7",
+  "PA-3",
+  "LC-1"
+ ],
+ "_groups": {
+  "AI": "Vercel AI SDK (\\texttt{ai} 7.0.187, \\texttt{@ai-sdk/anthropic} 4.0.113)",
+  "LL": "LiteLLM 1.111.1",
+  "LC": "LangChain (\\texttt{langchain-anthropic} 1.7.13, \\texttt{langchain-google-genai} 4.5.4, \\texttt{langchain-core} 1.8.5)",
+  "PA": "Pydantic AI 2.66.0",
+  "GG": "\\texttt{google-genai} 3.6.1, reached through LangChain and Pydantic AI"
+ },
+ "AI-1": [
+  "Anthropic",
+  "A tool-search result arrives without its call (the call was made in an earlier turn), and the BM25 search tool is declared under its wire name \\texttt{tool\\_search\\_tool\\_bm25} (with the key used in the SDK's documentation, \\texttt{toolSearch}, both calls agree). NS: throws ``Tool call not found''. S: returns the result. Both label it as the regex search tool."
+ ],
+ "AI-2": [
+  "Anthropic",
+  "A citation of type \\texttt{content\\_block\\_location} has no \\texttt{file\\_id} key (Anthropic's current API reference declares the key required, so current responses most likely include it). NS: throws ``Invalid JSON response''. S: returns the text, without citations, and reports a validation error per chunk."
+ ],
+ "AI-3": [
+  "Anthropic",
+  "A tool call is cut off by \\texttt{max\\_tokens}. NS: returns the call with empty arguments. S: returns no call."
+ ],
+ "LL-1": [
+  "Gemini",
+  "Transport, \\textsf{comment}: a comment line makes the stream reader buffer every later event without parsing it. The call returns an empty answer, finish reason \\texttt{stop}, and no error."
+ ],
+ "LL-11": [
+  "Chat",
+  "The model refuses. NS: refusal text in \\texttt{message.refusal}. S: refusal lost, content empty, finish reason \\texttt{stop}."
+ ],
+ "LL-3": [
+  "Responses",
+  "The answer has \\texttt{url\\_citation} annotations (web search). NS: kept. S: dropped."
+ ],
+ "LL-4": [
+  "Gemini",
+  "No thinking-token count is sent. NS: \\texttt{reasoning\\_tokens} is null. S: it is 0 (a difference of representation only)."
+ ],
+ "LL-5": [
+  "Responses",
+  "The answer has a \\texttt{file\\_citation} or \\texttt{container\\_file\\_citation} annotation. NS: raises. S: returns the answer."
+ ],
+ "LL-6": [
+  "Responses",
+  "The output holds only MCP listing or approval items, or a local shell call. NS: raises ``Unknown items''. S: returns an empty answer."
+ ],
+ "LL-7": [
+  "Responses",
+  "The output has an \\texttt{apply\\_patch} call. NS: returned as a tool call. S: dropped, and the finish reason is \\texttt{stop}."
+ ],
+ "LL-8": [
+  "Anthropic",
+  "Thinking is only redacted. NS: \\texttt{reasoning\\_tokens} is null. S: it is 0, although thinking took place."
+ ],
+ "LL-9": [
+  "Anthropic",
+  "A tool call's input arrives whole in the block-start event (programmatic tool calling). NS: arguments kept. S: arguments are \\texttt{\\{\\}}."
+ ],
+ "LL-10": [
+  "Gemini",
+  "The response counts tool-use prompt tokens. NS: \\texttt{total\\_tokens} is the provider's total. S: recomputed as prompt plus completion, which leaves them out."
+ ],
+ "LC-2": [
+  "Anthropic",
+  "The response wrote to the prompt cache. NS: the cache-write count sits under per-TTL keys and \\texttt{cache\\_creation} is 0. S: the same count sits in \\texttt{cache\\_creation}."
+ ],
+ "LC-3": [
+  "Anthropic",
+  "The final stream event carries only the output count (older recordings; every Claude 4 or later recording repeats the input count). NS: input tokens reported. S: \\texttt{input\\_tokens} is 0."
+ ],
+ "LC-5": [
+  "Gemini",
+  "A text part ends in a newline. NS: trailing newlines removed. S: kept. (A fourth affected recording is counted under LC-6.)"
+ ],
+ "LC-6": [
+  "Gemini",
+  "A later chunk reports a lower token count than an earlier one. NS: final counts. S: keeps the earlier, larger count."
+ ],
+ "LC-7": [
+  "Responses",
+  "A function call is cut off by \\texttt{max\\_output\\_tokens}. NS: an invalid tool call. S: a valid call with repaired arguments."
+ ],
+ "PA-3": [
+  "Anthropic",
+  "The response contains a server-side model \\texttt{fallback} block (a beta feature; the input is a test fixture). NS: raises \\texttt{AssertionError}. S: skips the block and returns."
+ ],
+ "LC-1": [
+  "Gemini",
+  "Transport, \\textsf{comment} and \\textsf{nospace}: the stream reader accepts only lines that start with \\texttt{data:} and a space, so the streamed call raises on every recording."
+ ]
+}

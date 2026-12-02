@@ -1,0 +1,39 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-sonnet-5-5","id":"msg_011CgTRfUZysqp3DqDdNX7dd","type":"message","role":"assistant","content":[],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":1151,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"output_tokens":16,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null}          }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"server_tool_use","id":"srvtoolu_01KRCubfRF1xQ2dR2HxhtwNH","name":"advisor","input":{}}    }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":""}         }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0            }
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"advisor_tool_result","tool_use_id":"srvtoolu_01KRCubfRF1xQ2dR2HxhtwNH","content":{"type":"advisor_redacted_result","encrypted_content":"EuACCioIFRgCIiRmMDIyNDhmOC1jZWJhLTRlNmMtYmU3MC0yMGZkNzI5ZWM4YTESDCyJT+FYD3OawAQuWBoMLNKJ/D7HHuynpIkvIjAnXxO8uw4dy2AdtNPPS3ViOGaefw6B0x7yqmPxtB9H6NVBzHbx/6zgnaaqFlf0C5Aq4wHLxOqI0x8R59y0DV7QTWSyt6vIe4X1jwLcmCP6+UBci5qg38I6FanhPxMNia2cfVlyAxYKTfHUsEyQxxcOoWLvZuZ8eZbo+ar8OHkMQO6ucBYqylTt3Nq1yfp1Ep3bHpReln9jLC0hi1Rj6Glk2vggzS/kUYIfT16+dVJGIuoXbBIxYJFEAIH/+qKpsHBrso5i37TXT0xhZNY0IxR6X7sO09SAEZCa/tz8Hvq7bGUj4s5ZbpCQ4LXDPHg0/vv4hGqoHc4tx/+d4wRs0uE9kHj9/jWtjeZvdGRm5T8hBskiI46jmhgJ","stop_reason":"end_turn"}}         }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1  }
+
+event: content_block_start
+data: {"type":"content_block_start","index":2,"content_block":{"type":"text","text":""}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"text_delta","text":"4 +"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"text_delta","text":" 1 = 5."}       }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":2   }
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"end_turn","stop_sequence":null,"stop_details":null,"container":null},"usage":{"input_tokens":2408,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":38,"output_tokens_details":{"thinking_tokens":0},"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"iterations":[{"input_tokens":1151,"output_tokens":26,"cache_read_input_tokens":0,"cache_creation_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"type":"message"},{"input_tokens":2778,"output_tokens":92,"cache_read_input_tokens":0,"cache_creation_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"type":"advisor_message","model":"claude-opus-5-5"},{"input_tokens":1257,"output_tokens":12,"cache_read_input_tokens":0,"cache_creation_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"type":"message"}]}     }
+
+event: message_stop
+data: {"type":"message_stop"      }
+

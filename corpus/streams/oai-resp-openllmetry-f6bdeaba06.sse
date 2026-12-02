@@ -1,0 +1,258 @@
+event: response.created
+data: {"type":"response.created","sequence_number":0,"response":{"id":"resp_0fef0f8a68937870006911e9ecf124819491634b434678464a","object":"response","created_at":1762781676,"status":"in_progress","background":false,"error":null,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-4.1-nano-2025-04-14","output":[],"parallel_tool_calls":true,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":null,"summary":null},"safety_identifier":null,"service_tier":"auto","store":true,"temperature":1.0,"text":{"format":{"type":"text"},"verbosity":"medium"},"tool_choice":"auto","tools":[],"top_logprobs":0,"top_p":1.0,"truncation":"disabled","usage":null,"user":null,"metadata":{}}}
+
+event: response.in_progress
+data: {"type":"response.in_progress","sequence_number":1,"response":{"id":"resp_0fef0f8a68937870006911e9ecf124819491634b434678464a","object":"response","created_at":1762781676,"status":"in_progress","background":false,"error":null,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-4.1-nano-2025-04-14","output":[],"parallel_tool_calls":true,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":null,"summary":null},"safety_identifier":null,"service_tier":"auto","store":true,"temperature":1.0,"text":{"format":{"type":"text"},"verbosity":"medium"},"tool_choice":"auto","tools":[],"top_logprobs":0,"top_p":1.0,"truncation":"disabled","usage":null,"user":null,"metadata":{}}}
+
+event: response.output_item.added
+data: {"type":"response.output_item.added","sequence_number":2,"output_index":0,"item":{"id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","type":"message","status":"in_progress","content":[],"role":"assistant"}}
+
+event: response.content_part.added
+data: {"type":"response.content_part.added","sequence_number":3,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"part":{"type":"output_text","annotations":[],"logprobs":[],"text":""}}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":4,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":"Once","logprobs":[],"obfuscation":"lOokrPj8RO6Z"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":5,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" upon","logprobs":[],"obfuscation":"Tv7ebWtX2Ed"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":6,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" a","logprobs":[],"obfuscation":"8axF0YPU0fXp7h"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":7,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" time","logprobs":[],"obfuscation":"NXqYzsjEIGb"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":8,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":",","logprobs":[],"obfuscation":"2Jd3IUgnnP4mLrt"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":9,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" in","logprobs":[],"obfuscation":"Ql8dH38dSglUH"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":10,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" a","logprobs":[],"obfuscation":"x171oDHxbNc8PD"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":11,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" enchanted","logprobs":[],"obfuscation":"FZwnwG"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":12,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" forest","logprobs":[],"obfuscation":"lQ6ALw3qg"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":13,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":",","logprobs":[],"obfuscation":"F9zXblw4jtPyJU6"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":14,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" there","logprobs":[],"obfuscation":"H7b2VntIit"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":15,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" was","logprobs":[],"obfuscation":"DH5pCqSugHT6"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":16,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" a","logprobs":[],"obfuscation":"BQIkM6dCVYtDGL"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":17,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" gentle","logprobs":[],"obfuscation":"cjZV8s9Z3"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":18,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" unicorn","logprobs":[],"obfuscation":"pggvktk3"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":19,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" named","logprobs":[],"obfuscation":"q5Fev4vcn4"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":20,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" Luna","logprobs":[],"obfuscation":"xnRqm54KfcU"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":21,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" who","logprobs":[],"obfuscation":"NhtP5tN59aKb"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":22,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" loved","logprobs":[],"obfuscation":"pBelAdvYUg"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":23,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" to","logprobs":[],"obfuscation":"eytyHdZMDTepR"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":24,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" weave","logprobs":[],"obfuscation":"bamP4SqFpY"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":25,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" dreams","logprobs":[],"obfuscation":"m5j1ARS01"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":26,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" into","logprobs":[],"obfuscation":"ZMxnI4OslJ6"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":27,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" sparkling","logprobs":[],"obfuscation":"tAa97V"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":28,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" st","logprobs":[],"obfuscation":"2tQI6DXj3L9LB"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":29,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":"ard","logprobs":[],"obfuscation":"qq0ONzuSZcBWN"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":30,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":"ust","logprobs":[],"obfuscation":"yzB7wenfb4sVh"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":31,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":".","logprobs":[],"obfuscation":"MAHbFO4NyStuMeg"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":32,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" One","logprobs":[],"obfuscation":"1ywa4ORElBut"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":33,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" night","logprobs":[],"obfuscation":"oLIS3h6yKU"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":34,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":",","logprobs":[],"obfuscation":"A9bHt90qNFI32uz"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":35,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" she","logprobs":[],"obfuscation":"GQqIbvIglgQA"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":36,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" gathered","logprobs":[],"obfuscation":"DsU1les"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":37,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" all","logprobs":[],"obfuscation":"OLhODyY5Mb0z"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":38,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" her","logprobs":[],"obfuscation":"jqjBNUW9eeS4"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":39,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" shimmering","logprobs":[],"obfuscation":"Ldps9"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":40,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" magic","logprobs":[],"obfuscation":"4pbvRjCvJ0"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":41,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" to","logprobs":[],"obfuscation":"kuJnZeqm0isOd"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":42,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" create","logprobs":[],"obfuscation":"W66Zbu9G1"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":43,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" a","logprobs":[],"obfuscation":"6hUzY2oVNs4IU3"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":44,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" special","logprobs":[],"obfuscation":"lY6RibHA"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":45,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" dream","logprobs":[],"obfuscation":"rx4NLNJnq9"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":46,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" for","logprobs":[],"obfuscation":"QlLjQageSjYX"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":47,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" a","logprobs":[],"obfuscation":"7YSl9UHcINIVtA"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":48,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" little","logprobs":[],"obfuscation":"UzaH2FnSG"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":49,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" girl","logprobs":[],"obfuscation":"xndhO0b9Vlj"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":50,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" who","logprobs":[],"obfuscation":"bHDjWs9pdrer"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":51,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" believed","logprobs":[],"obfuscation":"1rCGba6"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":52,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" in","logprobs":[],"obfuscation":"uDqlwMtWRe1AJ"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":53,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" kindness","logprobs":[],"obfuscation":"Cfb7EDR"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":54,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" and","logprobs":[],"obfuscation":"RmRl0UcAi117"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":55,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" hope","logprobs":[],"obfuscation":"xMG6A07AbIo"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":56,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":".","logprobs":[],"obfuscation":"PC49GemNmm73vyi"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":57,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" As","logprobs":[],"obfuscation":"UJaW762YGDSxP"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":58,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" the","logprobs":[],"obfuscation":"FIpPTrcPNVxX"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":59,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" girl","logprobs":[],"obfuscation":"2RhbeqtrUQH"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":60,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" slept","logprobs":[],"obfuscation":"TYCNKHPXhe"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":61,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" peacefully","logprobs":[],"obfuscation":"OmW0M"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":62,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":",","logprobs":[],"obfuscation":"FEo6K9FLY5vrKzc"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":63,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" Luna","logprobs":[],"obfuscation":"Rdgmkx93Gm1"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":64,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":"’s","logprobs":[],"obfuscation":"IJSP3g05fHk1w2"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":65,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" dreams","logprobs":[],"obfuscation":"YAtM80znq"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":66,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" floated","logprobs":[],"obfuscation":"52v95Ec5"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":67,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" down","logprobs":[],"obfuscation":"NuVfTeuBS2o"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":68,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" like","logprobs":[],"obfuscation":"l8YcTwyP4ZE"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":69,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" glowing","logprobs":[],"obfuscation":"SarF7yss"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":70,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" clouds","logprobs":[],"obfuscation":"fS70h1tit"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":71,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":",","logprobs":[],"obfuscation":"piNGFZ5xIeZ25mj"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":72,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" filling","logprobs":[],"obfuscation":"9abtqV40"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":73,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" her","logprobs":[],"obfuscation":"y3XzC0zitOoY"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":74,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" heart","logprobs":[],"obfuscation":"t22qzqlwP1"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":75,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" with","logprobs":[],"obfuscation":"a6BRPSqCiiO"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":76,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" joy","logprobs":[],"obfuscation":"PrpSwMgv297g"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":77,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" and","logprobs":[],"obfuscation":"25TlFvWI31Wz"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":78,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" wonder","logprobs":[],"obfuscation":"wS1TFY5fw"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":79,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" until","logprobs":[],"obfuscation":"aKT3enYjyO"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":80,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":" morning","logprobs":[],"obfuscation":"PEacn7sS"}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":81,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"delta":".","logprobs":[],"obfuscation":"Kv5IpzXsfR9pNyj"}
+
+event: response.output_text.done
+data: {"type":"response.output_text.done","sequence_number":82,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"text":"Once upon a time, in a enchanted forest, there was a gentle unicorn named Luna who loved to weave dreams into sparkling stardust. One night, she gathered all her shimmering magic to create a special dream for a little girl who believed in kindness and hope. As the girl slept peacefully, Luna’s dreams floated down like glowing clouds, filling her heart with joy and wonder until morning.","logprobs":[]}
+
+event: response.content_part.done
+data: {"type":"response.content_part.done","sequence_number":83,"item_id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","output_index":0,"content_index":0,"part":{"type":"output_text","annotations":[],"logprobs":[],"text":"Once upon a time, in a enchanted forest, there was a gentle unicorn named Luna who loved to weave dreams into sparkling stardust. One night, she gathered all her shimmering magic to create a special dream for a little girl who believed in kindness and hope. As the girl slept peacefully, Luna’s dreams floated down like glowing clouds, filling her heart with joy and wonder until morning."}}
+
+event: response.output_item.done
+data: {"type":"response.output_item.done","sequence_number":84,"output_index":0,"item":{"id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","type":"message","status":"completed","content":[{"type":"output_text","annotations":[],"logprobs":[],"text":"Once upon a time, in a enchanted forest, there was a gentle unicorn named Luna who loved to weave dreams into sparkling stardust. One night, she gathered all her shimmering magic to create a special dream for a little girl who believed in kindness and hope. As the girl slept peacefully, Luna’s dreams floated down like glowing clouds, filling her heart with joy and wonder until morning."}],"role":"assistant"}}
+
+event: response.completed
+data: {"type":"response.completed","sequence_number":85,"response":{"id":"resp_0fef0f8a68937870006911e9ecf124819491634b434678464a","object":"response","created_at":1762781676,"status":"completed","background":false,"error":null,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-4.1-nano-2025-04-14","output":[{"id":"msg_0fef0f8a68937870006911e9ef0ecc81949d727f28043244eb","type":"message","status":"completed","content":[{"type":"output_text","annotations":[],"logprobs":[],"text":"Once upon a time, in a enchanted forest, there was a gentle unicorn named Luna who loved to weave dreams into sparkling stardust. One night, she gathered all her shimmering magic to create a special dream for a little girl who believed in kindness and hope. As the girl slept peacefully, Luna’s dreams floated down like glowing clouds, filling her heart with joy and wonder until morning."}],"role":"assistant"}],"parallel_tool_calls":true,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":null,"summary":null},"safety_identifier":null,"service_tier":"default","store":true,"temperature":1.0,"text":{"format":{"type":"text"},"verbosity":"medium"},"tool_choice":"auto","tools":[],"top_logprobs":0,"top_p":1.0,"truncation":"disabled","usage":{"input_tokens":18,"input_tokens_details":{"cached_tokens":0},"output_tokens":79,"output_tokens_details":{"reasoning_tokens":0},"total_tokens":97},"user":null,"metadata":{}}}
+

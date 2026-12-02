@@ -1,0 +1,132 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-sonnet-5-5","id":"msg_011CgPFS2321vLTUa5q5djcu","type":"message","role":"assistant","content":[],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":6017,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"output_tokens":8,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null}  }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"thinking","thinking":"","signature":""}    }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":""}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"signature_delta","signature":"CAQSzwUKEAgTGAI4AUIIdGhpbmtpbmcSDBArbVha+3yNdrp9WhoMO0vdVABENQIEMI+TIjBqN6mMbKdPVKyQqClB1aZtXwLCauvmpVayIOZn/Pcaol6FCZeLirSFNk4BE8tTsBIq7ASVOulG8fiiqa7EdX2ovZZKrGorS3YS9FwzJ77kh9IXWude06GlOtGsJ+2BXtTG+YlANan41seYTTdnSSbxMie5S8V4oSXoYrEG21J6H3mUB8vhfRpwY2skBGj5WbE6FgUCa2yAZZqXHsbT7C/X2K9b9bgsJFZ90jHKGi2kpIu4UIPIGwD6jZn7NhlmYhzIX0N30T9UW5N/76tyOgh38phaMRV1RDIDtu03x0X1X/EwcYFEMopk+PCkIo6sIe+xLKkdq2xPP5jhEAU5W1y34t5f1iI9LxQ5N5+6tJTdJNsan4lbv26e/8/M4mc1gvvbQtvJk6/zuraniemXwiPUtT+wmeS/8cXfAySxfrq06DulL7j7LTsVB7CUU+eShzZCMJffZSfZy2DJZArS7XlHG4XAZFaWFXZAmaI7JBR+la8jbg6+S8PvRU7hj5GGLJ/TGrO5TrED9+DYRVRYu+6aVv5eKkrTJ+/4ehC0UP5JkFj1P6jF5UC8roGD49jAC9SsttPGMFILfNKF2Yb3kViPhU35gznSp+y0KZjHBNRT4DmH5oRBlJnyhkvnyefA6u+lBgRJn3Es2f7SXc1QoTTV2QK/94Rk6AHFPAwyOGxU9JcQ3PKeR4WeAyDmTA87bp1RztpEuAQIBNje26JzAB7eVn1orhnh7XrVytHnlsBy2McGrHLdBeDr1XDu7XkepSR+HbD20ojNATZc/8VlSAtYL4ifLdzjxI8PqRwBJkiudwGQqmcxWi8BicNAc+ciaNYffy38lHsbuyXs+IqCDVeLHer1BhkKzAovMo/2b28Oq+ZHCtaHOAjju4bcNvGozBgB"}             }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0     }
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"text","text":""} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"I'"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ll check today"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"'s date in"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" the sandbox first."}      }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1}
+
+event: content_block_start
+data: {"type":"content_block_start","index":2,"content_block":{"type":"server_tool_use","id":"srvtoolu_01U7mXBeAn6qTiqFLzaCAXXh","name":"bash_code_execution","input":{}}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":""}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"{\"comma"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"nd\": \"d"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ate -d "}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\\\"+2 da"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ys\\\" \\\""}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"+%B %d,"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" %Y\\\"\"}"}          }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":2 }
+
+event: content_block_start
+data: {"type":"content_block_start","index":3,"content_block":{"type":"bash_code_execution_tool_result","tool_use_id":"srvtoolu_01U7mXBeAn6qTiqFLzaCAXXh","content":{"type":"bash_code_execution_result","stdout":"October 27, 2026\n","stderr":"","return_code":0,"content":[]}}      }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":3               }
+
+event: content_block_start
+data: {"type":"content_block_start","index":4,"content_block":{"type":"thinking","thinking":"","signature":""}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":4,"delta":{"type":"thinking_delta","thinking":""}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":4,"delta":{"type":"signature_delta","signature":"CAQSjAYKEAgTGAI4AUIIdGhpbmtpbmcSDCdUVK25zJwI/KEzrhoMP5tYq/Uo6GqgMnYdIjBAjCkqi6ko/WZIY8EBE6bGKOdO45LCGYivCddkydzLPEZ6FzW0+poYm7EEyUPYzQYqqQUuzm32/8655yAotp7/8xzvMwFnkeu5cQSxI1nQdbgHAvlC8k1viLGBdcyvYKwp74aCoVix7u36KS9hILBaeAwCKvmFjLDLPmZsjj6ztW9vb4lP8Jd4Fu2v6s1CHP4SJq3xHRMQj17LbfLX62NGOO+UV8Vd6BTQ9Lc65lcSndmtbharUa/Xfb6XzlI2OouPsxl8L6UctRqm4ejpubQ++la3G5Eztl8lDrmKI+6ru0QmYDxyrZfhl9LNNZefrRu5p6K1j98BOpOeGv4LwM309tzPw6m9agqxXj5o0E/0CtVnL9e+9W2QzYQ0bXvTdfXNyIFoC5xONNfOjWMhmX0nj9fQlB1eGZu06JtLLFQeDk4qsuFYhacoud+B9dqqksAbtSuyrs2TAHZ6d3jTC9/zoA6hv08Ti7k/OFtyJkyOMgiP73lzQ7vnI6dcCwhsWrApSM7/dmWk4WQN3qg8tyXSMs1C0kDNR4YErOnAtclnNZZYJJr60crZRh/MIMVGV6C6w505BXxmgzTiKvzxSkv/6xdFr9LXEzl8aO2nD7AcceFFYJ1WySCkHjjkL3af3cJ0GS0GxBjW1ILvty849+8+G6/A6WftKkipnvhVZI+THFLVSXORjHE6gDUePC8gTYGU8ITdSaH5fGPl8PleAZ8Mv0hxB3uZIq93AD9t7NcjXCg+6WXxv7pR27+Ge/yj/inj2kiYcWsYOeBxMeEwk20GuUVfmBDsbPQtUfRPkwcpPp5iUtfVYrzSmzoMuRae156mYgPC3dfAErsqY2IIID6J0YvQOHE5rLz7vMlz1rAp1b4/nWMaU5uZZ6Rre5sI1Li0BEQ0EquOm26J8hyDMa+1ctGA6718KHPW/rGnqvVyXgJJQN2wGqTwMLqyLXF6IVZ8/JKRwpYSzuWLJhkYAQ=="}}
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":4    }
+
+event: content_block_start
+data: {"type":"content_block_start","index":5,"content_block":{"type":"text","text":""}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":"The day after t"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":"omorrow is October 27"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":". On that"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" date in"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" 1904, the New York City"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" subway opened, with"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" service"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" running"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" from City"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" Hall to "}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":"145"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":"th Street."}         }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":5}
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"end_turn","stop_sequence":null,"stop_details":null,"container":{"id":"container_01EYth1LVsdKoKMiSKmgN2Ar","expires_at":"2026-10-25T17:12:14.468678Z"}},"usage":{"input_tokens":12181,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":215,"output_tokens_details":{"thinking_tokens":82},"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0}}  }
+
+event: message_stop
+data: {"type":"message_stop"               }
+

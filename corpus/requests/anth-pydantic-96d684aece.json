@@ -1,0 +1,1 @@
+{"max_tokens": 128000, "model": "claude-sonnet-5-5", "stream": true, "thinking": {"type": "adaptive"}, "tools": [{"name": "code_execution", "type": "code_execution_20260120"}]}

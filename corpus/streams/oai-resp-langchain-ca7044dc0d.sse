@@ -1,0 +1,432 @@
+event: response.created
+data: {"type":"response.created","response":{"id":"resp_05af6cbcb94335490069c02743bca8819fb507f703b41054ac","object":"response","created_at":1774200643,"status":"in_progress","background":false,"completed_at":null,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-5.4-2026-03-05","output":[],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":"medium","summary":"detailed"},"safety_identifier":null,"service_tier":"auto","store":true,"temperature":1.0,"text":{"format":{"type":"text"},"verbosity":"high"},"tool_choice":"auto","tools":[{"type":"function","description":"Get the weather at a location.","name":"get_weather","parameters":{"properties":{"location":{"type":"string"}},"required":["location"],"type":"object","additionalProperties":false},"strict":true}],"top_logprobs":0,"top_p":0.98,"truncation":"disabled","usage":null,"user":null,"metadata":{}},"sequence_number":0}
+
+event: response.in_progress
+data: {"type":"response.in_progress","response":{"id":"resp_05af6cbcb94335490069c02743bca8819fb507f703b41054ac","object":"response","created_at":1774200643,"status":"in_progress","background":false,"completed_at":null,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-5.4-2026-03-05","output":[],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":"medium","summary":"detailed"},"safety_identifier":null,"service_tier":"auto","store":true,"temperature":1.0,"text":{"format":{"type":"text"},"verbosity":"high"},"tool_choice":"auto","tools":[{"type":"function","description":"Get the weather at a location.","name":"get_weather","parameters":{"properties":{"location":{"type":"string"}},"required":["location"],"type":"object","additionalProperties":false},"strict":true}],"top_logprobs":0,"top_p":0.98,"truncation":"disabled","usage":null,"user":null,"metadata":{}},"sequence_number":1}
+
+event: response.output_item.added
+data: {"type":"response.output_item.added","item":{"id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","type":"reasoning","summary":[]},"output_index":0,"sequence_number":2}
+
+event: response.reasoning_summary_part.added
+data: {"type":"response.reasoning_summary_part.added","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","output_index":0,"part":{"type":"summary_text","text":""},"sequence_number":3,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":"**Determining the oldest major city**\n\nI","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"LQ0K7dSD","output_index":0,"sequence_number":4,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" need","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"a4BjxACR5EY","output_index":0,"sequence_number":5,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" to","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"mrnMxolomTjDl","output_index":0,"sequence_number":6,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" answer","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"LX7IvvmUa","output_index":0,"sequence_number":7,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" the","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"up1wf2d9l5xJ","output_index":0,"sequence_number":8,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" user's","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"x7O5tezuH","output_index":0,"sequence_number":9,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" request","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"HujJN9zs","output_index":0,"sequence_number":10,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" and","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"W9PXbqhhEvgU","output_index":0,"sequence_number":11,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" generate","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"97QtVJX","output_index":0,"sequence_number":12,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" a","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"yxAUm1Jztt48EK","output_index":0,"sequence_number":13,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" tool","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"1VYBvPkxCed","output_index":0,"sequence_number":14,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" call","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"j2Ldtudr2fJ","output_index":0,"sequence_number":15,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":".","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"8QlZWp9s2MqPfhX","output_index":0,"sequence_number":16,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" The","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"3z9bLAIVbjCL","output_index":0,"sequence_number":17,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" oldest","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"CdJI1yuOI","output_index":0,"sequence_number":18,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" major","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"eseQeo37d3","output_index":0,"sequence_number":19,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" city","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"lGFEp21tPAt","output_index":0,"sequence_number":20,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" in","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"xTyq46nfU6MuI","output_index":0,"sequence_number":21,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" the","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"MeviWz2xbVw2","output_index":0,"sequence_number":22,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" U","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"WtqvbarSjXdh1D","output_index":0,"sequence_number":23,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":".S","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"XsPE3Cqc6hDTl8","output_index":0,"sequence_number":24,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":".","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"G6rE2g1FuZAJob8","output_index":0,"sequence_number":25,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" is","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"zqlbekzQFT3m3","output_index":0,"sequence_number":26,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" likely","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"w2FyYKUIT","output_index":0,"sequence_number":27,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" St","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"rSYziua2afKsc","output_index":0,"sequence_number":28,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":".","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"Bj3t3s1xSiMVcOv","output_index":0,"sequence_number":29,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" Augustine","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"WXLuip","output_index":0,"sequence_number":30,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":",","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"9h2mGTVFkaOZyKK","output_index":0,"sequence_number":31,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" Florida","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"PcBF6tpf","output_index":0,"sequence_number":32,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":",","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"feflVnmCd07ZPrC","output_index":0,"sequence_number":33,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" known","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"qwVnTMdLGv","output_index":0,"sequence_number":34,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" for","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"JBDaG5nmcVjU","output_index":0,"sequence_number":35,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" being","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"jNFlipqjJf","output_index":0,"sequence_number":36,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" the","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"CoINfTOb6UNf","output_index":0,"sequence_number":37,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" oldest","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"SWh8stEmV","output_index":0,"sequence_number":38,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" continuously","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"ial","output_index":0,"sequence_number":39,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" inhabited","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"q6mLa9","output_index":0,"sequence_number":40,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" European","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"PWWUWsA","output_index":0,"sequence_number":41,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":"-established","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"bgBo","output_index":0,"sequence_number":42,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" settlement","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"NgSR2","output_index":0,"sequence_number":43,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":".","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"KXxL5hiqQBTeLTV","output_index":0,"sequence_number":44,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" However","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"zFSyNy3Q","output_index":0,"sequence_number":45,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":",","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"dmrMbCqGfxkUv5J","output_index":0,"sequence_number":46,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" I","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"W5K7okhib98sfk","output_index":0,"sequence_number":47,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" wonder","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"kvNxn0bxY","output_index":0,"sequence_number":48,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" if","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"aMBBYVNrfejP8","output_index":0,"sequence_number":49,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" \"","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"3zBGdLknIDmFsd","output_index":0,"sequence_number":50,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":"major","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"vZMrKV8MVu7","output_index":0,"sequence_number":51,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" city","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"OLk0PgSBFKz","output_index":0,"sequence_number":52,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":"\"","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"V8rdcA8XFuMns9k","output_index":0,"sequence_number":53,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" could","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"SBcYzMXRDu","output_index":0,"sequence_number":54,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" refer","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"M9ziQEsk1m","output_index":0,"sequence_number":55,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" to","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"T8LGC8UploBp3","output_index":0,"sequence_number":56,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" Santa","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"Q2VU953VGI","output_index":0,"sequence_number":57,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" Fe","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"2OeGfIJnpfXja","output_index":0,"sequence_number":58,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":".","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"BzseueexG8qkl7p","output_index":0,"sequence_number":59,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" Regardless","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"N5G64","output_index":0,"sequence_number":60,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":",","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"W3cuUY5yaaxI9oa","output_index":0,"sequence_number":61,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" it","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"cZ7bmoo3R5MMf","output_index":0,"sequence_number":62,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" seems","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"u6y891znV2","output_index":0,"sequence_number":63,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" St","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"FcMVbAWgHHbcz","output_index":0,"sequence_number":64,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":".","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"q55O7e6NANYR5Xo","output_index":0,"sequence_number":65,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" Augustine","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"9ncTuw","output_index":0,"sequence_number":66,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" is","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"JkPaSvB4WJCAn","output_index":0,"sequence_number":67,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" the","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"m18TagRGJ7aj","output_index":0,"sequence_number":68,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" correct","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"gKJF7U1f","output_index":0,"sequence_number":69,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" answer","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"YmS7gj67L","output_index":0,"sequence_number":70,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":".","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"vCIwIsriWy5uFng","output_index":0,"sequence_number":71,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" So","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"jrImwvmKMBCH4","output_index":0,"sequence_number":72,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":",","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"wmD22aGj9y21SlM","output_index":0,"sequence_number":73,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" I","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"zNyiZ0qviMpRO3","output_index":0,"sequence_number":74,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":"’ll","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"goZGlqjf2VVGc","output_index":0,"sequence_number":75,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" state","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"oi46rZ01pV","output_index":0,"sequence_number":76,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" that","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"WeQmRDrOXqb","output_index":0,"sequence_number":77,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" and","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"7zcVak4oM95e","output_index":0,"sequence_number":78,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" generate","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"ZUImdWV","output_index":0,"sequence_number":79,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" a","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"B0dwD4QwVGqIXo","output_index":0,"sequence_number":80,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" tool","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"w5kxGGsUX7n","output_index":0,"sequence_number":81,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" call","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"JEqC98rWuay","output_index":0,"sequence_number":82,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" to","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"UOoOafPdnqnL8","output_index":0,"sequence_number":83,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" check","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"lVtTvUNBuP","output_index":0,"sequence_number":84,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" the","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"Lr7my6GzZikE","output_index":0,"sequence_number":85,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" weather","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"XtfKiCns","output_index":0,"sequence_number":86,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":".","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"CVmU0ucaGdVgjyD","output_index":0,"sequence_number":87,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" I","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"5U1IB0ilOux6x1","output_index":0,"sequence_number":88,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":"’ll","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"8b7dtMXe6xNE6","output_index":0,"sequence_number":89,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" keep","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"gEv50XaTQf9","output_index":0,"sequence_number":90,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" it","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"v4jEzbrjkMjls","output_index":0,"sequence_number":91,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" concise","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"gYiVXfl3","output_index":0,"sequence_number":92,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" and","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"jgYzj7otr5a4","output_index":0,"sequence_number":93,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":" clear","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"EL5UJS7v7J","output_index":0,"sequence_number":94,"summary_index":0}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","delta":".","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","obfuscation":"Dw3iofXQItZC6Mw","output_index":0,"sequence_number":95,"summary_index":0}
+
+event: response.reasoning_summary_text.done
+data: {"type":"response.reasoning_summary_text.done","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","output_index":0,"sequence_number":96,"summary_index":0,"text":"**Determining the oldest major city**\n\nI need to answer the user's request and generate a tool call. The oldest major city in the U.S. is likely St. Augustine, Florida, known for being the oldest continuously inhabited European-established settlement. However, I wonder if \"major city\" could refer to Santa Fe. Regardless, it seems St. Augustine is the correct answer. So, I’ll state that and generate a tool call to check the weather. I’ll keep it concise and clear."}
+
+event: response.reasoning_summary_part.done
+data: {"type":"response.reasoning_summary_part.done","item_id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","output_index":0,"part":{"type":"summary_text","text":"**Determining the oldest major city**\n\nI need to answer the user's request and generate a tool call. The oldest major city in the U.S. is likely St. Augustine, Florida, known for being the oldest continuously inhabited European-established settlement. However, I wonder if \"major city\" could refer to Santa Fe. Regardless, it seems St. Augustine is the correct answer. So, I’ll state that and generate a tool call to check the weather. I’ll keep it concise and clear."},"sequence_number":97,"summary_index":0}
+
+event: response.output_item.done
+data: {"type":"response.output_item.done","item":{"id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","type":"reasoning","summary":[{"type":"summary_text","text":"**Determining the oldest major city**\n\nI need to answer the user's request and generate a tool call. The oldest major city in the U.S. is likely St. Augustine, Florida, known for being the oldest continuously inhabited European-established settlement. However, I wonder if \"major city\" could refer to Santa Fe. Regardless, it seems St. Augustine is the correct answer. So, I’ll state that and generate a tool call to check the weather. I’ll keep it concise and clear."}]},"output_index":0,"sequence_number":98}
+
+event: response.output_item.added
+data: {"type":"response.output_item.added","item":{"id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","type":"message","status":"in_progress","content":[],"phase":"commentary","role":"assistant"},"output_index":1,"sequence_number":99}
+
+event: response.content_part.added
+data: {"type":"response.content_part.added","content_index":0,"item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","output_index":1,"part":{"type":"output_text","annotations":[],"logprobs":[],"text":""},"sequence_number":100}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"The","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"FGhqHdOikhqt3","output_index":1,"sequence_number":101}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" oldest","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"l7lhze5oX","output_index":1,"sequence_number":102}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" major","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"5LPvC4cedd","output_index":1,"sequence_number":103}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" city","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"WAoAFfpbza7","output_index":1,"sequence_number":104}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" in","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"OqSgjWWPVexPa","output_index":1,"sequence_number":105}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" the","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"JwlYH6pMbHWj","output_index":1,"sequence_number":106}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" U","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"JrLE6TIz7iR2Ny","output_index":1,"sequence_number":107}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":".S","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"wtGEGSmrs3uXhh","output_index":1,"sequence_number":108}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":".","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"p3r9qJqk5VEbBgL","output_index":1,"sequence_number":109}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" is","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"k2zxfuJysgSXy","output_index":1,"sequence_number":110}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" generally","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"Kd9oF8","output_index":1,"sequence_number":111}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" considered","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"RoFL5","output_index":1,"sequence_number":112}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" **","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"zTgGOVoYlyhH2","output_index":1,"sequence_number":113}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"St","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"issDRxlnwD19HR","output_index":1,"sequence_number":114}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":".","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"M5oz8hUTlIMyQw0","output_index":1,"sequence_number":115}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" Augustine","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"38OYgR","output_index":1,"sequence_number":116}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":",","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"p8pobP2zDSDfjoh","output_index":1,"sequence_number":117}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" Florida","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"cWauSXrw","output_index":1,"sequence_number":118}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"**","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"sCTYtjJ4V0AYcX","output_index":1,"sequence_number":119}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":".","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"d5qaqLFzgRz85yw","output_index":1,"sequence_number":120}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" Let","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"gaV6OesKTqhU","output_index":1,"sequence_number":121}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" me","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"4rDuiKdAWwjym","output_index":1,"sequence_number":122}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" check","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"TZdU9ZcuZQ","output_index":1,"sequence_number":123}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" the","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"BF6KPlmbdnuL","output_index":1,"sequence_number":124}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" weather","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"yZwUQsgK","output_index":1,"sequence_number":125}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" there","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"3ebIX5zxFB","output_index":1,"sequence_number":126}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":".","item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"obfuscation":"FJvpRQ5bWJKHxDy","output_index":1,"sequence_number":127}
+
+event: response.output_text.done
+data: {"type":"response.output_text.done","content_index":0,"item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","logprobs":[],"output_index":1,"sequence_number":128,"text":"The oldest major city in the U.S. is generally considered **St. Augustine, Florida**. Let me check the weather there."}
+
+event: response.content_part.done
+data: {"type":"response.content_part.done","content_index":0,"item_id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","output_index":1,"part":{"type":"output_text","annotations":[],"logprobs":[],"text":"The oldest major city in the U.S. is generally considered **St. Augustine, Florida**. Let me check the weather there."},"sequence_number":129}
+
+event: response.output_item.done
+data: {"type":"response.output_item.done","item":{"id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","type":"message","status":"completed","content":[{"type":"output_text","annotations":[],"logprobs":[],"text":"The oldest major city in the U.S. is generally considered **St. Augustine, Florida**. Let me check the weather there."}],"phase":"commentary","role":"assistant"},"output_index":1,"sequence_number":130}
+
+event: response.output_item.added
+data: {"type":"response.output_item.added","item":{"id":"fc_05af6cbcb94335490069c027492ca4819f9221fb3831ca8082","type":"function_call","status":"in_progress","arguments":"","call_id":"call_2Z1FdZUn8rTmV9OQ4b8NEDvc","name":"get_weather"},"output_index":2,"sequence_number":131}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"{\"","item_id":"fc_05af6cbcb94335490069c027492ca4819f9221fb3831ca8082","obfuscation":"lqGlkG4hpxuGZw","output_index":2,"sequence_number":132}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"location","item_id":"fc_05af6cbcb94335490069c027492ca4819f9221fb3831ca8082","obfuscation":"pLdIOF7O","output_index":2,"sequence_number":133}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"\":\"","item_id":"fc_05af6cbcb94335490069c027492ca4819f9221fb3831ca8082","obfuscation":"rpqgXWeP6hD4Q","output_index":2,"sequence_number":134}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"St","item_id":"fc_05af6cbcb94335490069c027492ca4819f9221fb3831ca8082","obfuscation":"EBxwDClxTg4Q7V","output_index":2,"sequence_number":135}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":".","item_id":"fc_05af6cbcb94335490069c027492ca4819f9221fb3831ca8082","obfuscation":"87vQTr2l7zEgx7K","output_index":2,"sequence_number":136}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":" Augustine","item_id":"fc_05af6cbcb94335490069c027492ca4819f9221fb3831ca8082","obfuscation":"KkDmXD","output_index":2,"sequence_number":137}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":",","item_id":"fc_05af6cbcb94335490069c027492ca4819f9221fb3831ca8082","obfuscation":"Z9Mcwnj476dYyMp","output_index":2,"sequence_number":138}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":" Florida","item_id":"fc_05af6cbcb94335490069c027492ca4819f9221fb3831ca8082","obfuscation":"MdKfQ50c","output_index":2,"sequence_number":139}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"\"}","item_id":"fc_05af6cbcb94335490069c027492ca4819f9221fb3831ca8082","obfuscation":"N9VCDSfSNdkt9H","output_index":2,"sequence_number":140}
+
+event: response.function_call_arguments.done
+data: {"type":"response.function_call_arguments.done","arguments":"{\"location\":\"St. Augustine, Florida\"}","item_id":"fc_05af6cbcb94335490069c027492ca4819f9221fb3831ca8082","output_index":2,"sequence_number":141}
+
+event: response.output_item.done
+data: {"type":"response.output_item.done","item":{"id":"fc_05af6cbcb94335490069c027492ca4819f9221fb3831ca8082","type":"function_call","status":"completed","arguments":"{\"location\":\"St. Augustine, Florida\"}","call_id":"call_2Z1FdZUn8rTmV9OQ4b8NEDvc","name":"get_weather"},"output_index":2,"sequence_number":142}
+
+event: response.completed
+data: {"type":"response.completed","response":{"id":"resp_05af6cbcb94335490069c02743bca8819fb507f703b41054ac","object":"response","created_at":1774200643,"status":"completed","background":false,"completed_at":1774200649,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-5.4-2026-03-05","output":[{"id":"rs_05af6cbcb94335490069c027441700819fb43384a81e5e0bb7","type":"reasoning","summary":[{"type":"summary_text","text":"**Determining the oldest major city**\n\nI need to answer the user's request and generate a tool call. The oldest major city in the U.S. is likely St. Augustine, Florida, known for being the oldest continuously inhabited European-established settlement. However, I wonder if \"major city\" could refer to Santa Fe. Regardless, it seems St. Augustine is the correct answer. So, I’ll state that and generate a tool call to check the weather. I’ll keep it concise and clear."}]},{"id":"msg_05af6cbcb94335490069c0274922b8819f90efd0ac01d97263","type":"message","status":"completed","content":[{"type":"output_text","annotations":[],"logprobs":[],"text":"The oldest major city in the U.S. is generally considered **St. Augustine, Florida**. Let me check the weather there."}],"phase":"commentary","role":"assistant"},{"id":"fc_05af6cbcb94335490069c027492ca4819f9221fb3831ca8082","type":"function_call","status":"completed","arguments":"{\"location\":\"St. Augustine, Florida\"}","call_id":"call_2Z1FdZUn8rTmV9OQ4b8NEDvc","name":"get_weather"}],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":"medium","summary":"detailed"},"safety_identifier":null,"service_tier":"default","store":true,"temperature":1.0,"text":{"format":{"type":"text"},"verbosity":"high"},"tool_choice":"auto","tools":[{"type":"function","description":"Get the weather at a location.","name":"get_weather","parameters":{"properties":{"location":{"type":"string"}},"required":["location"],"type":"object","additionalProperties":false},"strict":true}],"top_logprobs":0,"top_p":0.98,"truncation":"disabled","usage":{"input_tokens":67,"input_tokens_details":{"cached_tokens":0},"output_tokens":232,"output_tokens_details":{"reasoning_tokens":174},"total_tokens":299},"user":null,"metadata":{}},"sequence_number":143}
+

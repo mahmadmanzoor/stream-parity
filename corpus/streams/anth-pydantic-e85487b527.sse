@@ -1,0 +1,69 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-sonnet-5-5","id":"msg_011CgPFf6yHZxS257ZCbWpGk","type":"message","role":"assistant","content":[],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":2903,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"output_tokens":4,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null}    }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"thinking","thinking":"","signature":""}  }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":""}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"signature_delta","signature":"CAQS3AcKEAgTGAI4AUIIdGhpbmtpbmcSDJOyT4KlKAdzt9dG2hoMb4WzwbVKFtZ0oEZUIjDbXhRDgTvWsAW6e8zDrt5hJm6KpL7nbLSSzNAnDFNSWZXsz/G/E0l6k/DJuNrtHRAq+QZ8juyjVxyUnFGI1Gxn+WO5K/Mzo3b8+V/cu9jXXB+MqvQ31mnn5PHpc9MnPWoVOuLwghY+oCr8ebrRvG9tQEUKnk75e4HY78FE9mlCbm2zOv8S/8CE19YZ+RjS9nxlWY9m8StGcJBUDkunxq5K2jiqKIXXbHF4RxdbldQvZ9U8WSUT7MvPMbgVUYmsEDWc+gVTs04umRk8R8HV53CtYO7sfZDDWwDnh0MHqMsW6QMCq3l9A33bETpI+k1vnjFwYmQC780F75n6/RHSBFofCldXx4Mq08yihrbc5cw4AWX6YL4oeFpIHyRWnWn23XBg8ldgCzVzfq4eUUduILtKU5gqo+3fD8c4w+50szCK0GOWdAxztBDBEFGv4i8ZIaFZsEt4A0ooa14vcGGBN2ITq3H0f+UPa56St8RUaTElYThxoxm+uteEzaP1zrW9/AN3aop7aOqftUpXBxuAx2or+H5jPvUpV89OzIGDlT4XScoR9qCHLKQbIoTqwenXeC9j531CG23qWmmuoGyOjpFHGJFPe4YGG/pgZmBVYyNLxbtkwn8c7fuJIhX4uruImOzPzJm6Q0zZW7a/GVJ5+uZsI7HcBdFwuMwu5JXJ4Wy2dHu/EpgZzaz9qSOBBIXMJneuVWhGkZ/PXUXGWCpM5qLr7HV/QVltLDrlaH3A9yuXGfNqCxJQFA4wvaLneNWhZj/EzAn38ryl+U63G2I3vBCLO8EqJqyE9kJe8Acz9d25bj6OcmCODVb0fklpPvOmUKGAots4ZnNknPSTflGI+a0ZViF8qj9WNQ1YUHn/59FcqJwuFZkXZyViHnkTA+X6kTUKSP+ALJEeUFf1kbGF4XlC3Bmcr+0MOAh42UlwAXE8jfgaiFRnYdgi+gNuo7j2JTu2XZdacR+vGz3WvL8MzaUV14LcXEXVtmDGEOfdGaOQb0weqffXpsmWKjsK3JTz0igdX0WQVyXZWP8yR9slOGLMEvGfrcCtfrtvCxGqbEMRbhhUr0r/RMkOzFoRKa3bcOJi9wkdExaAKEpYiug5SfKDwcBecAwZxub5S49O5Sy1V+Tnl6agxrqaCbU3NTLQsJsK7u7m2LCy1OLGrgFf7+EHYpf3IDo2zn7MWZ1mYkN0GkQas+a1Hs2wJmkgioyZ9Ab7iCL0inqHI/HO31HRwYBDEYZbIRGCIDfTJK3vGAE="}         }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0         }
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"text","text":""}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"Assuming you mean the"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" previous result"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" times"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" 12,390:\n\n37,"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"170 × 12,390 "} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"= **460,536,300**"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"\n\nIf you meant something"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" else, like"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" 3 × 12,390"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" ×"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" 12,390, tell me"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" and I'll red"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"o it."} }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1            }
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"end_turn","stop_sequence":null,"stop_details":null,"container":null},"usage":{"input_tokens":2903,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":262,"output_tokens_details":{"thinking_tokens":189}}              }
+
+event: message_stop
+data: {"type":"message_stop"      }
+

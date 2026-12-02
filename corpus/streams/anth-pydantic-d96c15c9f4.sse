@@ -1,0 +1,1497 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-sonnet-5-5","id":"msg_011CgPFMji8cpbnJX7TnCsdg","type":"message","role":"assistant","content":[],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":1807,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"output_tokens":6,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null} }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"thinking","thinking":"","signature":""}             }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"I'm th"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"inking through"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" a"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" river-crossing analogy"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" to street"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" cr"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ossing: picking the safest"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" spot like a bridge or"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" shallow ford, chec"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"king conditions, and if w"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ading, un"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"cl"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ipping the pack's"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" hip belt, using a tr"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ekking pole, facing up"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"stream, and ke"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"eping three points of contact while"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" cr"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ossing at"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" an"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" angle."}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"Unlike a"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" street, there's no signal —"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" the equ"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ivalent of loo"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"king both"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" ways is scouting upst"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ream and downstream for haz"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ards like strainers, und"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ercut banks, or strong"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" currents on"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" the"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" outside of bends, and av"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"oiding sp"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ots above r"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"apids or waterfalls"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":". I want"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" to keep the structure m"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"irroring the original street"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"-crossing answer:"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" saf"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"est route"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" first ("}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"bridge/"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ferry if"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" available), then ass"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"essment, then techn"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ique."}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"For the act"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ual crossing, I should c"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"over r"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ules of thumb ("}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"don't cross if de"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"eper than knee in"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" fast water, can't see b"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ottom, or water"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"'s"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" mur"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ky/"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"rising), preparation (un"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"buckle p"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ack straps, wear sh"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"oes, keep a"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" tr"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ekking pole),"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" and techn"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ique (face upstream at"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" a slight angle, shu"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ffle sideways, maint"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ain three"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" points"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" of contact, and for groups"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" link"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" arms with"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" the strongest person upstream"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":")."}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"I should also note fall"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" response (float on"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" back fe"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"et-first"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" down"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"stream, "} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ditch the pack,"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" av"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"oid standing in fast current"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" due"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" to foot entrapment ris"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"k), alternatives to"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" crossing (detour, w"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ait it"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" out, find a cal"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"mer spot, or tur"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"n back), and general safety re"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"minders like telling someone your"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" plan, h"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ypothermia risk, and"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" never"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" driving through floodwater."}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"If"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" sw"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"imming r"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ather than wading is invol"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ved, I should"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" m"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ention a"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" PFD and strong swim"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ming ability as"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" prerequisites, and that"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" I'm assuming this"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" is about"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" hiking/wading. I"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" should"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" also end by"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" no"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ting that"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" wa"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"iting cost"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"s little while"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" rivers can drop within"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" hours, and ask for"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" spec"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ifics like width, depth,"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" speed, or whether they m"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ean this"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" literally vers"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"us as"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" a metaphor."}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"I'm now thinking about"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" structuring the"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" answ"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"er as a dire"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ct mapping from crossw"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"alk conc"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"epts to river-"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"crossing equ"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ivalents—bridge"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"/ford inst"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ead of cr"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"osswalk, loo"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"king upstream-downstream"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" inst"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ead of left"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"-right, waiting for water"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" lev"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"els to drop instead of wa"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"iting for a traffic g"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ap—"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"then"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" la"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ying out conc"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"rete steps in"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" a bulleted format"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" simil"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ar to my"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" ear"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"lier response"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":","}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" keeping the length th"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"orough but not overly"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" long."}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"Then for pr"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ep: keep shoes on"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":", lo"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"osen p"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ack straps so you can "}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ditch it if needed, wa"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"terproof your elect"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ronics, grab a p"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ole, and plan your cr"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ossing path plus exit point"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":". For the"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" actual crossing,"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" face upstream at"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" a slight angle and"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" shuffle sideways ma"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"intaining three points of contact"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" between"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" fe"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"et and pole."}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"Take small, de"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"liberate steps fe"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"eling for sol"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"id footing, ang"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ling slightly downstream r"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ather than fighting the current head"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"-on. In groups, c"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ross one at a time or link together"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" with the strongest person upst"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ream, and never"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" tie a"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" rope to yourself unless"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" trained since"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" it can"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" p"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ull you under. If you do"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" fall, don't try to st"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"and in fast water due"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" to foot entrapment ris"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"k —"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" instead float on your back fe"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"et-"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"first"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":", toes up, and swim"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" diagonally toward shore"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"."}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"When con"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ditions se"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"em too risky, it's saf"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"er to wait since water levels"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" can drop quickly,"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" or look for a safer cr"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ossing point, bridge,"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" or alternate route — rem"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"embering \"turn around, don"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"'t drown\""}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" and never driving through flo"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"odwater. Other key"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" re"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"minders: tell someone your"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" route be"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"forehand, cross with others"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" when"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" possible, and"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" be ready with"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" dry clothes"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" since cold water dr"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ains strength fast."}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"For kids and pets, I"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" should"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" av"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"oid tethering them to my"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"self and instead carry small "}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ones or choose a different route if"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" the"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" water's"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" above "}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ankle-deep or mo"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ving f"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ast. A rough rule of"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" thumb wor"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"th m"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"entioning: knee-de"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ep moving water can knock an"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" adult down, and an"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ything above mid-thigh"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" is too d"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"angerous even for strong ad"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ults in"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" slow water — so I'll"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" ke"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ep the dep"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"th guidance hedged r"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ather than absolute,"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" and also"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" ask whether they're hi"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"king, driving, or spe"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"aking figuratively before gi"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ving more specific advice."}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"I want"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" to keep this answ"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"er tight,"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" maybe "}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"350-400 words, and I"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" should include standard cr"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ossing technique:"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" fac"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ing slightly upstream ("} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"or across"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" at a sl"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ight angle) while shuff"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ling sideways, un"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"buckling the p"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ack's hip belt before"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" ent"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ering water"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":", and timing cr"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ossings for l"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ower fl"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ow —"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" like"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" cr"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ossing glacial-"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"fed rivers earlier"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" in the day before"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" sn"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"owmelt pe"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"aks the current"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"."}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"signature_delta","signature":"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"}           }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0              }
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"text","text":""}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"The"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" core"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" idea is the same: pick"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" the safest spot, look"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" for hazards, cross de"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"liberately, and wait if"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" it is"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"n't clear. But"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" a river has no signals"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":", and con"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ditions keep changing, so"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" you have to judge more"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" for yourself.\n\n- **"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"Choose the safest place ("}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"your \"crosswalk\""}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"):**\n  - Use a"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" bridge, ferry,"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" or established ford if one"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" exists, even if it means a"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" detour.\n  - If"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" you must wade, p"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ick a wide, straight,"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" shallow stretch where the"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" water sp"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"reads out and"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" slows down"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":".\n  - Avoid"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" narrow ch"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"utes, the outside"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" of bends (de"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ep and fast), and spots"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" just"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" above rapids, waterf"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"alls, or \""}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"strainers\" (f"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"allen trees that"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" let"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" water through but tr"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ap people"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":").\n  - Check down"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"stream. If you slipped"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":", would you end up in cal"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"m water or in a hazard"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"?\n\n- **Scout it"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" (your \"look left-right-"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"left\"):**\n  -"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" Look upstream,"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" downstream, then"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" upstream again"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":". Upstream sh"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ows debris or"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" rising water,"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" and"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" downstream shows hazards"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":".\n  - Jud"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ge depth, speed, cl"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"arity, and temperature."}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" If you can't see the bott"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"om,"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" or the water is muddy,"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" rising, or carrying deb"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ris, don't cross."}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"\n  -"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" Fast water above"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" the"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" knees"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" can knock you down, and an"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ything above m"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"id-thigh is too de"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ep for most people.\n  -"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" After"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" heavy rain,"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" or on"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" snowmelt-"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"fed rivers, levels"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" are usually lowest in the"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" early morning.\n\n- **"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"Prep"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"are (your \"ph"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"one"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" away, earbuds out"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"\"):**\n  - Ke"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ep s"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"turdy shoes on,"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" since barefoot cr"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ossings inv"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ite cuts and slips."}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"\n  - Unbuck"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"le your p"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ack's hip bel"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"t and ch"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"est strap so you can shed"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" it if"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" you fall.\n  -"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" Put electronics and dry cl"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"othes in waterproof b"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ags.\n  - Take"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" a trekking pole or s"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"turdy stick, and p"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ick your"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" route"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" and an exit point downstream"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":".\n\n- **Cross ("}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"your \"walk, don't run"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"\"):**\n  - Face"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" slightly upstream and"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" shuffle sideways with"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" small, slow steps."}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"\n  - Keep three points of"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" contact,"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" such"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" as two feet and a"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" pole, and move one at"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" a time.\n  - Ang"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"le sl"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ightly downstream rather than"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" fighting the current head"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"-on.\n  - In a"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" group, cross one at a time"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":","}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" or link arms with"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" the strongest person on"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" the upstream side.\n  "}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"- Don't tie y"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ourself to"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" a rope unless you"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"'re trained, because"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" it can p"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ull you under.\n\n- **If"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" you fall:**\n  -"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" Don't try to stand up"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" in fast water, since your"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" fo"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ot can get trapped."}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"\n  - Float on your back with"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" your"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" feet downstream and to"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"es up, and ang"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"le toward the shore."}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"\n  - "}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"Ditch your pack if it's"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" dragging you.\n\n- **"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"If in doubt (your \""}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"wait for the next gap\""}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"):**\n  - Wait"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":","}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" because"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" water lev"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"els can drop within hours."}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"\n  - Look for a"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" b"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ridge or a"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" w"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ider, calmer sp"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ot, or turn back."}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"\n  - Never wal"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"k or drive through flooded"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" water."}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" Turn around, don't drown"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":".\n\n- **Extra t"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ips:**\n  - T"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ell someone your plan,"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" and don't cross alone if"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" you can av"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"oid it.\n  -"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" Cold water sa"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ps strength fast, so have"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" dry lay"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ers "}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ready.\n  - Carry"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" small k"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ids and"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" p"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ets or"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" choose another"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" route, and never"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" tether anyone to"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" you."}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"\n  - Follow local war"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"nings and rules.\n\nIf"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" you t"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ell me whether you're hi"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"king, driving, or bo"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ating, and ro"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ughly how wide, deep"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":", and fast the river is,"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" I can tailor this"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":". And if you meant \""}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"crossing the river\""}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" figuratively, I can"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" help with that too."}           }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1              }
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"end_turn","stop_sequence":null,"stop_details":null,"container":null},"usage":{"input_tokens":1807,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":4416,"output_tokens_details":{"thinking_tokens":3330}}            }
+
+event: message_stop
+data: {"type":"message_stop"       }
+

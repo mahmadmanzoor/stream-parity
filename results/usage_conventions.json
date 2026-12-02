@@ -1,0 +1,119 @@
+{
+ "aisdk oai-chat": {
+  "input": {},
+  "output": {
+   "completion_tokens": 2
+  }
+ },
+ "aisdk oai-resp": {
+  "input": {
+   "input_tokens": 15
+  },
+  "output": {
+   "output_tokens": 38
+  }
+ },
+ "aisdk anth": {
+  "input": {
+   "input + cache_read + cache_write": 35,
+   "input + cache_read | input + cache_read + cache_write": 11
+  },
+  "output": {}
+ },
+ "aisdk gem": {
+  "input": {
+   "prompt + tool_use_prompt": 8
+  },
+  "output": {
+   "candidates + thoughts": 71
+  }
+ },
+ "litellm oai-chat": {
+  "input": {},
+  "output": {
+   "completion_tokens": 2
+  }
+ },
+ "litellm oai-resp": {
+  "input": {
+   "input_tokens": 12
+  },
+  "output": {
+   "output_tokens": 32
+  }
+ },
+ "litellm anth": {
+  "input": {
+   "input + cache_read + cache_write": 35,
+   "input + cache_read | input + cache_read + cache_write": 11
+  },
+  "output": {}
+ },
+ "litellm gem": {
+  "input": {
+   "prompt | prompt - cached": 3,
+   "prompt + tool_use_prompt": 5
+  },
+  "output": {
+   "candidates + thoughts": 71
+  }
+ },
+ "langchain oai-chat": {
+  "input": {},
+  "output": {
+   "completion_tokens": 2
+  }
+ },
+ "langchain oai-resp": {
+  "input": {
+   "input_tokens": 15
+  },
+  "output": {
+   "output_tokens": 38
+  }
+ },
+ "langchain anth": {
+  "input": {
+   "input + cache_read + cache_write": 35,
+   "input + cache_read | input + cache_read + cache_write": 11
+  },
+  "output": {}
+ },
+ "langchain gem": {
+  "input": {
+   "prompt + tool_use_prompt": 8
+  },
+  "output": {
+   "candidates + thoughts": 71
+  }
+ },
+ "pydanticai oai-chat": {
+  "input": {},
+  "output": {
+   "completion_tokens": 2
+  }
+ },
+ "pydanticai oai-resp": {
+  "input": {
+   "input_tokens": 15
+  },
+  "output": {
+   "output_tokens": 38
+  }
+ },
+ "pydanticai anth": {
+  "input": {
+   "input + cache_read + cache_write": 35,
+   "input + cache_read | input + cache_read + cache_write": 11
+  },
+  "output": {}
+ },
+ "pydanticai gem": {
+  "input": {
+   "prompt + tool_use_prompt": 8
+  },
+  "output": {
+   "candidates + thoughts": 71
+  }
+ }
+}

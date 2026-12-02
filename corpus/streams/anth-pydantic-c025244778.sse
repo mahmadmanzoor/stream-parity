@@ -1,0 +1,48 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-opus-5-5","id":"msg_011CfeHCMLoPLwmQHoECWKVN","type":"message","role":"assistant","content":[],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":19,"cache_creation_input_tokens":0,"cache_read_input_tokens":6870,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"output_tokens":4,"service_tier":"standard","inference_geo":"global"},"input_transformations":[],"diagnostics":null}       }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"thinking","thinking":"","signature":""}       }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"Both results are the same, so I"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" can summarize this"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" with a single concise line."}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"signature_delta","signature":"CAQS9gQKEAgSGAI4AUIIdGhpbmtpbmcSDEAzuSQMF0JjjMHSjRoMaFR6EGraoKSUfc5bIjAe62oekE/ua7g0Z39jDnmmeX/DRBqPDp1bYXL7Ft5Sq4djdnBm7PtL21q0kSR69FQqkwSkt+qb5tGkGuC1yzX+Z92Wgc6VEAjyBjd85JP5aOWj8cj824QIKHl77oyRupbOsiYebZimvFVfmEDcTA8eUntqtEjMPBpAw2EGQiolG770fJlek/QCpNlW2mH9RwqUJ1/btmjaCn+yYSnZ6REBSJUVoyYmHW//4sLKUioDuremKvdQAJYAPJrnDASpzXtaG5BQyDQPd+G8j5l7q/gz0nEZD06dQXX7kVnx+x48Qyb8sL9juWyP7wbuSnr1A8Jsgnvk1fFIf1y3vkYJUoZ9D9B3c/RzFCE+Hq3bpB1+DvWsx3gcqS4iYhJTR5RWzB26K8xtlyRNbEvgv49sv4fVCliwT38/05DOY2vhsNkl+dmGNJ23RpGV9oQTeFOTQ08SF521h8HMs+T9GpdwmzcCzMtKRh2+NVW71P8ju8V1vNtXjll8DSwkdXM3PEFoL/iMhjPYrwdUN6+3g/xK0DMDSlQZnYezgFEZEanY+Y6l0RW4evyici4xyXfGRIJp+eJH3s4X92aMlKcfMGERXvmBiBtW1K6eH00HoduPMLF43vmeBaZGo6m466aOi4E/GT59My/7yNydlDO8GrrU/9b0iBmtAEpUNIWYZggG/Vm9sQsxHvxbGXhELHzPiMQR2WeCHqD0CngOlyjrC490pvnhaJUD+eT8JCMyk1wLt3qkxslmkaU0kkZ782MabvgeNJigAC5tWK8YAQ=="}    }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0      }
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"text","text":""}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"Paris and"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" Oslo are both 18"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"°C and cloudy."} }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1        }
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"end_turn","stop_sequence":null,"stop_details":null,"container":null},"usage":{"input_tokens":19,"cache_creation_input_tokens":0,"cache_read_input_tokens":6870,"output_tokens":36,"output_tokens_details":{"thinking_tokens":14}}      }
+
+event: message_stop
+data: {"type":"message_stop"     }
+

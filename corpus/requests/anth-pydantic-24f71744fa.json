@@ -1,0 +1,1 @@
+{"max_tokens": 128000, "model": "claude-sonnet-5-5", "cache_control": {"type": "ephemeral", "ttl": "5m"}, "context_management": {"edits": [{"type": "compact_20260112", "trigger": {"type": "input_tokens", "value": 50000}}]}, "stream": true}

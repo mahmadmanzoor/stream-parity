@@ -1,0 +1,1 @@
+{"max_tokens": 128000, "model": "claude-sonnet-5-5", "stream": true, "tool_choice": {"type": "auto"}, "tools": [{"name": "get_file", "description": "", "input_schema": {"additionalProperties": false, "properties": {}, "type": "object"}}]}

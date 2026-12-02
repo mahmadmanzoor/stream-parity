@@ -1,0 +1,66 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-fable-5-1","id":"msg_011CfeHCsCQhnTGm3MjYa6kF","type":"message","role":"assistant","content":[],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":20,"cache_creation_input_tokens":0,"cache_read_input_tokens":6732,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"output_tokens":2,"service_tier":"standard","inference_geo":"global"},"input_transformations":[],"diagnostics":null}         }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"thinking","thinking":"","signature":""}    }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"The"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" inst"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ructions require"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" calling tools one"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" at a time in order, wai"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ting for each result"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":", so I should start with Pa"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ris."}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"signature_delta","signature":"CAQSowUKEAgSGAI4AUIIdGhpbmtpbmcSDJuKZfx8Xkn2MgGxYBoMdRh6ngisXUFMNyEJIjDP/PcDKpvq2GyQxCe/wu1akuZrh9zmdIaqxpsDnJj2Mg7F1UX5eH980DlsjwqbF8kqwATEqHDytJnb3hhS6/1DOxfJgtAP3/IURlFFpH7qVeqGoqmnQ4IZ95oro1/BArA9elkMuW2nztEIpP4xivXCpnjfZjaJAgKn65jxtEiVDmSu8NpPEJFw27oiizw47dUs/RwsShp9/fCiPv6TV8+6LwTD2KJHUUxjb5GFXibXXcjYTvow3FptYZztbpFu59nJVIQ4cDQ3pBsxo2tE8H6sgDivAlq0Ypqf/n8+YmP/dMlvbwgHN8ZN3UnaEOgcF/qkF2JLnbPmUW/PkbfmHeejPOvkaW8WAQI6VPcWsA6ObKrP5V1sGMAlQHPiDeKjpxRqopthtFfiKUc8BUCAQc1EM9+Hp1XUc0Ec/krV6o7Ik0GN+64YuxYvzb6IdosGCoH0jbmjrGYdPatWPkXEGAwjgjXUYX1Udbk3aJ4QFceiClyA7b1s1AWqQTjd34odM5MbhvA1ox9TpmrXZIdNucKf2DNbyxcm6u/7eZmBMvNJA7zZXAI9BNuoMWpbXzZFZAyMEMxKRlykLaLddJ9lN5dxa49ItAJbmVeN88ExI8CFSPEOnq1jCrjEBh2mMEStUXidVsj402ctB3T4aGuncNssT2WIBAtu6+V6PhU5RyS7dB595eZNMBuFVn5Um8GuNts4CgpkiF9DksHKjM1jcNOKnz9NkinelwZS9t5R0diWqs1SCo47NqtCjpaZLKGBxXKg6uSgkjy9LNbbUhfbW4fUHNsNxrPrIrI6iAEHzICOPp2hd0qRkA3WdviIeXmRr+u1SjUYAQ=="}     }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0        }
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"tool_use","id":"toolu_01JJwPJUX9gcAJs44wQxJ28k","name":"get_weather","input":{},"caller":{"type":"direct"}}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":""} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":"{\"city\""}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":": \"Pari"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":"s\"}"}             }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1               }
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"tool_use","stop_sequence":null,"stop_details":null,"container":null},"usage":{"input_tokens":20,"cache_creation_input_tokens":0,"cache_read_input_tokens":6732,"output_tokens":82,"output_tokens_details":{"thinking_tokens":31}}              }
+
+event: message_stop
+data: {"type":"message_stop"            }
+

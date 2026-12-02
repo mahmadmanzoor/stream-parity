@@ -1,0 +1,1 @@
+{"$inferred": true, "tools": [{"type": "function", "name": "getDemand", "description": "getDemand", "parameters": {"type": "object", "properties": {}, "additionalProperties": true}}]}

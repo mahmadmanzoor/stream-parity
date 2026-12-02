@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Same Response, Two Code Paths</title>
+<meta name="description" content="Replay testing of streaming parity in LLM SDKs: the same recorded responses sent as a stream and as one JSON body through four SDKs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root { --paper:#F3F6F8; --ink:#14233A; --soft:#4C5C70; --line:#CBD5DE; --copy:#0F6E8C; --clean:#D6DFE6; --panel:#FFFFFF; }
+@media (prefers-color-scheme: dark) { :root { --paper:#10192A; --ink:#E9EEF3; --soft:#A7B5C4; --line:#2E3D52; --copy:#4FB7D6; --clean:#26344A; --panel:#17233A; } }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--paper); color:var(--ink); font:18px/1.62 "Source Serif 4",Georgia,serif; }
+main { max-width:1040px; margin:0 auto; padding:56px 24px 88px; }
+.col { max-width:680px; }
+h1,h2,h3,.btn,th,caption,figcaption,.who,.status,.tile { font-family:"Libre Franklin",system-ui,sans-serif; }
+h1 { font-size:clamp(34px,6.2vw,62px); line-height:1.06; letter-spacing:-.02em; font-weight:700; margin:0 0 12px; max-width:15ch; }
+.sub { font-size:clamp(19px,2.4vw,24px); line-height:1.35; color:var(--soft); margin:0 0 20px; max-width:34ch; }
+.who { font-size:15px; color:var(--soft); margin:0 0 6px; }
+.who a { color:inherit; }
+.status { font-size:15px; color:var(--soft); margin:0 0 24px; }
+.links { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 48px; padding:0; list-style:none; }
+.btn { display:inline-block; padding:10px 18px; border:1.5px solid var(--ink); border-radius:4px; color:var(--ink); text-decoration:none; font-size:15px; font-weight:500; }
+.btn:hover { background:var(--ink); color:var(--paper); }
+.btn.main { background:var(--ink); color:var(--paper); }
+.btn.main:hover { background:var(--copy); border-color:var(--copy); }
+a { color:var(--copy); }
+a:focus-visible { outline:3px solid var(--copy); outline-offset:2px; }
+h2 { font-size:25px; line-height:1.2; letter-spacing:-.01em; margin:60px 0 12px; }
+h3 { font-size:17px; line-height:1.3; font-weight:700; margin:32px 0 4px; }
+p { margin:0 0 16px; }
+.diagram { display:block; width:100%; height:auto; margin:8px 0 0; max-width:760px; }
+.diagram .box { fill:var(--panel); stroke:var(--ink); stroke-width:1.5; }
+.diagram .goal { fill:var(--ink); stroke:var(--ink); stroke-width:1.5; }
+.diagram text { font:500 17px "Libre Franklin",system-ui,sans-serif; fill:var(--ink); }
+.diagram .goal-t { fill:var(--paper); }
+.diagram .lbl { font-size:15px; fill:var(--soft); }
+.diagram .arrow { stroke:var(--copy); stroke-width:2; fill:none; }
+.diagram .head { fill:var(--copy); }
+.tiles { display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:12px; margin:20px 0 8px; padding:0; list-style:none; }
+.tile { background:var(--panel); border:1px solid var(--line); border-radius:4px; padding:14px 16px; }
+.tile b { display:block; font-size:26px; line-height:1.15; font-weight:700; letter-spacing:-.01em; font-variant-numeric:tabular-nums; }
+.tile span { display:block; font-size:14px; line-height:1.35; color:var(--soft); margin-top:4px; }
+table { border-collapse:collapse; width:100%; margin:20px 0 8px; font-size:16px; font-variant-numeric:tabular-nums; }
+caption { text-align:left; font-size:14px; color:var(--soft); padding-bottom:8px; line-height:1.4; }
+th,td { padding:7px 12px 7px 0; border-bottom:1px solid var(--line); text-align:right; }
+th { font-size:14px; font-weight:500; }
+th:first-child { text-align:left; }
+thead th { font-weight:700; vertical-align:bottom; border-bottom:1.5px solid var(--ink); }
+.find td, .find th { text-align:left; vertical-align:top; }
+.find td:nth-child(3) { text-align:right; }
+.find td:first-child, .find th:first-child, .find td:nth-child(2) { white-space:nowrap; }
+.find td:nth-child(3), .find thead th:nth-child(3) { text-align:right; }
+.note { font:15px/1.45 "Libre Franklin",system-ui,sans-serif; color:var(--soft); margin:8px 0 16px; max-width:68ch; }
+ul.plain { padding-left:22px; margin:0 0 16px; }
+ul.plain li { margin:0 0 10px; }
+pre { background:var(--panel); border:1px solid var(--line); border-radius:4px; padding:14px 16px; overflow-x:auto; font:14px/1.5 ui-monospace,Menlo,monospace; }
+code { font:.88em ui-monospace,Menlo,monospace; }
+.wide { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+footer { margin-top:64px; padding-top:18px; border-top:1px solid var(--line); font-size:15px; color:var(--soft); }
+@media (max-width:560px) { body { font-size:17px; } main { padding:36px 16px 64px; } .links { margin-bottom:36px; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Same Response, Two Code Paths</h1>
+<p class="sub">Replay testing of streaming parity in LLM SDKs</p>
+<p class="who">Muhammad Ahmad. <a href="https://mahmadmanzoor.com">mahmadmanzoor.com</a></p>
+<p class="status">Preprint, not peer reviewed.</p>
+<ul class="links">
+<li><a class="btn main" href="paper.pdf">Paper (PDF)</a></li>
+<li><a class="btn" href="https://github.com/mahmadmanzoor/stream-parity">Code and data</a></li>
+</ul>
+<div class="col">
+<h2>Summary</h2>
+<p>Applications call language models through SDKs. A provider can send a response as one JSON document or as a stream of events, and the SDK has separate code for each.</p>
+<p>This study replays the same real recorded responses both ways through four SDKs (Vercel AI SDK, LiteLLM, LangChain and Pydantic AI) and checks that the two results agree. It also checks that writing the same stream to the network in six different ways changes nothing. Nothing needs to be known about the correct result: the two results only have to equal each other. Every difference was traced to the code that causes it and then checked in a second, independent pass.</p>
+</div>
+<h2>How it works</h2>
+<svg class="diagram" viewBox="0 0 830 250" role="img" aria-label="A recorded stream goes to a replay server. The server sends it to an SDK as a stream and as one JSON body. The two SDK results are compared: same result?">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path class="head" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect class="box" x="4" y="95" width="150" height="60" rx="4"/><text x="79" y="130" text-anchor="middle">Recorded stream</text>
+<path class="arrow" d="M154 125H196" marker-end="url(#ah)"/>
+<rect class="box" x="200" y="95" width="130" height="60" rx="4"/><text x="265" y="130" text-anchor="middle">Replay server</text>
+<path class="arrow" d="M330 112L428 48" marker-end="url(#ah)"/>
+<path class="arrow" d="M330 138L428 202" marker-end="url(#ah)"/>
+<text class="lbl" x="366" y="64" text-anchor="end">as a stream</text>
+<text class="lbl" x="366" y="196" text-anchor="end">as one JSON body</text>
+<rect class="box" x="432" y="18" width="200" height="60" rx="4"/><text x="532" y="53" text-anchor="middle">SDK streaming call</text>
+<rect class="box" x="432" y="172" width="200" height="60" rx="4"/><text x="532" y="207" text-anchor="middle">SDK non-streaming call</text>
+<path class="arrow" d="M632 60L690 100" marker-end="url(#ah)"/>
+<path class="arrow" d="M632 190L690 150" marker-end="url(#ah)"/>
+<rect class="goal" x="694" y="95" width="132" height="60" rx="4"/><text class="goal-t" x="760" y="130" text-anchor="middle">Same result?</text>
+</svg>
+<p class="note">Each recorded stream is replayed twice. Both calls go to the same SDK, and the two results are compared.</p>
+<h2>Key numbers</h2>
+<ul class="tiles">
+<li class="tile"><b>1,158</b><span>recorded streams</span></li>
+<li class="tile"><b>7</b><span>open-source projects they come from</span></li>
+<li class="tile"><b>4</b><span>SDKs tested</span></li>
+<li class="tile"><b>46,320</b><span>SDK runs</span></li>
+<li class="tile"><b>93 of 4,592</b><span>stream versus non-stream comparisons where the SDK gives two different results (2.0%)</span></li>
+<li class="tile"><b>415 of 27,792</b><span>transport runs that differ</span></li>
+<li class="tile"><b>20</b><span>distinct causes traced to code</span></li>
+</ul>
+<h2>Stream versus non-stream</h2>
+<div class="wide" tabindex="0" role="region" aria-label="Recordings where the SDK returns two different results for the same response, out of those compared.">
+<table class="" style="min-width:760px">
+<caption>Recordings where the SDK returns two different results for the same response, out of those compared.</caption>
+<thead><tr><th scope="col">SDK</th><th scope="col">OpenAI Chat Completions</th><th scope="col">OpenAI Responses</th><th scope="col">Anthropic Messages</th><th scope="col">Gemini</th><th scope="col">All</th><th scope="col">Caused by the test rig</th></tr></thead>
+<tbody>
+<tr><th scope="row">Vercel AI SDK</th><td>0 / 149</td><td>0 / 280</td><td>5 / 639</td><td>0 / 80</td><td>5 / 1,148 (0.4%)</td><td>0</td></tr>
+<tr><th scope="row">LiteLLM</th><td>4 / 149</td><td>20 / 280</td><td>3 / 640</td><td>8 / 80</td><td>35 / 1,149 (3.0%)</td><td>40</td></tr>
+<tr><th scope="row">LangChain</th><td>0 / 149</td><td>1 / 280</td><td>46 / 639</td><td>5 / 80</td><td>52 / 1,148 (4.5%)</td><td>21</td></tr>
+<tr><th scope="row">Pydantic AI</th><td>0 / 149</td><td>0 / 279</td><td>1 / 639</td><td>0 / 80</td><td>1 / 1,147 (0.1%)</td><td>2</td></tr>
+</tbody></table></div>
+<p class="note">A further 63 differences were caused by the test rig, not by the SDK, and are not counted above. 23 came from settings of the original requests that the rig did not replay (beta features for Anthropic, structured output for OpenAI, one web-search option); they disappear when the setting is supplied. 40 came from streams recorded without token usage: the body derived from them has no usage either, which OpenAI's real non-streaming endpoint always sends. On those, LiteLLM reports zero tokens when not streaming and a local estimate when streaming.</p>
+<h2>Same stream, written differently</h2>
+<div class="wide" tabindex="0" role="region" aria-label="Recordings whose result differs from the one written in a single piece, summed over the four APIs.">
+<table class="" style="min-width:560px">
+<caption>Recordings whose result differs from the one written in a single piece, summed over the four APIs.</caption>
+<thead><tr><th scope="col">SDK</th><th scope="col">whole</th><th scope="col">bytes</th><th scope="col">utf8</th><th scope="col">crlf</th><th scope="col">comment</th><th scope="col">nospace</th></tr></thead>
+<tbody>
+<tr><th scope="row">Vercel AI SDK</th><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><th scope="row">LiteLLM</th><td>0</td><td>0</td><td>0</td><td>0</td><td>83</td><td>0</td></tr>
+<tr><th scope="row">LangChain</th><td>0</td><td>0</td><td>0</td><td>0</td><td>83</td><td>83</td></tr>
+<tr><th scope="row">Pydantic AI</th><td>0</td><td>0</td><td>0</td><td>0</td><td>83</td><td>83</td></tr>
+</tbody></table></div>
+<p class="note"><code>whole</code>: one write; <code>bytes</code>: cut at random bytes; <code>utf8</code>: cut inside multi-byte characters; <code>crlf</code>: CRLF line endings; <code>comment</code>: an SSE comment line before every event; <code>nospace</code>: no space after the field colon.</p>
+<p class="note">Every nonzero cell is the Gemini recordings.</p>
+<h2>Where an OpenAI refusal ends up</h2>
+<div class="wide" tabindex="0" role="region" aria-label="Where each SDK puts a refusal from the OpenAI APIs.">
+<table class="" style="min-width:640px">
+<caption>Where each SDK puts a refusal from the OpenAI APIs.</caption>
+<thead><tr><th scope="col">SDK</th><th scope="col">Chat Completions not streamed</th><th scope="col">Chat Completions streamed</th><th scope="col">Responses not streamed</th><th scope="col">Responses streamed</th></tr></thead>
+<tbody>
+<tr><th scope="row">Vercel AI SDK</th><td>text</td><td>text</td><td>text</td><td>text</td></tr>
+<tr><th scope="row">LiteLLM</th><td>field</td><td>lost</td><td>lost</td><td>lost</td></tr>
+<tr><th scope="row">LangChain</th><td>field</td><td>lost</td><td>field</td><td>field</td></tr>
+<tr><th scope="row">Pydantic AI</th><td>field</td><td>field</td><td>field</td><td>field</td></tr>
+</tbody></table></div>
+<p class="note"><code>field</code>: a refusal field of the result; <code>text</code>: the answer text; <code>lost</code>: nowhere in the result.</p>
+<p class="note">Replayed without the structured-output setting of the original request. With that setting supplied, LangChain&#x27;s streamed Chat Completions cell becomes field. LiteLLM&#x27;s cells do not change.</p>
+<h2>What was found</h2>
+<p class="note">NS is the non-streamed result, S the streamed result of the same response.</p>
+<h3>Vercel AI SDK (<code>ai</code> 7.0.187, <code>@ai-sdk/anthropic</code> 4.0.113)</h3>
+<div class="wide"><table class="find" style="min-width:560px">
+<thead><tr><th scope="col">Id</th><th scope="col">Format</th><th scope="col">n</th><th scope="col">Description</th></tr></thead>
+<tbody><tr><th scope="row">AI-1</th><td>Anthropic</td><td>3</td><td>A tool-search result arrives without its call (the call was made in an earlier turn), and the BM25 search tool is declared under its wire name <code>tool_search_tool_bm25</code> (with the key used in the SDK's documentation, <code>toolSearch</code>, both calls agree). NS: throws “Tool call not found”. S: returns the result. Both label it as the regex search tool.</td></tr><tr><th scope="row">AI-2</th><td>Anthropic</td><td>1</td><td>A citation of type <code>content_block_location</code> has no <code>file_id</code> key (Anthropic's current API reference declares the key required, so current responses most likely include it). NS: throws “Invalid JSON response”. S: returns the text, without citations, and reports a validation error per chunk.</td></tr><tr><th scope="row">AI-3</th><td>Anthropic</td><td>1</td><td>A tool call is cut off by <code>max_tokens</code>. NS: returns the call with empty arguments. S: returns no call.</td></tr></tbody></table></div>
+<h3>LiteLLM 1.111.1</h3>
+<div class="wide"><table class="find" style="min-width:560px">
+<thead><tr><th scope="col">Id</th><th scope="col">Format</th><th scope="col">n</th><th scope="col">Description</th></tr></thead>
+<tbody><tr><th scope="row">LL-1</th><td>Gemini</td><td>83</td><td>Transport, <code>comment</code>: a comment line makes the stream reader buffer every later event without parsing it. The call returns an empty answer, finish reason <code>stop</code>, and no error.</td></tr><tr><th scope="row">LL-11</th><td>Chat</td><td>4</td><td>The model refuses. NS: refusal text in <code>message.refusal</code>. S: refusal lost, content empty, finish reason <code>stop</code>.</td></tr><tr><th scope="row">LL-3</th><td>Responses</td><td>7</td><td>The answer has <code>url_citation</code> annotations (web search). NS: kept. S: dropped.</td></tr><tr><th scope="row">LL-4</th><td>Gemini</td><td>7</td><td>No thinking-token count is sent. NS: <code>reasoning_tokens</code> is null. S: it is 0 (a difference of representation only).</td></tr><tr><th scope="row">LL-5</th><td>Responses</td><td>6</td><td>The answer has a <code>file_citation</code> or <code>container_file_citation</code> annotation. NS: raises. S: returns the answer.</td></tr><tr><th scope="row">LL-6</th><td>Responses</td><td>4</td><td>The output holds only MCP listing or approval items, or a local shell call. NS: raises “Unknown items”. S: returns an empty answer.</td></tr><tr><th scope="row">LL-7</th><td>Responses</td><td>3</td><td>The output has an <code>apply_patch</code> call. NS: returned as a tool call. S: dropped, and the finish reason is <code>stop</code>.</td></tr><tr><th scope="row">LL-8</th><td>Anthropic</td><td>2</td><td>Thinking is only redacted. NS: <code>reasoning_tokens</code> is null. S: it is 0, although thinking took place.</td></tr><tr><th scope="row">LL-9</th><td>Anthropic</td><td>1</td><td>A tool call's input arrives whole in the block-start event (programmatic tool calling). NS: arguments kept. S: arguments are <code>{}</code>.</td></tr><tr><th scope="row">LL-10</th><td>Gemini</td><td>1</td><td>The response counts tool-use prompt tokens. NS: <code>total_tokens</code> is the provider's total. S: recomputed as prompt plus completion, which leaves them out.</td></tr></tbody></table></div>
+<h3>LangChain (<code>langchain-anthropic</code> 1.7.13, <code>langchain-google-genai</code> 4.5.4, <code>langchain-core</code> 1.8.5)</h3>
+<div class="wide"><table class="find" style="min-width:560px">
+<thead><tr><th scope="col">Id</th><th scope="col">Format</th><th scope="col">n</th><th scope="col">Description</th></tr></thead>
+<tbody><tr><th scope="row">LC-2</th><td>Anthropic</td><td>28</td><td>The response wrote to the prompt cache. NS: the cache-write count sits under per-TTL keys and <code>cache_creation</code> is 0. S: the same count sits in <code>cache_creation</code>.</td></tr><tr><th scope="row">LC-3</th><td>Anthropic</td><td>18</td><td>The final stream event carries only the output count (older recordings; every Claude 4 or later recording repeats the input count). NS: input tokens reported. S: <code>input_tokens</code> is 0.</td></tr><tr><th scope="row">LC-5</th><td>Gemini</td><td>3</td><td>A text part ends in a newline. NS: trailing newlines removed. S: kept. (A fourth affected recording is counted under LC-6.)</td></tr><tr><th scope="row">LC-6</th><td>Gemini</td><td>2</td><td>A later chunk reports a lower token count than an earlier one. NS: final counts. S: keeps the earlier, larger count.</td></tr><tr><th scope="row">LC-7</th><td>Responses</td><td>1</td><td>A function call is cut off by <code>max_output_tokens</code>. NS: an invalid tool call. S: a valid call with repaired arguments.</td></tr></tbody></table></div>
+<h3>Pydantic AI 2.66.0</h3>
+<div class="wide"><table class="find" style="min-width:560px">
+<thead><tr><th scope="col">Id</th><th scope="col">Format</th><th scope="col">n</th><th scope="col">Description</th></tr></thead>
+<tbody><tr><th scope="row">PA-3</th><td>Anthropic</td><td>1</td><td>The response contains a server-side model <code>fallback</code> block (a beta feature; the input is a test fixture). NS: raises <code>AssertionError</code>. S: skips the block and returns.</td></tr></tbody></table></div>
+<h3><code>google-genai</code> 3.6.1, reached through LangChain and Pydantic AI</h3>
+<div class="wide"><table class="find" style="min-width:560px">
+<thead><tr><th scope="col">Id</th><th scope="col">Format</th><th scope="col">n</th><th scope="col">Description</th></tr></thead>
+<tbody><tr><th scope="row">GG-1</th><td>Gemini</td><td>83</td><td>Transport, <code>comment</code> and <code>nospace</code>: the stream reader accepts only lines that start with <code>data:</code> and a space, so the streamed call raises on every recording.</td></tr></tbody></table></div>
+<div class="col">
+<h2>If you build on these SDKs</h2>
+<ul class="plain"><li>A feature checked without streaming is not thereby checked with streaming. Refusals, citations, provider-executed tools and token counts are where the modes differed.</li><li>An empty streamed answer with a normal finish reason does not prove the model said nothing.</li><li>Compare usage numbers across both modes before they feed billing.</li><li>A proxy or gateway that adds SSE keep-alive comments in front of Gemini breaks three of the four SDKs on that format, one of them without an error.</li></ul>
+<h2>Limits</h2>
+<ul class="plain"><li>The non-streamed body is derived from the stream, with the provider&#x27;s own accumulator, and for Gemini with the study&#x27;s own merge rule. One derived body pattern (no token usage at all) caused 40 false differences, which are excluded from the results.</li><li>Request settings are replayed for tools, thinking and token limits only. Settings that were not replayed caused 23 false differences. A second review pass caught them, and they are excluded from the results.</li><li>The recordings come from test suites and are not a sample of production traffic, so the rates describe this corpus.</li><li>Results hold for the SDK versions tested in early December 2026. Some causes may already be fixed.</li></ul>
+<h2>Reproduce</h2>
+<pre><code>python3.12 -m venv .venv &amp;&amp; .venv/bin/pip install -r requirements.txt
+(cd js &amp;&amp; npm ci)
+.venv/bin/python harness/server.py corpus 8787 results/logs/requests.jsonl &amp;
+./run_all.sh
+.venv/bin/python harness/core_compare.py corpus results
+.venv/bin/python harness/usage_conventions.py corpus results
+.venv/bin/python harness/analyze.py corpus results paper/tables
+(cd paper &amp;&amp; tectonic -X compile main.tex)
+.venv/bin/python harness/make_site.py</code></pre>
+<h2>Cite</h2>
+<pre><code>@misc{ahmad2026streamparity,
+  title  = {Same Response, Two Code Paths: Replay Testing of Streaming Parity in LLM SDKs},
+  author = {Ahmad, Muhammad},
+  year   = {2026},
+  note   = {Preprint}
+}</code></pre>
+<footer>Preprint, not peer reviewed.</footer>
+</div>
+</main>
+</body>
+</html>

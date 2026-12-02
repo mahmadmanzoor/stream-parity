@@ -1,0 +1,60 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-sonnet-5-5","id":"msg_011CgksF8iZMKbedBGgdv4cC","type":"message","role":"assistant","content":[],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":45,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"output_tokens":8,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null}   }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"thinking","thinking":"","signature":""}        }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":""}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"signature_delta","signature":"CAQSwgYKEAgTGAI4AUIIdGhpbmtpbmcSDNX66ZP04f/Rbbx0SRoMCwxNfW7YkAvvbi50IjDtfY2RsjmMnNk3ybbI7FGwQWPTxEOZ8YuKkaIqhYuWab6aPuWDCHqdaA7HstwnJ9cq3wUvu21G3O/0zMV6dtYT4GrRiimKXdZioFNCeSdIfs9t+af0DXmta0n5TgY0as+lXSBvWOHKhnZXLGmkVryjqDWQ4/HL0Gm5shB4ZG/FmmUCnXCD14PQ3HMEBL3Ny+C3OXBCzSSh+bqTt1Ro5G9g+/0cJARKF24roBH+JlDUwKQRlEfHIXHOoL9KHPpmCQCH4JF+eE1PFR5+o+CvD+Mw2AZ+f8fqGpDCk6I7EvjdBzWLXAxpoTOEkg3UsZngBJ4ck62lIuoVBfYdEVUKRB/dwLjm35u9k51jZ3xKuJdAofh2Csvsw2Dzg/+D8j6gAF9/a51rd5bVAa9jy1sO23xJ4TxCv/hdrT4LEOTamlgHOfwizStCzcoOx7vfOUI+GLCTFIQFxoH2YPqG8IkbpxsVsCC97GXNY9HiZExiC/YifNmwV1xUL1RRdWdlUhKdQ63vu29ZJb8zFs3uN5flA89ABbeJzqaWVxwps+iF8zd9vt0jGpeEFqQMBK8YhV778mv/cpbyppmLTU8iE5kl5TfsUMuQSynzBc33/1SWRrJTjsDX51Yfwihh4jmiOLEoGdLdOqQREqWqccwreQtzha1YlNhFY2RAV8eLkhQCBCpIkw35oFN3iOu/1ul9Pmqe5MIcK7dqpbT6z8vG+0J7tuTFj/KB6XWd1aRXptIlmZkveMmQGF2cR3l8noyqTZxz45VtISSZ7N7BapJtqpzjmwtVBzLftaexHAjyMcNw5pszSaN0azaGrjQ6uTt0GGyc0pR5CQ2C/iZUC0WztrnNyFVmWolU3f3vX7tfR5+DB89zIg1BTjTvRqe/mTj9/jAUlV/v/LHvECHRNAdFpx8fwS474BmnbWyO8szuISW2+1lnYqlKWaGUJVTVW1n00ZeAJzC7mcNNuKXivZRXq0RcxW5HU+5/1ZgXsZwIgHrgeGIWtTFlh/SHxuCQ8YHqi3XYxmb+asK5xH41a5q6gf4/YkPeVL0YAQ=="}        }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0             }
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"text","text":""}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"**4817 × "}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"2963 = 14,272"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":",771**\n\nCheck"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":": 4817 × 3"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"000 = 14,451,"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"000, and 4817 ×"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" 37 = 178,229"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":", so 14,451,000"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" − 178,229 ="}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" 14,272,771."}            }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1      }
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"end_turn","stop_sequence":null,"stop_details":null,"container":null},"usage":{"input_tokens":45,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":203,"output_tokens_details":{"thinking_tokens":126}}            }
+
+event: message_stop
+data: {"type":"message_stop"        }
+

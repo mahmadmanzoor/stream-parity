@@ -1,0 +1,1 @@
+{"model": "gpt-4o-mini", "stream": true, "text": {"format": {"type": "json_schema", "name": "Foo", "strict": true, "schema": {"properties": {"response": {"title": "Response", "type": "string"}}, "required": ["response"], "type": "object", "additionalProperties": false}}}}

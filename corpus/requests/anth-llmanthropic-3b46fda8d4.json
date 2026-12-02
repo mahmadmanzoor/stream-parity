@@ -1,0 +1,1 @@
+{"max_tokens": 64000, "model": "claude-haiku-4-5-20251001", "temperature": 1.0, "tools": [{"name": "fixed_version", "description": "Return a fixed test version string", "input_schema": {"properties": {}, "type": "object"}}], "thinking": {"type": "enabled", "budget_tokens": 1024, "display": "summarized"}, "stream": true}

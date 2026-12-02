@@ -1,0 +1,60 @@
+event: response.created
+data: {"type":"response.created","response":{"id":"resp_064b9b7cce149ce70069701572fd7081a19e769d451e8ac698","object":"response","created_at":1768953203,"status":"in_progress","background":false,"completed_at":null,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-4o-mini-2024-07-18","output":[],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":null,"summary":null},"safety_identifier":null,"service_tier":"auto","store":true,"temperature":1.0,"text":{"format":{"type":"text"},"verbosity":"medium"},"tool_choice":"auto","tools":[{"type":"function","description":"Get the current weather for a location.","name":"get_weather","parameters":{"properties":{"location":{"title":"Location","type":"string"}},"required":["location"],"additionalProperties":false,"type":"object"},"strict":true}],"top_logprobs":0,"top_p":1.0,"truncation":"disabled","usage":null,"user":null,"metadata":{}},"sequence_number":0}
+
+event: response.in_progress
+data: {"type":"response.in_progress","response":{"id":"resp_064b9b7cce149ce70069701572fd7081a19e769d451e8ac698","object":"response","created_at":1768953203,"status":"in_progress","background":false,"completed_at":null,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-4o-mini-2024-07-18","output":[],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":null,"summary":null},"safety_identifier":null,"service_tier":"auto","store":true,"temperature":1.0,"text":{"format":{"type":"text"},"verbosity":"medium"},"tool_choice":"auto","tools":[{"type":"function","description":"Get the current weather for a location.","name":"get_weather","parameters":{"properties":{"location":{"title":"Location","type":"string"}},"required":["location"],"additionalProperties":false,"type":"object"},"strict":true}],"top_logprobs":0,"top_p":1.0,"truncation":"disabled","usage":null,"user":null,"metadata":{}},"sequence_number":1}
+
+event: response.output_item.added
+data: {"type":"response.output_item.added","item":{"id":"msg_064b9b7cce149ce70069701573e0b481a1a0b72288580a7dad","type":"message","status":"in_progress","content":[],"role":"assistant"},"output_index":0,"sequence_number":2}
+
+event: response.content_part.added
+data: {"type":"response.content_part.added","content_index":0,"item_id":"msg_064b9b7cce149ce70069701573e0b481a1a0b72288580a7dad","output_index":0,"part":{"type":"output_text","annotations":[],"logprobs":[],"text":""},"sequence_number":3}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"The","item_id":"msg_064b9b7cce149ce70069701573e0b481a1a0b72288580a7dad","logprobs":[],"obfuscation":"u3VE1vfT11K9M","output_index":0,"sequence_number":4}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" weather","item_id":"msg_064b9b7cce149ce70069701573e0b481a1a0b72288580a7dad","logprobs":[],"obfuscation":"t8JUO54X","output_index":0,"sequence_number":5}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" in","item_id":"msg_064b9b7cce149ce70069701573e0b481a1a0b72288580a7dad","logprobs":[],"obfuscation":"os3PGXcJbzNKP","output_index":0,"sequence_number":6}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" Mumbai","item_id":"msg_064b9b7cce149ce70069701573e0b481a1a0b72288580a7dad","logprobs":[],"obfuscation":"jehpsyEQF","output_index":0,"sequence_number":7}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" is","item_id":"msg_064b9b7cce149ce70069701573e0b481a1a0b72288580a7dad","logprobs":[],"obfuscation":"EyZVendsUXxoQ","output_index":0,"sequence_number":8}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" currently","item_id":"msg_064b9b7cce149ce70069701573e0b481a1a0b72288580a7dad","logprobs":[],"obfuscation":"ENBDKl","output_index":0,"sequence_number":9}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" ","item_id":"msg_064b9b7cce149ce70069701573e0b481a1a0b72288580a7dad","logprobs":[],"obfuscation":"keLXD8ef2G6YeTe","output_index":0,"sequence_number":10}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"72","item_id":"msg_064b9b7cce149ce70069701573e0b481a1a0b72288580a7dad","logprobs":[],"obfuscation":"6Xae6NV73sQYPk","output_index":0,"sequence_number":11}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"°F","item_id":"msg_064b9b7cce149ce70069701573e0b481a1a0b72288580a7dad","logprobs":[],"obfuscation":"NV2DjbmDrrJ0VD","output_index":0,"sequence_number":12}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" and","item_id":"msg_064b9b7cce149ce70069701573e0b481a1a0b72288580a7dad","logprobs":[],"obfuscation":"h8A3v52bGDhA","output_index":0,"sequence_number":13}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" sunny","item_id":"msg_064b9b7cce149ce70069701573e0b481a1a0b72288580a7dad","logprobs":[],"obfuscation":"GOLi1SxiRh","output_index":0,"sequence_number":14}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":".","item_id":"msg_064b9b7cce149ce70069701573e0b481a1a0b72288580a7dad","logprobs":[],"obfuscation":"P2om2pZbpzqHuUX","output_index":0,"sequence_number":15}
+
+event: response.output_text.done
+data: {"type":"response.output_text.done","content_index":0,"item_id":"msg_064b9b7cce149ce70069701573e0b481a1a0b72288580a7dad","logprobs":[],"output_index":0,"sequence_number":16,"text":"The weather in Mumbai is currently 72°F and sunny."}
+
+event: response.content_part.done
+data: {"type":"response.content_part.done","content_index":0,"item_id":"msg_064b9b7cce149ce70069701573e0b481a1a0b72288580a7dad","output_index":0,"part":{"type":"output_text","annotations":[],"logprobs":[],"text":"The weather in Mumbai is currently 72°F and sunny."},"sequence_number":17}
+
+event: response.output_item.done
+data: {"type":"response.output_item.done","item":{"id":"msg_064b9b7cce149ce70069701573e0b481a1a0b72288580a7dad","type":"message","status":"completed","content":[{"type":"output_text","annotations":[],"logprobs":[],"text":"The weather in Mumbai is currently 72°F and sunny."}],"role":"assistant"},"output_index":0,"sequence_number":18}
+
+event: response.completed
+data: {"type":"response.completed","response":{"id":"resp_064b9b7cce149ce70069701572fd7081a19e769d451e8ac698","object":"response","created_at":1768953203,"status":"completed","background":false,"completed_at":1768953204,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-4o-mini-2024-07-18","output":[{"id":"msg_064b9b7cce149ce70069701573e0b481a1a0b72288580a7dad","type":"message","status":"completed","content":[{"type":"output_text","annotations":[],"logprobs":[],"text":"The weather in Mumbai is currently 72°F and sunny."}],"role":"assistant"}],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":null,"summary":null},"safety_identifier":null,"service_tier":"default","store":true,"temperature":1.0,"text":{"format":{"type":"text"},"verbosity":"medium"},"tool_choice":"auto","tools":[{"type":"function","description":"Get the current weather for a location.","name":"get_weather","parameters":{"properties":{"location":{"title":"Location","type":"string"}},"required":["location"],"additionalProperties":false,"type":"object"},"strict":true}],"top_logprobs":0,"top_p":1.0,"truncation":"disabled","usage":{"input_tokens":80,"input_tokens_details":{"cached_tokens":0},"output_tokens":14,"output_tokens_details":{"reasoning_tokens":0},"total_tokens":94},"user":null,"metadata":{}},"sequence_number":19}
+

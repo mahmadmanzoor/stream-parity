@@ -1,0 +1,1 @@
+{"model": "gpt-5-nano", "stream": true, "tools": [{"type": "code_interpreter", "container": "cntr_685d92c34aa4819180b0c39f10ff14c802dd2cca49a992f7"}]}

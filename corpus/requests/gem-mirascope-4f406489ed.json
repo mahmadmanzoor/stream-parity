@@ -1,0 +1,1 @@
+{"tools": [{"functionDeclarations": [{"description": "A tool that requires a password to retrieve a secret.", "name": "secret_retrieval_tool", "parameters": {"properties": {"password": {"title": "Password", "type": "STRING"}}, "required": ["password"], "type": "OBJECT"}}]}], "generationConfig": {}}

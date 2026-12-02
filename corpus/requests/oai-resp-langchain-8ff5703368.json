@@ -1,0 +1,1 @@
+{"model": "gpt-5", "stream": true, "tools": [{"type": "custom", "name": "execute_code", "description": "Execute python code."}]}

@@ -1,0 +1,19 @@
+\begin{tikzpicture}[font=\footnotesize, >=Latex, node distance=3.5mm,
+  box/.style={draw, rounded corners=1.5pt, align=center, inner sep=3pt, minimum height=7mm},
+  data/.style={box, fill=black!6}, proc/.style={box}]
+\node[data] (rec) {Recorded\\stream $s(r)$};
+\node[proc, right=6mm of rec] (acc) {Provider's own\\accumulator};
+\node[data, right=6mm of acc] (body) {Equivalent\\body $b(r)$};
+\node[proc, below=7mm of acc, minimum width=62mm] (srv) {Replay server (one recording per URL)};
+\node[proc, below left=7mm and -22mm of srv] (s) {SDK streaming call\\$S(s(r))$};
+\node[proc, below right=7mm and -22mm of srv] (g) {SDK non-streaming call\\$G(b(r))$};
+\node[data, below=20mm of srv] (cmp) {Core views equal?};
+\draw[->] (rec) -- (acc);
+\draw[->] (acc) -- (body);
+\draw[->] (rec.south) -- (rec.south |- srv.north);
+\draw[->] (body.south) -- (body.south |- srv.north);
+\draw[->] (srv.south -| s.north) -- node[left, font=\scriptsize]{SSE} (s.north);
+\draw[->] (srv.south -| g.north) -- node[right, font=\scriptsize]{JSON} (g.north);
+\draw[->] (s.south) |- (cmp.west);
+\draw[->] (g.south) |- (cmp.east);
+\end{tikzpicture}

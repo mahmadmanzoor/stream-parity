@@ -1,0 +1,1 @@
+{"$inferred": true, "max_tokens": 4096, "tools": [{"type": "code_execution_20250825", "name": "code_execution"}]}

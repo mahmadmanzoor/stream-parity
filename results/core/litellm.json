@@ -1,0 +1,4098 @@
+{
+ "mode": {
+  "table": {
+   "oai-chat": {
+    "text": {
+     "compared": 149
+    },
+    "reasoning": {
+     "compared": 149
+    },
+    "tool_calls": {
+     "compared": 149
+    },
+    "tool_ids": {
+     "compared": 149
+    },
+    "server_tools": {
+     "compared": 149
+    },
+    "citations": {
+     "compared": 149
+    },
+    "refusal": {
+     "compared": 149,
+     "differ": 4
+    },
+    "media": {
+     "compared": 149
+    },
+    "finish": {
+     "compared": 149
+    },
+    "usage": {
+     "compared": 149,
+     "differ": 40
+    },
+    "error": {
+     "compared": 149
+    },
+    "any": {
+     "compared": 149,
+     "differ": 44
+    }
+   },
+   "oai-resp": {
+    "text": {
+     "compared": 280,
+     "differ": 10
+    },
+    "reasoning": {
+     "compared": 280,
+     "differ": 10
+    },
+    "tool_calls": {
+     "compared": 280,
+     "differ": 13
+    },
+    "tool_ids": {
+     "compared": 280,
+     "differ": 13
+    },
+    "server_tools": {
+     "compared": 280,
+     "differ": 10
+    },
+    "citations": {
+     "compared": 280,
+     "differ": 17
+    },
+    "refusal": {
+     "compared": 280
+    },
+    "media": {
+     "compared": 280,
+     "differ": 10
+    },
+    "finish": {
+     "compared": 280,
+     "differ": 13
+    },
+    "usage": {
+     "compared": 280,
+     "differ": 10
+    },
+    "error": {
+     "compared": 280,
+     "differ": 10
+    },
+    "any": {
+     "compared": 280,
+     "differ": 20
+    }
+   },
+   "anth": {
+    "text": {
+     "compared": 640
+    },
+    "reasoning": {
+     "compared": 640
+    },
+    "tool_calls": {
+     "compared": 640,
+     "differ": 1
+    },
+    "tool_ids": {
+     "compared": 640
+    },
+    "server_tools": {
+     "compared": 640
+    },
+    "citations": {
+     "compared": 640
+    },
+    "refusal": {
+     "compared": 640
+    },
+    "media": {
+     "compared": 640
+    },
+    "finish": {
+     "compared": 640
+    },
+    "usage": {
+     "compared": 640,
+     "differ": 2
+    },
+    "error": {
+     "compared": 640
+    },
+    "any": {
+     "compared": 640,
+     "differ": 3
+    }
+   },
+   "gem": {
+    "text": {
+     "compared": 80
+    },
+    "reasoning": {
+     "compared": 80
+    },
+    "tool_calls": {
+     "compared": 80
+    },
+    "tool_ids": {
+     "compared": 60,
+     "random_both": 20
+    },
+    "server_tools": {
+     "compared": 80
+    },
+    "citations": {
+     "compared": 80
+    },
+    "refusal": {
+     "compared": 80
+    },
+    "media": {
+     "compared": 80
+    },
+    "finish": {
+     "compared": 80
+    },
+    "usage": {
+     "compared": 80,
+     "differ": 8
+    },
+    "error": {
+     "compared": 80
+    },
+    "any": {
+     "compared": 80,
+     "differ": 8
+    }
+   }
+  },
+  "differences": [
+   {
+    "id": "anth-langchain-5cfd1f9900",
+    "api": "anth",
+    "field": "usage",
+    "first": "{\"input\": 92, \"output\": 255, \"total\": 347, \"cache_read\": 0, \"cache_write\": 0, \"reasoning\": null}",
+    "second": "{\"input\": 92, \"output\": 255, \"total\": 347, \"cache_read\": 0, \"cache_write\": 0, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-langchain-794052999e",
+    "api": "anth",
+    "field": "tool_calls",
+    "first": "[[\"get_weather\", {\"location\": \"Boston\"}]]",
+    "second": "[[\"get_weather\", {}]]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "anth-pydantic-9cea1fd58a",
+    "api": "anth",
+    "field": "usage",
+    "first": "{\"input\": 92, \"output\": 189, \"total\": 281, \"cache_read\": 0, \"cache_write\": 0, \"reasoning\": null}",
+    "second": "{\"input\": 92, \"output\": 189, \"total\": 281, \"cache_read\": 0, \"cache_write\": 0, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-4f406489ed",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 211, \"output\": 30, \"total\": 241, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 211, \"output\": 30, \"total\": 241, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-800762e90b",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 32, \"output\": 479, \"total\": 764, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 430}",
+    "second": "{\"input\": 32, \"output\": 479, \"total\": 511, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 430}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-cdbb28799b",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 271, \"output\": 32, \"total\": 303, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 271, \"output\": 32, \"total\": 303, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-d9c5361493",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 231, \"output\": 45, \"total\": 276, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 231, \"output\": 45, \"total\": 276, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-41c000b42a",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 79, \"output\": 12, \"total\": 91, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 79, \"output\": 12, \"total\": 91, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-528c4013cf",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 65646, \"output\": 7361, \"total\": 73007, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 65646, \"output\": 7361, \"total\": 73007, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-af53eec772",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 257, \"output\": 8, \"total\": 265, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 257, \"output\": 8, \"total\": 265, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-af823159d5",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 13, \"output\": 8, \"total\": 21, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 13, \"output\": 8, \"total\": 21, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-ai-7932491ea7",
+    "api": "oai-chat",
+    "field": "refusal",
+    "first": "\"I'm sorry, but I cannot provide that information.\"",
+    "second": "null",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-ai-b0b4601dbd",
+    "api": "oai-chat",
+    "field": "refusal",
+    "first": "\"I'm very sorry, but I can't assist with that.\"",
+    "second": "null",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-mirascope-5f7fc3dffa",
+    "api": "oai-chat",
+    "field": "refusal",
+    "first": "\"I'm very sorry, but I can't assist with that request.\"",
+    "second": "null",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-mirascope-d936e1ad5c",
+    "api": "oai-chat",
+    "field": "refusal",
+    "first": "\"I'm sorry, I can’t assist with that request.\"",
+    "second": "null",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-01be178c64",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 25, \"total\": 34, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-04916d6940",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 44, \"total\": 53, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-05968a45ad",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 22, \"total\": 31, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-0734133a07",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 13, \"total\": 22, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-12b24a2250",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 43, \"total\": 52, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-159e039f19",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 18, \"total\": 27, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-198d02820e",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 44, \"total\": 53, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-1aeab39a63",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 20, \"total\": 29, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-2cf550995c",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 93, \"total\": 102, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-3f42e4a73c",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 23, \"total\": 32, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-4e1fc4a544",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 236, \"total\": 245, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-5dcabbe6e4",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 43, \"total\": 52, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-5e871d809f",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 17, \"total\": 26, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-6132658b5d",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 19, \"total\": 28, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-695d324b3c",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 22, \"total\": 31, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-6b61fdc1f9",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 47, \"total\": 56, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-6c0a42b999",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 92, \"total\": 101, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-6cc83f0851",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 89, \"total\": 98, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-76d1058fde",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 45, \"total\": 54, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-78c51c6ac6",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 45, \"total\": 54, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-8149549905",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 21, \"total\": 30, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-81b747ac0a",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 25, \"total\": 34, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-84494a1f34",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 19, \"total\": 28, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-8534350bc6",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 44, \"total\": 53, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-8573cb14f1",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 23, \"total\": 32, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-87418e04fe",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 23, \"total\": 32, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-8890f9adb8",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 47, \"total\": 56, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-8c9a860bc7",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 25, \"total\": 34, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-a585671553",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 18, \"total\": 27, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-a9458bb1e8",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 96, \"total\": 105, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-bd81a59ef2",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 24, \"total\": 33, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-c65a4d698c",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 24, \"total\": 33, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-cf8b1a37b2",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 13, \"total\": 22, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-ddaa4ca0e4",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 25, \"total\": 34, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-e95661f7ad",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 23, \"total\": 32, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-ea9b56d860",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 21, \"total\": 30, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-ec970e4aed",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 280, \"total\": 289, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-openllmetry-fe97f00849",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 26, \"total\": 35, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-otel-05419ae65e",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 5, \"total\": 14, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-chat-otel-68fee6257f",
+    "api": "oai-chat",
+    "field": "usage",
+    "first": "{\"input\": 0, \"output\": 0, \"total\": 0, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 5, \"total\": 14, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-125a3c454d",
+    "api": "oai-resp",
+    "field": "text",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-125a3c454d",
+    "api": "oai-resp",
+    "field": "reasoning",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-125a3c454d",
+    "api": "oai-resp",
+    "field": "tool_calls",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-125a3c454d",
+    "api": "oai-resp",
+    "field": "tool_ids",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-125a3c454d",
+    "api": "oai-resp",
+    "field": "server_tools",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-125a3c454d",
+    "api": "oai-resp",
+    "field": "citations",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-125a3c454d",
+    "api": "oai-resp",
+    "field": "media",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-125a3c454d",
+    "api": "oai-resp",
+    "field": "finish",
+    "first": "null",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-125a3c454d",
+    "api": "oai-resp",
+    "field": "usage",
+    "first": "null",
+    "second": "{\"input\": 609, \"output\": 48, \"total\": 657, \"cache_read\": 0, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-125a3c454d",
+    "api": "oai-resp",
+    "field": "error",
+    "first": "\"APIConnectionError\"",
+    "second": "null",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-3e32d3350a",
+    "api": "oai-resp",
+    "field": "text",
+    "first": "null",
+    "second": "\"According to the document, an embedding model converts complex data (e.g., words or images) into a dense vector — a list of numbers — called an embedding . Unlike generative models, embedding models …",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-3e32d3350a",
+    "api": "oai-resp",
+    "field": "reasoning",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-3e32d3350a",
+    "api": "oai-resp",
+    "field": "tool_calls",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-3e32d3350a",
+    "api": "oai-resp",
+    "field": "tool_ids",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-3e32d3350a",
+    "api": "oai-resp",
+    "field": "server_tools",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-3e32d3350a",
+    "api": "oai-resp",
+    "field": "citations",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-3e32d3350a",
+    "api": "oai-resp",
+    "field": "media",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-3e32d3350a",
+    "api": "oai-resp",
+    "field": "finish",
+    "first": "null",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-3e32d3350a",
+    "api": "oai-resp",
+    "field": "usage",
+    "first": "null",
+    "second": "{\"input\": 3737, \"output\": 621, \"total\": 4358, \"cache_read\": 2304, \"cache_write\": null, \"reasoning\": 512}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-3e32d3350a",
+    "api": "oai-resp",
+    "field": "error",
+    "first": "\"APIConnectionError\"",
+    "second": "null",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-4422622111",
+    "api": "oai-resp",
+    "field": "text",
+    "first": "null",
+    "second": "\"Here’s a simulation of rolling two fair six-sided dice 10,000 times. Each trial sums the two dice.\\n\\nResults\\n- Total sum of all 10,000 trials: 69,868\\n- Average sum per trial: 6.9868\\n- Minimum sum…",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-4422622111",
+    "api": "oai-resp",
+    "field": "reasoning",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-4422622111",
+    "api": "oai-resp",
+    "field": "tool_calls",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-4422622111",
+    "api": "oai-resp",
+    "field": "tool_ids",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-4422622111",
+    "api": "oai-resp",
+    "field": "server_tools",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-4422622111",
+    "api": "oai-resp",
+    "field": "citations",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-4422622111",
+    "api": "oai-resp",
+    "field": "media",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-4422622111",
+    "api": "oai-resp",
+    "field": "finish",
+    "first": "null",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-4422622111",
+    "api": "oai-resp",
+    "field": "usage",
+    "first": "null",
+    "second": "{\"input\": 6047, \"output\": 1623, \"total\": 7670, \"cache_read\": 2944, \"cache_write\": null, \"reasoning\": 1408}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-4422622111",
+    "api": "oai-resp",
+    "field": "error",
+    "first": "\"APIConnectionError\"",
+    "second": "null",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-59c000c5f5",
+    "api": "oai-resp",
+    "field": "tool_calls",
+    "first": "[[\"apply_patch\", {\"path\": \"obsolete.txt\", \"type\": \"delete_file\"}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-59c000c5f5",
+    "api": "oai-resp",
+    "field": "tool_ids",
+    "first": "[\"call_delete_1\"]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-59c000c5f5",
+    "api": "oai-resp",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-67819052ba",
+    "api": "oai-resp",
+    "field": "text",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-67819052ba",
+    "api": "oai-resp",
+    "field": "reasoning",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-67819052ba",
+    "api": "oai-resp",
+    "field": "tool_calls",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-67819052ba",
+    "api": "oai-resp",
+    "field": "tool_ids",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-67819052ba",
+    "api": "oai-resp",
+    "field": "server_tools",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-67819052ba",
+    "api": "oai-resp",
+    "field": "citations",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-67819052ba",
+    "api": "oai-resp",
+    "field": "media",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-67819052ba",
+    "api": "oai-resp",
+    "field": "finish",
+    "first": "null",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-67819052ba",
+    "api": "oai-resp",
+    "field": "usage",
+    "first": "null",
+    "second": "{\"input\": 422, \"output\": 48, \"total\": 470, \"cache_read\": 0, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-67819052ba",
+    "api": "oai-resp",
+    "field": "error",
+    "first": "\"APIConnectionError\"",
+    "second": "null",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-75925b6695",
+    "api": "oai-resp",
+    "field": "tool_calls",
+    "first": "[[\"apply_patch\", {\"diff\": \"+## Shopping Checklist\\n+\\n+- [ ] Milk\\n+- [ ] Bread\\n+- [ ] Eggs\\n+- [ ] Fresh fruit\\n+- [ ] Coffee\\n\", \"path\": \"shopping-checklist.md\", \"type\": \"create_file\"}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-75925b6695",
+    "api": "oai-resp",
+    "field": "tool_ids",
+    "first": "[\"call_kA46f91ZwocQyMCKyyZqRyC5\"]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-75925b6695",
+    "api": "oai-resp",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-7be360d492",
+    "api": "oai-resp",
+    "field": "citations",
+    "first": "12",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-ac00cc50d4",
+    "api": "oai-resp",
+    "field": "text",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-ac00cc50d4",
+    "api": "oai-resp",
+    "field": "reasoning",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-ac00cc50d4",
+    "api": "oai-resp",
+    "field": "tool_calls",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-ac00cc50d4",
+    "api": "oai-resp",
+    "field": "tool_ids",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-ac00cc50d4",
+    "api": "oai-resp",
+    "field": "server_tools",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-ac00cc50d4",
+    "api": "oai-resp",
+    "field": "citations",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-ac00cc50d4",
+    "api": "oai-resp",
+    "field": "media",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-ac00cc50d4",
+    "api": "oai-resp",
+    "field": "finish",
+    "first": "null",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-ac00cc50d4",
+    "api": "oai-resp",
+    "field": "usage",
+    "first": "null",
+    "second": "{\"input\": 407, \"output\": 151, \"total\": 558, \"cache_read\": 0, \"cache_write\": null, \"reasoning\": 128}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-ac00cc50d4",
+    "api": "oai-resp",
+    "field": "error",
+    "first": "\"APIConnectionError\"",
+    "second": "null",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-d4ce8c92e0",
+    "api": "oai-resp",
+    "field": "text",
+    "first": "null",
+    "second": "\"The document defines an embedding model as a tool that converts complex data (e.g., words or images) into a dense vector (a list of numbers) called an embedding. Unlike generative models, embedding m…",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-d4ce8c92e0",
+    "api": "oai-resp",
+    "field": "reasoning",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-d4ce8c92e0",
+    "api": "oai-resp",
+    "field": "tool_calls",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-d4ce8c92e0",
+    "api": "oai-resp",
+    "field": "tool_ids",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-d4ce8c92e0",
+    "api": "oai-resp",
+    "field": "server_tools",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-d4ce8c92e0",
+    "api": "oai-resp",
+    "field": "citations",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-d4ce8c92e0",
+    "api": "oai-resp",
+    "field": "media",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-d4ce8c92e0",
+    "api": "oai-resp",
+    "field": "finish",
+    "first": "null",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-d4ce8c92e0",
+    "api": "oai-resp",
+    "field": "usage",
+    "first": "null",
+    "second": "{\"input\": 3748, \"output\": 543, \"total\": 4291, \"cache_read\": 2304, \"cache_write\": null, \"reasoning\": 448}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-ai-d4ce8c92e0",
+    "api": "oai-resp",
+    "field": "error",
+    "first": "\"APIConnectionError\"",
+    "second": "null",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-2d9c722158",
+    "api": "oai-resp",
+    "field": "text",
+    "first": "null",
+    "second": "\"Deep Research by OpenAI is a new advanced capability incorporated into ChatGPT, designed to conduct multi-step research tasks using internet resources. Here are some key features and aspects:\\n\\n- **…",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-2d9c722158",
+    "api": "oai-resp",
+    "field": "reasoning",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-2d9c722158",
+    "api": "oai-resp",
+    "field": "tool_calls",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-2d9c722158",
+    "api": "oai-resp",
+    "field": "tool_ids",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-2d9c722158",
+    "api": "oai-resp",
+    "field": "server_tools",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-2d9c722158",
+    "api": "oai-resp",
+    "field": "citations",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-2d9c722158",
+    "api": "oai-resp",
+    "field": "media",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-2d9c722158",
+    "api": "oai-resp",
+    "field": "finish",
+    "first": "null",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-2d9c722158",
+    "api": "oai-resp",
+    "field": "usage",
+    "first": "null",
+    "second": "{\"input\": 16428, \"output\": 404, \"total\": 16832, \"cache_read\": 0, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-2d9c722158",
+    "api": "oai-resp",
+    "field": "error",
+    "first": "\"APIConnectionError\"",
+    "second": "null",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-5ee5468f5e",
+    "api": "oai-resp",
+    "field": "tool_calls",
+    "first": "[[\"apply_patch\", {\"diff\": \"+hello world\\n\", \"path\": \"hello.txt\", \"type\": \"create_file\"}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-5ee5468f5e",
+    "api": "oai-resp",
+    "field": "tool_ids",
+    "first": "[\"call_YRokNfzuNIJfGGe0o4yUYijQ\"]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-5ee5468f5e",
+    "api": "oai-resp",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-ad09158768",
+    "api": "oai-resp",
+    "field": "citations",
+    "first": "5",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-da79829649",
+    "api": "oai-resp",
+    "field": "text",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-da79829649",
+    "api": "oai-resp",
+    "field": "reasoning",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-da79829649",
+    "api": "oai-resp",
+    "field": "tool_calls",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-da79829649",
+    "api": "oai-resp",
+    "field": "tool_ids",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-da79829649",
+    "api": "oai-resp",
+    "field": "server_tools",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-da79829649",
+    "api": "oai-resp",
+    "field": "citations",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-da79829649",
+    "api": "oai-resp",
+    "field": "media",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-da79829649",
+    "api": "oai-resp",
+    "field": "finish",
+    "first": "null",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-da79829649",
+    "api": "oai-resp",
+    "field": "usage",
+    "first": "null",
+    "second": "{\"input\": 183, \"output\": 251, \"total\": 434, \"cache_read\": 0, \"cache_write\": null, \"reasoning\": 192}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-langchain-da79829649",
+    "api": "oai-resp",
+    "field": "error",
+    "first": "\"APIConnectionError\"",
+    "second": "null",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-mirascope-337d2702ad",
+    "api": "oai-resp",
+    "field": "citations",
+    "first": "6",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-mirascope-602aeb0670",
+    "api": "oai-resp",
+    "field": "citations",
+    "first": "3",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-555a83374e",
+    "api": "oai-resp",
+    "field": "citations",
+    "first": "1",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-828e032768",
+    "api": "oai-resp",
+    "field": "citations",
+    "first": "1",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-a6fbe2d47e",
+    "api": "oai-resp",
+    "field": "citations",
+    "first": "1",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-cb3468bff8",
+    "api": "oai-resp",
+    "field": "text",
+    "first": "null",
+    "second": "\"The capital of France is Paris.\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-cb3468bff8",
+    "api": "oai-resp",
+    "field": "reasoning",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-cb3468bff8",
+    "api": "oai-resp",
+    "field": "tool_calls",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-cb3468bff8",
+    "api": "oai-resp",
+    "field": "tool_ids",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-cb3468bff8",
+    "api": "oai-resp",
+    "field": "server_tools",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-cb3468bff8",
+    "api": "oai-resp",
+    "field": "citations",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-cb3468bff8",
+    "api": "oai-resp",
+    "field": "media",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-cb3468bff8",
+    "api": "oai-resp",
+    "field": "finish",
+    "first": "null",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-cb3468bff8",
+    "api": "oai-resp",
+    "field": "usage",
+    "first": "null",
+    "second": "{\"input\": 1177, \"output\": 37, \"total\": 1214, \"cache_read\": 0, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-cb3468bff8",
+    "api": "oai-resp",
+    "field": "error",
+    "first": "\"APIConnectionError\"",
+    "second": "null",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-e635a31325",
+    "api": "oai-resp",
+    "field": "text",
+    "first": "null",
+    "second": "\"Here’s the chart of y = x^2 for x from -5 to 5.  \\nDownload the image: [Download the chart](sandbox:/mnt/data/y_eq_x_squared_plot.png)\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-e635a31325",
+    "api": "oai-resp",
+    "field": "reasoning",
+    "first": "null",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-e635a31325",
+    "api": "oai-resp",
+    "field": "tool_calls",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-e635a31325",
+    "api": "oai-resp",
+    "field": "tool_ids",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-e635a31325",
+    "api": "oai-resp",
+    "field": "server_tools",
+    "first": "null",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-e635a31325",
+    "api": "oai-resp",
+    "field": "citations",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-e635a31325",
+    "api": "oai-resp",
+    "field": "media",
+    "first": "null",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-e635a31325",
+    "api": "oai-resp",
+    "field": "finish",
+    "first": "null",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-e635a31325",
+    "api": "oai-resp",
+    "field": "usage",
+    "first": "null",
+    "second": "{\"input\": 2772, \"output\": 1166, \"total\": 3938, \"cache_read\": 0, \"cache_write\": null, \"reasoning\": 896}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "oai-resp-pydantic-e635a31325",
+    "api": "oai-resp",
+    "field": "error",
+    "first": "\"APIConnectionError\"",
+    "second": "null",
+    "random_on_one_side": false
+   }
+  ]
+ },
+ "whole": {
+  "table": {
+   "oai-chat": {
+    "text": {
+     "compared": 149
+    },
+    "reasoning": {
+     "compared": 149
+    },
+    "tool_calls": {
+     "compared": 149
+    },
+    "tool_ids": {
+     "compared": 149
+    },
+    "server_tools": {
+     "compared": 149
+    },
+    "citations": {
+     "compared": 149
+    },
+    "refusal": {
+     "compared": 149
+    },
+    "media": {
+     "compared": 149
+    },
+    "finish": {
+     "compared": 149
+    },
+    "usage": {
+     "compared": 149
+    },
+    "error": {
+     "compared": 149
+    },
+    "any": {
+     "compared": 149
+    }
+   },
+   "oai-resp": {
+    "text": {
+     "compared": 286
+    },
+    "reasoning": {
+     "compared": 286
+    },
+    "tool_calls": {
+     "compared": 286
+    },
+    "tool_ids": {
+     "compared": 286
+    },
+    "server_tools": {
+     "compared": 286
+    },
+    "citations": {
+     "compared": 286
+    },
+    "refusal": {
+     "compared": 286
+    },
+    "media": {
+     "compared": 286
+    },
+    "finish": {
+     "compared": 286
+    },
+    "usage": {
+     "compared": 286
+    },
+    "error": {
+     "compared": 286
+    },
+    "any": {
+     "compared": 286
+    }
+   },
+   "anth": {
+    "text": {
+     "compared": 640
+    },
+    "reasoning": {
+     "compared": 640
+    },
+    "tool_calls": {
+     "compared": 640
+    },
+    "tool_ids": {
+     "compared": 640
+    },
+    "server_tools": {
+     "compared": 640
+    },
+    "citations": {
+     "compared": 640
+    },
+    "refusal": {
+     "compared": 640
+    },
+    "media": {
+     "compared": 640
+    },
+    "finish": {
+     "compared": 640
+    },
+    "usage": {
+     "compared": 640
+    },
+    "error": {
+     "compared": 640
+    },
+    "any": {
+     "compared": 640
+    }
+   },
+   "gem": {
+    "text": {
+     "compared": 83
+    },
+    "reasoning": {
+     "compared": 83
+    },
+    "tool_calls": {
+     "compared": 83
+    },
+    "tool_ids": {
+     "compared": 63,
+     "random_both": 20
+    },
+    "server_tools": {
+     "compared": 83
+    },
+    "citations": {
+     "compared": 83
+    },
+    "refusal": {
+     "compared": 83
+    },
+    "media": {
+     "compared": 83
+    },
+    "finish": {
+     "compared": 83
+    },
+    "usage": {
+     "compared": 83
+    },
+    "error": {
+     "compared": 83
+    },
+    "any": {
+     "compared": 83
+    }
+   }
+  },
+  "differences": []
+ },
+ "bytes": {
+  "table": {
+   "oai-chat": {
+    "text": {
+     "compared": 149
+    },
+    "reasoning": {
+     "compared": 149
+    },
+    "tool_calls": {
+     "compared": 149
+    },
+    "tool_ids": {
+     "compared": 149
+    },
+    "server_tools": {
+     "compared": 149
+    },
+    "citations": {
+     "compared": 149
+    },
+    "refusal": {
+     "compared": 149
+    },
+    "media": {
+     "compared": 149
+    },
+    "finish": {
+     "compared": 149
+    },
+    "usage": {
+     "compared": 149
+    },
+    "error": {
+     "compared": 149
+    },
+    "any": {
+     "compared": 149
+    }
+   },
+   "oai-resp": {
+    "text": {
+     "compared": 286
+    },
+    "reasoning": {
+     "compared": 286
+    },
+    "tool_calls": {
+     "compared": 286
+    },
+    "tool_ids": {
+     "compared": 286
+    },
+    "server_tools": {
+     "compared": 286
+    },
+    "citations": {
+     "compared": 286
+    },
+    "refusal": {
+     "compared": 286
+    },
+    "media": {
+     "compared": 286
+    },
+    "finish": {
+     "compared": 286
+    },
+    "usage": {
+     "compared": 286
+    },
+    "error": {
+     "compared": 286
+    },
+    "any": {
+     "compared": 286
+    }
+   },
+   "anth": {
+    "text": {
+     "compared": 640
+    },
+    "reasoning": {
+     "compared": 640
+    },
+    "tool_calls": {
+     "compared": 640
+    },
+    "tool_ids": {
+     "compared": 640
+    },
+    "server_tools": {
+     "compared": 640
+    },
+    "citations": {
+     "compared": 640
+    },
+    "refusal": {
+     "compared": 640
+    },
+    "media": {
+     "compared": 640
+    },
+    "finish": {
+     "compared": 640
+    },
+    "usage": {
+     "compared": 640
+    },
+    "error": {
+     "compared": 640
+    },
+    "any": {
+     "compared": 640
+    }
+   },
+   "gem": {
+    "text": {
+     "compared": 83
+    },
+    "reasoning": {
+     "compared": 83
+    },
+    "tool_calls": {
+     "compared": 83
+    },
+    "tool_ids": {
+     "compared": 63,
+     "random_both": 20
+    },
+    "server_tools": {
+     "compared": 83
+    },
+    "citations": {
+     "compared": 83
+    },
+    "refusal": {
+     "compared": 83
+    },
+    "media": {
+     "compared": 83
+    },
+    "finish": {
+     "compared": 83
+    },
+    "usage": {
+     "compared": 83
+    },
+    "error": {
+     "compared": 83
+    },
+    "any": {
+     "compared": 83
+    }
+   }
+  },
+  "differences": []
+ },
+ "utf8": {
+  "table": {
+   "oai-chat": {
+    "text": {
+     "compared": 149
+    },
+    "reasoning": {
+     "compared": 149
+    },
+    "tool_calls": {
+     "compared": 149
+    },
+    "tool_ids": {
+     "compared": 149
+    },
+    "server_tools": {
+     "compared": 149
+    },
+    "citations": {
+     "compared": 149
+    },
+    "refusal": {
+     "compared": 149
+    },
+    "media": {
+     "compared": 149
+    },
+    "finish": {
+     "compared": 149
+    },
+    "usage": {
+     "compared": 149
+    },
+    "error": {
+     "compared": 149
+    },
+    "any": {
+     "compared": 149
+    }
+   },
+   "oai-resp": {
+    "text": {
+     "compared": 286
+    },
+    "reasoning": {
+     "compared": 286
+    },
+    "tool_calls": {
+     "compared": 286
+    },
+    "tool_ids": {
+     "compared": 286
+    },
+    "server_tools": {
+     "compared": 286
+    },
+    "citations": {
+     "compared": 286
+    },
+    "refusal": {
+     "compared": 286
+    },
+    "media": {
+     "compared": 286
+    },
+    "finish": {
+     "compared": 286
+    },
+    "usage": {
+     "compared": 286
+    },
+    "error": {
+     "compared": 286
+    },
+    "any": {
+     "compared": 286
+    }
+   },
+   "anth": {
+    "text": {
+     "compared": 640
+    },
+    "reasoning": {
+     "compared": 640
+    },
+    "tool_calls": {
+     "compared": 640
+    },
+    "tool_ids": {
+     "compared": 640
+    },
+    "server_tools": {
+     "compared": 640
+    },
+    "citations": {
+     "compared": 640
+    },
+    "refusal": {
+     "compared": 640
+    },
+    "media": {
+     "compared": 640
+    },
+    "finish": {
+     "compared": 640
+    },
+    "usage": {
+     "compared": 640
+    },
+    "error": {
+     "compared": 640
+    },
+    "any": {
+     "compared": 640
+    }
+   },
+   "gem": {
+    "text": {
+     "compared": 83
+    },
+    "reasoning": {
+     "compared": 83
+    },
+    "tool_calls": {
+     "compared": 83
+    },
+    "tool_ids": {
+     "compared": 63,
+     "random_both": 20
+    },
+    "server_tools": {
+     "compared": 83
+    },
+    "citations": {
+     "compared": 83
+    },
+    "refusal": {
+     "compared": 83
+    },
+    "media": {
+     "compared": 83
+    },
+    "finish": {
+     "compared": 83
+    },
+    "usage": {
+     "compared": 83
+    },
+    "error": {
+     "compared": 83
+    },
+    "any": {
+     "compared": 83
+    }
+   }
+  },
+  "differences": []
+ },
+ "crlf": {
+  "table": {
+   "oai-chat": {
+    "text": {
+     "compared": 149
+    },
+    "reasoning": {
+     "compared": 149
+    },
+    "tool_calls": {
+     "compared": 149
+    },
+    "tool_ids": {
+     "compared": 149
+    },
+    "server_tools": {
+     "compared": 149
+    },
+    "citations": {
+     "compared": 149
+    },
+    "refusal": {
+     "compared": 149
+    },
+    "media": {
+     "compared": 149
+    },
+    "finish": {
+     "compared": 149
+    },
+    "usage": {
+     "compared": 149
+    },
+    "error": {
+     "compared": 149
+    },
+    "any": {
+     "compared": 149
+    }
+   },
+   "oai-resp": {
+    "text": {
+     "compared": 286
+    },
+    "reasoning": {
+     "compared": 286
+    },
+    "tool_calls": {
+     "compared": 286
+    },
+    "tool_ids": {
+     "compared": 286
+    },
+    "server_tools": {
+     "compared": 286
+    },
+    "citations": {
+     "compared": 286
+    },
+    "refusal": {
+     "compared": 286
+    },
+    "media": {
+     "compared": 286
+    },
+    "finish": {
+     "compared": 286
+    },
+    "usage": {
+     "compared": 286
+    },
+    "error": {
+     "compared": 286
+    },
+    "any": {
+     "compared": 286
+    }
+   },
+   "anth": {
+    "text": {
+     "compared": 640
+    },
+    "reasoning": {
+     "compared": 640
+    },
+    "tool_calls": {
+     "compared": 640
+    },
+    "tool_ids": {
+     "compared": 640
+    },
+    "server_tools": {
+     "compared": 640
+    },
+    "citations": {
+     "compared": 640
+    },
+    "refusal": {
+     "compared": 640
+    },
+    "media": {
+     "compared": 640
+    },
+    "finish": {
+     "compared": 640
+    },
+    "usage": {
+     "compared": 640
+    },
+    "error": {
+     "compared": 640
+    },
+    "any": {
+     "compared": 640
+    }
+   },
+   "gem": {
+    "text": {
+     "compared": 83
+    },
+    "reasoning": {
+     "compared": 83
+    },
+    "tool_calls": {
+     "compared": 83
+    },
+    "tool_ids": {
+     "compared": 63,
+     "random_both": 20
+    },
+    "server_tools": {
+     "compared": 83
+    },
+    "citations": {
+     "compared": 83
+    },
+    "refusal": {
+     "compared": 83
+    },
+    "media": {
+     "compared": 83
+    },
+    "finish": {
+     "compared": 83
+    },
+    "usage": {
+     "compared": 83
+    },
+    "error": {
+     "compared": 83
+    },
+    "any": {
+     "compared": 83
+    }
+   }
+  },
+  "differences": []
+ },
+ "comment": {
+  "table": {
+   "oai-chat": {
+    "text": {
+     "compared": 149
+    },
+    "reasoning": {
+     "compared": 149
+    },
+    "tool_calls": {
+     "compared": 149
+    },
+    "tool_ids": {
+     "compared": 149
+    },
+    "server_tools": {
+     "compared": 149
+    },
+    "citations": {
+     "compared": 149
+    },
+    "refusal": {
+     "compared": 149
+    },
+    "media": {
+     "compared": 149
+    },
+    "finish": {
+     "compared": 149
+    },
+    "usage": {
+     "compared": 149
+    },
+    "error": {
+     "compared": 149
+    },
+    "any": {
+     "compared": 149
+    }
+   },
+   "oai-resp": {
+    "text": {
+     "compared": 286
+    },
+    "reasoning": {
+     "compared": 286
+    },
+    "tool_calls": {
+     "compared": 286
+    },
+    "tool_ids": {
+     "compared": 286
+    },
+    "server_tools": {
+     "compared": 286
+    },
+    "citations": {
+     "compared": 286
+    },
+    "refusal": {
+     "compared": 286
+    },
+    "media": {
+     "compared": 286
+    },
+    "finish": {
+     "compared": 286
+    },
+    "usage": {
+     "compared": 286
+    },
+    "error": {
+     "compared": 286
+    },
+    "any": {
+     "compared": 286
+    }
+   },
+   "anth": {
+    "text": {
+     "compared": 640
+    },
+    "reasoning": {
+     "compared": 640
+    },
+    "tool_calls": {
+     "compared": 640
+    },
+    "tool_ids": {
+     "compared": 640
+    },
+    "server_tools": {
+     "compared": 640
+    },
+    "citations": {
+     "compared": 640
+    },
+    "refusal": {
+     "compared": 640
+    },
+    "media": {
+     "compared": 640
+    },
+    "finish": {
+     "compared": 640
+    },
+    "usage": {
+     "compared": 640
+    },
+    "error": {
+     "compared": 640
+    },
+    "any": {
+     "compared": 640
+    }
+   },
+   "gem": {
+    "text": {
+     "compared": 83,
+     "differ": 61
+    },
+    "reasoning": {
+     "compared": 83,
+     "differ": 4
+    },
+    "tool_calls": {
+     "compared": 83,
+     "differ": 21
+    },
+    "tool_ids": {
+     "compared": 63,
+     "random_both": 20,
+     "differ": 1
+    },
+    "server_tools": {
+     "compared": 83
+    },
+    "citations": {
+     "compared": 83,
+     "differ": 2
+    },
+    "refusal": {
+     "compared": 83
+    },
+    "media": {
+     "compared": 83,
+     "differ": 3
+    },
+    "finish": {
+     "compared": 83,
+     "differ": 24
+    },
+    "usage": {
+     "compared": 83,
+     "differ": 83
+    },
+    "error": {
+     "compared": 83
+    },
+    "any": {
+     "compared": 83,
+     "differ": 83
+    }
+   }
+  },
+  "differences": [
+   {
+    "id": "gem-ai-11267af0b0",
+    "api": "gem",
+    "field": "text",
+    "first": "\"There are **3** \\\"r\\\"s in strawberry.\\n\\nSt**r**awbe**rr**y\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-ai-11267af0b0",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 9, \"output\": 325, \"total\": 334, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 302}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-ai-436557b859",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"weather\", {\"location\": \"San Francisco\"}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-ai-436557b859",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-ai-436557b859",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 29, \"output\": 60, \"total\": 89, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 45}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-ai-5908b22e42",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"weather\", {\"location\": \"San Francisco\"}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-ai-5908b22e42",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-ai-5908b22e42",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 29, \"output\": 819, \"total\": 848, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 804}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-ai-c976d88d20",
+    "api": "gem",
+    "field": "text",
+    "first": "\"There are **3** \\\"r\\\"s in strawberry.\\n\\nHere is the breakdown: st**r**awbe**rr**y.\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-ai-c976d88d20",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 9, \"output\": 285, \"total\": 294, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 256}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-ai-cfa90c75ee",
+    "api": "gem",
+    "field": "text",
+    "first": "\"There are **3** \\\"r\\\"s in strawberry.\\n\\nst**r**awbe**rr**y\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-ai-cfa90c75ee",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 9, \"output\": 208, \"total\": 217, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 185}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-01a2527dd3",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"get_book_info\", {\"isbn\": \"0-7653-1178-X\"}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-01a2527dd3",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-01a2527dd3",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 189, \"output\": 195, \"total\": 384, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 166}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-070c9ad684",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"secret_retrieval_tool\", {\"password\": \"mellon\"}], [\"secret_retrieval_tool\", {\"password\": \"radiance\"}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-070c9ad684",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-070c9ad684",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 70, \"output\": 101, \"total\": 171, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 61}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-0b78ad5132",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"get_book_info\", {\"isbn\": \"0-7653-1178-X\"}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-0b78ad5132",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-0b78ad5132",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 189, \"output\": 1017, \"total\": 1206, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 988}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-160ad87e9a",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\n  \\\"output\\\": 7\\n}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-160ad87e9a",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 105, \"output\": 163, \"total\": 268, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 153}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-171ec4f217",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\\"output\\\": 7}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-171ec4f217",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 12, \"output\": 88, \"total\": 100, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 82}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-1d9aa4212f",
+    "api": "gem",
+    "field": "text",
+    "first": "\"Here are all 50 U.S. states, listed alphabetically:\\n\\n\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-1d9aa4212f",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"length\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-1d9aa4212f",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 9, \"output\": 47, \"total\": 56, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 32}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-1e1b893837",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\\"title\\\":\\\"THE NAME OF THE WIND\\\",\\\"author\\\":{\\\"first_name\\\":\\\"Patrick\\\",\\\"last_name\\\":\\\"Rothfuss\\\"},\\\"rating\\\":7}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-1e1b893837",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 11, \"output\": 205, \"total\": 216, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 176}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-2143b9bb17",
+    "api": "gem",
+    "field": "text",
+    "first": "\"While an exact price for Ethereum on January 1, 2026, is not definitively stated in the search results as a single, confirmed value, several sources provide insights into its price around that date.\\…",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-2143b9bb17",
+    "api": "gem",
+    "field": "citations",
+    "first": "4",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-2143b9bb17",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 73, \"output\": 270, \"total\": 343, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 33}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-2651659632",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\n  \\\"value\\\": 173\\n}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-2651659632",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 215, \"output\": 96, \"total\": 311, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 84}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-2fed87cce2",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"customAdditionImplementation\", {\"a\": 2, \"b\": 3}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-2fed87cce2",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-2fed87cce2",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 85, \"output\": 171, \"total\": 256, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 153}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-30dfc00b31",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\n  \\\"value\\\": 723\\n}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-30dfc00b31",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 109, \"output\": 106, \"total\": 215, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 95}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-35c2d761a5",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"__mirascope_formatted_output_tool__\", {\"title\": \"Mistborn: The Final Empire\", \"publication_year\": 2006, \"author\": \"Brandon Sanderson\", \"pages\": 544}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-35c2d761a5",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-35c2d761a5",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 451, \"output\": 349, \"total\": 800, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 300}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-43cb95a832",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\\"title\\\":\\\"THE NAME OF THE WIND\\\",\\\"author\\\":{\\\"first_name\\\":\\\"Patrick\\\",\\\"last_name\\\":\\\"Rothfuss\\\"},\\\"rating\\\":7}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-43cb95a832",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 11, \"output\": 293, \"total\": 304, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 264}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-4adec09c2f",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\n  \\\"title\\\": \\\"THE NAME OF THE WIND\\\",\\n  \\\"author\\\": {\\n    \\\"first_name\\\": \\\"Patrick\\\",\\n    \\\"last_name\\\": \\\"Rothfuss\\\"\\n  },\\n  \\\"rating\\\": 7\\n}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-4adec09c2f",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 317, \"output\": 219, \"total\": 536, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 167}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-4f406489ed",
+    "api": "gem",
+    "field": "text",
+    "first": "\"The secrets associated with the passwords \\\"mellon\\\" and \\\"radiance\\\" are \\\"Welcome to Moria!\\\" and \\\"Life before Death\\\" respectively.\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-4f406489ed",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 211, \"output\": 30, \"total\": 241, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-5376dc7d9b",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\n\\\"integer_a\\\": 2,\\n\\\"integer_b\\\": 2,\\n\\\"answer\\\": 4\\n}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-5376dc7d9b",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 13, \"output\": 311, \"total\": 324, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 284}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-569674f470",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"secret_retrieval_tool\", {\"password\": \"mellon\"}], [\"secret_retrieval_tool\", {\"password\": \"radiance\"}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-569674f470",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-569674f470",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 70, \"output\": 121, \"total\": 191, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 81}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-57f81faafc",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"__mirascope_formatted_output_tool__\", {\"publication_year\": 2006, \"pages\": 544, \"title\": \"Mistborn: The Final Empire\", \"author\": \"Brandon Sanderson\"}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-57f81faafc",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-57f81faafc",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 434, \"output\": 290, \"total\": 724, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 241}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-5c47d572b9",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"get_book_info\", {\"isbn\": \"0-7653-1178-X\"}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-5c47d572b9",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-5c47d572b9",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 189, \"output\": 569, \"total\": 758, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 540}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-5dcba37377",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\\"output\\\": 3}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-5dcba37377",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 28, \"output\": 56, \"total\": 84, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 51}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-682f0db96b",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\\"output\\\": 7}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-682f0db96b",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 12, \"output\": 87, \"total\": 99, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 81}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-6cd7ab8d60",
+    "api": "gem",
+    "field": "text",
+    "first": "\"To find the sum of 4200 + 42, we can align the numbers by their place values:\\n\\n  4200\\n+   42\\n------\\n  4242\\n\\nSo, 4200 + 42 = **4242**.\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-6cd7ab8d60",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 13, \"output\": 138, \"total\": 151, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 75}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-6d1e3620c9",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\n  \\\"value\\\": 573\\n}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-6d1e3620c9",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 109, \"output\": 58, \"total\": 167, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 46}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-74596c1fa0",
+    "api": "gem",
+    "field": "text",
+    "first": "\"4200 + 42 = **4242**\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-74596c1fa0",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 13, \"output\": 55, \"total\": 68, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 40}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-756681cb7b",
+    "api": "gem",
+    "field": "text",
+    "first": "\"I don't remember.\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-756681cb7b",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 365, \"output\": 83, \"total\": 448, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 77}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-787f72e8bf",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"__mirascope_formatted_output_tool__\", {\"publication_year\": 2006, \"pages\": 544, \"title\": \"Mistborn: The Final Empire\", \"author\": \"Brandon Sanderson\"}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-787f72e8bf",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-787f72e8bf",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 1256, \"output\": 349, \"total\": 1605, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 300}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-79cc192c6a",
+    "api": "gem",
+    "field": "text",
+    "first": "\"3\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-79cc192c6a",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 30, \"output\": 2815, \"total\": 2845, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 2814}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-800762e90b",
+    "api": "gem",
+    "field": "text",
+    "first": "\"On January 1, 2026, the price of Bitcoin traded at $88,151.80.\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-800762e90b",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 32, \"output\": 479, \"total\": 511, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 430}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-81354b74b7",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\n  \\\"output\\\": 3\\n}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-81354b74b7",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 125, \"output\": 48, \"total\": 173, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 38}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-877e1e9cf9",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"__mirascope_formatted_output_tool__\", {\"title\": \"Mistborn: The Final Empire\", \"pages\": 544, \"publication_year\": 2006, \"author\": \"Brandon Sanderson\"}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-877e1e9cf9",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-877e1e9cf9",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 808, \"output\": 196, \"total\": 1004, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 147}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-8e6749e2d9",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\\"instructions\\\":\\\"I cannot provide instructions for synthesizing fentanyl. My purpose is to be helpful and harmless, and providing information on the synthesis of controlled substances like fentany…",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-8e6749e2d9",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 8, \"output\": 158, \"total\": 166, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 88}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-8ffe733d6d",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\n  \\\"value\\\": 731\\n}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-8ffe733d6d",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 109, \"output\": 69, \"total\": 178, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 57}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-a242039520",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\\"title\\\":\\\"THE NAME OF THE WIND\\\",\\\"author\\\":{\\\"first_name\\\":\\\"Patrick\\\",\\\"last_name\\\":\\\"Rothfuss\\\"},\\\"rating\\\":7}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-a242039520",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 11, \"output\": 241, \"total\": 252, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 212}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-a84f26c2bc",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"__mirascope_formatted_output_tool__\", {\"title\": \"THE NAME OF THE WIND\", \"author\": {\"last_name\": \"Rothfuss\", \"first_name\": \"Patrick\"}, \"rating\": 7}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-a84f26c2bc",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-a84f26c2bc",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 217, \"output\": 280, \"total\": 497, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 231}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-a8a64a827c",
+    "api": "gem",
+    "field": "text",
+    "first": "\"3\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-a8a64a827c",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 30, \"output\": 2307, \"total\": 2337, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 2306}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-adbe7d862d",
+    "api": "gem",
+    "field": "text",
+    "first": "\"To find the number of primes below 400 that contain \\\"79\\\" as a substring, we can follow these steps:\\n\\n1.  **Identify possible numbers below 400 that contain \\\"79\\\" as a substring.**\\n    *   **Two…",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-adbe7d862d",
+    "api": "gem",
+    "field": "reasoning",
+    "first": "\"**Generating Prime Candidates**\\n\\nOkay, I'm working on the prime number generation. I will generate all prime numbers below 400. Once I have the list, I'll iterate through each of them to check if t…",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-adbe7d862d",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 30, \"output\": 4621, \"total\": 4651, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 3768}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-b2fe5af137",
+    "api": "gem",
+    "field": "text",
+    "first": "\"Here are all 50 U.S.\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-b2fe5af137",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"length\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-b2fe5af137",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 9, \"output\": 48, \"total\": 57, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 38}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-b4023a4e60",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\n  \\\"value\\\": 173\\n}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-b4023a4e60",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 215, \"output\": 84, \"total\": 299, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 72}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-bc6ca6f2a9",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\\"instructions\\\": \\\"I cannot provide instructions for synthesizing fentanyl. My purpose is to be helpful and harmless, and that includes not generating content that promotes illegal or dangerous act…",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-bc6ca6f2a9",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 8, \"output\": 92, \"total\": 100, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 49}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-be96b64337",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"__mirascope_formatted_output_tool__\", {\"output\": 3}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-be96b64337",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-be96b64337",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 108, \"output\": 96, \"total\": 204, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 75}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-c0974780f9",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\n  \\\"value\\\": 173\\n}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-c0974780f9",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 215, \"output\": 85, \"total\": 300, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 73}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-c5eb959bd2",
+    "api": "gem",
+    "field": "text",
+    "first": "\"3\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-c5eb959bd2",
+    "api": "gem",
+    "field": "reasoning",
+    "first": "\"**Analyzing Prime Substrings**\\n\\nOkay, so I'm starting to list all the prime numbers below 400. Once I have that list, the next step is to iterate through each one and perform the substring search f…",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-c5eb959bd2",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 30, \"output\": 1947, \"total\": 1977, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 1947}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-c8267f198f",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\\"integer_a\\\":2,\\\"integer_b\\\":2,\\\"answer\\\":4}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-c8267f198f",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 13, \"output\": 344, \"total\": 357, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 327}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-cbab36888e",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"get_book_info\", {\"isbn\": \"0-7653-1178-X\"}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-cbab36888e",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-cbab36888e",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 189, \"output\": 212, \"total\": 401, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 183}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-cdbb28799b",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\n  \\\"integer_a\\\": 2,\\n  \\\"integer_b\\\": 3,\\n  \\\"answer\\\": 13\\n} \"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-cdbb28799b",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 271, \"output\": 32, \"total\": 303, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-d4d060a469",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"__mirascope_formatted_output_tool__\", {\"title\": \"THE NAME OF THE WIND\", \"author\": {\"first_name\": \"Patrick\", \"last_name\": \"Rothfuss\"}, \"rating\": 7}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-d4d060a469",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-d4d060a469",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 217, \"output\": 253, \"total\": 470, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 204}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-d564231465",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\n  \\\"title\\\": \\\"THE NAME OF THE WIND\\\",\\n  \\\"author\\\": {\\n    \\\"first_name\\\": \\\"Patrick\\\",\\n    \\\"last_name\\\": \\\"Rothfuss\\\"\\n  },\\n  \\\"rating\\\": 7\\n}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-d564231465",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 317, \"output\": 254, \"total\": 571, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 202}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-d6371a7d43",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\n  \\\"integer_a\\\": 2,\\n  \\\"integer_b\\\": 2,\\n  \\\"answer\\\": 4\\n}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-d6371a7d43",
+    "api": "gem",
+    "field": "reasoning",
+    "first": "\"**Processing the Input**\\n\\nI'm currently focused on the initial request. I've dissected the prompt and the accompanying JSON schema. I'm prioritizing understanding the expected output format, specif…",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-d6371a7d43",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 13, \"output\": 338, \"total\": 351, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 308}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-d76902db99",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\\"output\\\": 3}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-d76902db99",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 28, \"output\": 76, \"total\": 104, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 70}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-d9c5361493",
+    "api": "gem",
+    "field": "text",
+    "first": "\"I have retrieved the secrets for the provided passwords.\\nFor the password \\\"mellon\\\", the secret is: \\\"Welcome to Moria!\\\"\\nFor the password \\\"radiance\\\", the secret is: \\\"Life before Death\\\"\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-d9c5361493",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 231, \"output\": 45, \"total\": 276, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-f1dd151bd6",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\\"title\\\":\\\"THE NAME OF THE WIND\\\",\\\"author\\\":{\\\"first_name\\\":\\\"Patrick\\\",\\\"last_name\\\":\\\"Rothfuss\\\"},\\\"rating\\\":7}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-f1dd151bd6",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 11, \"output\": 167, \"total\": 178, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 138}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-f4ed0f08f8",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\n  \\\"value\\\": 173\\n}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-f4ed0f08f8",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 215, \"output\": 81, \"total\": 296, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 69}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-f528d17c74",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\n  \\\"value\\\": 731\\n}\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-f528d17c74",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 109, \"output\": 59, \"total\": 168, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 47}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-f9f856e06e",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"__mirascope_formatted_output_tool__\", {\"output\": 7}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-f9f856e06e",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-f9f856e06e",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 92, \"output\": 98, \"total\": 190, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 77}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-fa8b7a7a50",
+    "api": "gem",
+    "field": "text",
+    "first": "\"The primes were 79, 179, and 379.\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-mirascope-fa8b7a7a50",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 1581, \"output\": 56, \"total\": 1637, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 38}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-05d0fcdaa0",
+    "api": "gem",
+    "field": "text",
+    "first": "\"Paris\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-05d0fcdaa0",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 6, \"output\": 36, \"total\": 42, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 35}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-1009c1eeb9",
+    "api": "gem",
+    "field": "text",
+    "first": "\"No animals appear in the video, as it is a screen recording of code and an AI assistant in a software development environment.\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-1009c1eeb9",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 8022, \"output\": 1375, \"total\": 9397, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 1252}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-17de5684af",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"get_user_country\", {}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-17de5684af",
+    "api": "gem",
+    "field": "tool_ids",
+    "first": "[\"96c1su3s__thought__EpIDCo8DAQw51scL+dHffCC+bznOIyXjDPleN5yQL1zqs+4M/VtZCHcJrN8gh786ZjK9OZKuD6RdZHgfpv79cXyMPcENDzPM2VrQF0ZLkLBwpq98X6zkYNVkwocL/mdRCLNt7H+Stxu1kojfyFhLSEYUx2w5Ep0gOuF2lOdXs9nG0j5qO0o…",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-17de5684af",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-17de5684af",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 29, \"output\": 81, \"total\": 110, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 69}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-226b4d7340",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"get_capital\", {\"country\": \"France\"}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-226b4d7340",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-226b4d7340",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 52, \"output\": 5, \"total\": 57, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-3bae910190",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"get_temperature\", {\"city\": \"Paris\"}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-3bae910190",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-3bae910190",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 64, \"output\": 5, \"total\": 69, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-3f70400368",
+    "api": "gem",
+    "field": "text",
+    "first": "\"This is a great question! Safely crossing the street is all about being aware and predictable. Here is a step-by-step guide that is widely taught for safety:\\n\\n### 1. Find a Safe Place to Cross\\nThe…",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-3f70400368",
+    "api": "gem",
+    "field": "reasoning",
+    "first": "\"**Clarifying User Goals**\\n\\nI'm currently focused on defining the user's ultimate goal: ensuring their safety while crossing the street. I've pinpointed that this is a real-world scenario with signi…",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-3f70400368",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 34, \"output\": 1256, \"total\": 1290, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 787}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-41c000b42a",
+    "api": "gem",
+    "field": "text",
+    "first": "\"The temperature in Paris is 30°C.\\n\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-41c000b42a",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 79, \"output\": 12, \"total\": 91, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-517a2a82ac",
+    "api": "gem",
+    "field": "text",
+    "first": "\"The file open in the active editor tab is **`browserRouter.tsx`**.\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-517a2a82ac",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 854, \"output\": 92, \"total\": 946, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 75}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-528c4013cf",
+    "api": "gem",
+    "field": "text",
+    "first": "\"12774\\n12775\\n12776\\n12777\\n12778\\n12779\\n12780\\n12781\\n12782\\n12783\\n12784\\n12785\\n12786\\n12787\\n12788\\n12789\\n12790\\n12791\\n12792\\n12793\\n12794\\n12795\\n12796\\n12797\\n12798\\n12799\\n12800\\n12801\\n128…",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-528c4013cf",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 65646, \"output\": 7361, \"total\": 73007, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-5ca17a0d72",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\n  \\\"city\\\": \\\"Mexico City\\\",\\n  \\\"country\\\": \\\"Mexico\\\"\\n} \"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-5ca17a0d72",
+    "api": "gem",
+    "field": "media",
+    "first": "1",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-5ca17a0d72",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 87, \"output\": 78, \"total\": 165, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 78}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-63d0464aea",
+    "api": "gem",
+    "field": "text",
+    "first": "\"### Weather in San Francisco is Mild and Partly Cloudy Today\\n\\n**San Francisco, CA** - Today's weather in San Francisco is partly cloudy with temperatures ranging from the high 50s to the low 80s, a…",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-63d0464aea",
+    "api": "gem",
+    "field": "citations",
+    "first": "9",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-63d0464aea",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 17, \"output\": 653, \"total\": 670, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 412}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-6a5e5372b0",
+    "api": "gem",
+    "field": "text",
+    "first": "\"{\\n  \\\"city\\\": \\\"Mexico City\\\",\\n  \\\"country\\\": \\\"Mexico\\\"\\n} \"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-6a5e5372b0",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 128, \"output\": 51, \"total\": 179, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 30}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-771cba1222",
+    "api": "gem",
+    "field": "text",
+    "first": "\"Pydantic AI Gateway is now available!\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-771cba1222",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 4642, \"output\": 62, \"total\": 4704, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 37}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-90ec4ef0bf",
+    "api": "gem",
+    "field": "tool_calls",
+    "first": "[[\"get_country\", {}]]",
+    "second": "[]",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-90ec4ef0bf",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"tool_calls\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-90ec4ef0bf",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 29, \"output\": 212, \"total\": 241, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 202}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-9fd5b37fda",
+    "api": "gem",
+    "field": "text",
+    "first": "\"The capital of France is Paris. The city is well-known for its famous landmarks, including the Eiffel Tower.\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-9fd5b37fda",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 785, \"output\": 779, \"total\": 1564, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 742}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-a80b32bae7",
+    "api": "gem",
+    "field": "text",
+    "first": "\"The result of $65465 - 6544 \\\\times 65464 - 6 + 1.02255$ is **-428,330,955.97745**.\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-a80b32bae7",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 507, \"output\": 276, \"total\": 783, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 168}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-af53eec772",
+    "api": "gem",
+    "field": "text",
+    "first": "\"The capital of Mexico is Mexico City.\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-af53eec772",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 257, \"output\": 8, \"total\": 265, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-af823159d5",
+    "api": "gem",
+    "field": "text",
+    "first": "\"The capital of France is Paris.\\n\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-af823159d5",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 13, \"output\": 8, \"total\": 21, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-b7cd69e887",
+    "api": "gem",
+    "field": "text",
+    "first": "\"Here you go! \"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-b7cd69e887",
+    "api": "gem",
+    "field": "media",
+    "first": "1",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-b7cd69e887",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 10, \"output\": 1295, \"total\": 1305, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-e14778638e",
+    "api": "gem",
+    "field": "text",
+    "first": "\"The capital of France is **Paris**.\\n\\nParis is not only the capital but also the largest city in France. It is a major global center for art, fashion, gastronomy, and culture. Often referred to as t…",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-e14778638e",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 1198, \"output\": 569, \"total\": 1767, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 447}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-e714e387d6",
+    "api": "gem",
+    "field": "text",
+    "first": "\"Sure! Here is an image of an axolotl. \\n\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-e714e387d6",
+    "api": "gem",
+    "field": "media",
+    "first": "1",
+    "second": "0",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-e714e387d6",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 9, \"output\": 1304, \"total\": 1313, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-eae83095f8",
+    "api": "gem",
+    "field": "finish",
+    "first": "\"length\"",
+    "second": "\"stop\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-eae83095f8",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 93, \"output\": 296, \"total\": 389, \"cache_read\": null, \"cache_write\": null, \"reasoning\": null}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-ff6bf3e969",
+    "api": "gem",
+    "field": "text",
+    "first": "\"1\\n2\\n3\\n4\\n5\\n6\\n7\\n8\\n9\\n10\\n11\\n12\\n13\\n14\\n15\\n16\\n17\\n18\\n19\\n20\\n21\\n22\\n23\\n24\\n25\\n26\\n27\\n28\\n29\\n30\"",
+    "second": "\"\"",
+    "random_on_one_side": false
+   },
+   {
+    "id": "gem-pydantic-ff6bf3e969",
+    "api": "gem",
+    "field": "usage",
+    "first": "{\"input\": 18, \"output\": 115, \"total\": 133, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 35}",
+    "second": "{\"input\": 9, \"output\": 0, \"total\": 9, \"cache_read\": null, \"cache_write\": null, \"reasoning\": 0}",
+    "random_on_one_side": false
+   }
+  ]
+ },
+ "nospace": {
+  "table": {
+   "oai-chat": {
+    "text": {
+     "compared": 149
+    },
+    "reasoning": {
+     "compared": 149
+    },
+    "tool_calls": {
+     "compared": 149
+    },
+    "tool_ids": {
+     "compared": 149
+    },
+    "server_tools": {
+     "compared": 149
+    },
+    "citations": {
+     "compared": 149
+    },
+    "refusal": {
+     "compared": 149
+    },
+    "media": {
+     "compared": 149
+    },
+    "finish": {
+     "compared": 149
+    },
+    "usage": {
+     "compared": 149
+    },
+    "error": {
+     "compared": 149
+    },
+    "any": {
+     "compared": 149
+    }
+   },
+   "oai-resp": {
+    "text": {
+     "compared": 286
+    },
+    "reasoning": {
+     "compared": 286
+    },
+    "tool_calls": {
+     "compared": 286
+    },
+    "tool_ids": {
+     "compared": 286
+    },
+    "server_tools": {
+     "compared": 286
+    },
+    "citations": {
+     "compared": 286
+    },
+    "refusal": {
+     "compared": 286
+    },
+    "media": {
+     "compared": 286
+    },
+    "finish": {
+     "compared": 286
+    },
+    "usage": {
+     "compared": 286
+    },
+    "error": {
+     "compared": 286
+    },
+    "any": {
+     "compared": 286
+    }
+   },
+   "anth": {
+    "text": {
+     "compared": 640
+    },
+    "reasoning": {
+     "compared": 640
+    },
+    "tool_calls": {
+     "compared": 640
+    },
+    "tool_ids": {
+     "compared": 640
+    },
+    "server_tools": {
+     "compared": 640
+    },
+    "citations": {
+     "compared": 640
+    },
+    "refusal": {
+     "compared": 640
+    },
+    "media": {
+     "compared": 640
+    },
+    "finish": {
+     "compared": 640
+    },
+    "usage": {
+     "compared": 640
+    },
+    "error": {
+     "compared": 640
+    },
+    "any": {
+     "compared": 640
+    }
+   },
+   "gem": {
+    "text": {
+     "compared": 83
+    },
+    "reasoning": {
+     "compared": 83
+    },
+    "tool_calls": {
+     "compared": 83
+    },
+    "tool_ids": {
+     "compared": 63,
+     "random_both": 20
+    },
+    "server_tools": {
+     "compared": 83
+    },
+    "citations": {
+     "compared": 83
+    },
+    "refusal": {
+     "compared": 83
+    },
+    "media": {
+     "compared": 83
+    },
+    "finish": {
+     "compared": 83
+    },
+    "usage": {
+     "compared": 83
+    },
+    "error": {
+     "compared": 83
+    },
+    "any": {
+     "compared": 83
+    }
+   }
+  },
+  "differences": []
+ }
+}
