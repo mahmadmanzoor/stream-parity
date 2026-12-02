@@ -4,9 +4,11 @@
 
 Applications call language models through SDKs. A provider can send a response as one JSON document or as a stream of events, and the SDK has separate code for each. This study replays the same real recorded responses both ways through four SDKs (Vercel AI SDK, LiteLLM, LangChain and Pydantic AI) and checks that the two results agree. It also checks that writing the same stream to the network in six different ways changes nothing. Nothing needs to be known about the correct result: the two results only have to equal each other. Every difference was traced to the code that causes it and then checked in a second, independent pass.
 
-[Paper (PDF)](docs/paper.pdf) | [Project page](https://mahmadmanzoor.github.io/stream-parity/) | [DOI](https://doi.org/10.5281/zenodo.24734124)
+[Paper (PDF)](docs/paper.pdf) | [Project page](https://mahmadmanzoor.github.io/stream-parity/) | [DOI](https://doi.org/10.5281/zenodo.24734123)
 
 This is a preprint and has not been peer reviewed.
+
+Version 1.1 (2 December 2026) corrects the list of causes that were already reported upstream: seven, where version 1.0 named three. See `review/UPSTREAM.md`. No measurement changed.
 
 ## Main results
 
@@ -127,7 +129,7 @@ The code is under the MIT licence. The recordings are under the licences of thei
   author = {Ahmad, Muhammad},
   year   = {2026},
   note   = {Preprint},
-  doi    = {10.5281/zenodo.24734124},
-  url    = {https://doi.org/10.5281/zenodo.24734124}
+  doi    = {10.5281/zenodo.24734123},
+  url    = {https://doi.org/10.5281/zenodo.24734123}
 }
 ```
