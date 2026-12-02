@@ -1,0 +1,1 @@
+{"model": "gpt-6.2-sol", "stream": true, "store": false, "tools": [{"type": "custom", "name": "execute_code", "description": "Execute Python code and return the result."}]}

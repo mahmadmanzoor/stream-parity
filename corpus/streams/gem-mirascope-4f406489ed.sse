@@ -1,0 +1,6 @@
+data: {"candidates": [{"content": {"parts": [{"text": "The secrets associated with"}],"role": "model"},"index": 0}],"usageMetadata": {"promptTokenCount": 211,"candidatesTokenCount": 4,"totalTokenCount": 215,"promptTokensDetails": [{"modality": "TEXT","tokenCount": 211}]},"modelVersion": "gemini-2.5-flash","responseId": "HJnyaMGYMrKyqtsPvNjS0AY"}
+
+data: {"candidates": [{"content": {"parts": [{"text": " the passwords \"mellon\" and \"radiance\" are \"Welcome to Moria"}],"role": "model"},"index": 0}],"usageMetadata": {"promptTokenCount": 211,"candidatesTokenCount": 21,"totalTokenCount": 232,"promptTokensDetails": [{"modality": "TEXT","tokenCount": 211}]},"modelVersion": "gemini-2.5-flash","responseId": "HJnyaMGYMrKyqtsPvNjS0AY"}
+
+data: {"candidates": [{"content": {"parts": [{"text": "!\" and \"Life before Death\" respectively."}],"role": "model"},"finishReason": "STOP","index": 0}],"usageMetadata": {"promptTokenCount": 211,"candidatesTokenCount": 30,"totalTokenCount": 241,"promptTokensDetails": [{"modality": "TEXT","tokenCount": 211}]},"modelVersion": "gemini-2.5-flash","responseId": "HJnyaMGYMrKyqtsPvNjS0AY"}
+

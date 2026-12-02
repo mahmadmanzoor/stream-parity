@@ -1,0 +1,1 @@
+{"include": ["reasoning.encrypted_content"], "model": "gpt-5-nano", "store": false, "stream": true, "tools": [{"type": "mcp", "server_label": "deepwiki", "server_url": "https://mcp.deepwiki.com/mcp", "allowed_tools": ["ask_question"], "require_approval": "always"}]}

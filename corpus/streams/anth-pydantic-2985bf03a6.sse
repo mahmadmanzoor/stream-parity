@@ -1,0 +1,45 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-haiku-5-5","id":"msg_011CgiSUfyTAZp7uBHyzRxN6","type":"message","role":"assistant","content":[],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":726,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"output_tokens":5,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null}      }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"thinking","thinking":"","signature":""}               }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":""}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"signature_delta","signature":"CAQSoggKEAgTGAI4AUIIdGhpbmtpbmcSDGAZzxObaEX6Lxs6cxoMiFf+jNX1zqGw1jQyIjBXJvbSjuYYPMH8U5ZWlXYD7ycRXjCEOrnn853mBnNkTVnZlsMIptCv28HdSxLXFZEqvwcVZnulZYuZlrNt2HEQmmvdjWenmJrAHG3RKb4uLqY7DOd1obBVHMNDVWrdJBtxGg3CPAx4wg5vB9BbWdM8ncbdTPcWS+CzugVzkRpdZM1DueeSuMCQqkoElSc5FZ9J4iNpXS429ae5a29uZmkn+HATmlCWj2WHD7lXg12swnNZl5I5BYxYyTEsN1IdbOrRXyE/lmO0xaEndh5tfUNetSQvM80B+JMAkpnTGaTXH2g0IsMn1NU7CjpxxQFLdmEOB24EbrDxMg4sxOd1rvjSxDqvMBiqqFp4nQMgHZLgTYygQBBtZuDnIzOiuI2gk9+tvYqrRBXetY34G6Pg01jlxbI0NLAubCpihB94wKqhmwevLUoWiQawxBav3EurslugfIGPybhd/QRszatp/COn/S0CPQP4QHvshhoysB/Z2mBA3eYuNjNhm2H3mWJ7+5yt13QxXXbsUqNnNhDUgOK999yWhoFnFT8KYtwGoCwadFvm1YX/8PH44myfFDDMMCgckPehY5xVJe5QDyOjo1lZ6ab1eR9D0RXDHcF2+kKdPnNm70SG+QdWKtHLkK3dX8B7Tp8YYeSlD6kXkNlhTP/dSBsBhLnKZw6FOwXbvXSSq/ZUUnm+lHB4x1btsfyEqYdx7tRQ+LM6R8wKso97I5gb976G50fiCVcILMB5nTA8ruDY7/jaNXDxAPGYHj1YRHn6un9gHPCOTQSPT9dfwHyc0k6eJd4CbXGDp412lyHigav+NML9MaMkFslK6oHK3W24NCzt/ICdvLPCGfYQiu8tfuEDfADJGDfVeRtRcmXEcmI41lmsWrFWbSnSCTICpLFq90DkXwIzCwRqzZvoag9elwap3crVsNnNsr1HpwmPcxZEQ9ly7OWTu4TtFcdhRTq/CZg4VbNZ5JwtBYcp0IeAKDrX+0ejHHTArEwUBLqzyz1Hhtlbi6XsyokA9g4UUbubAHkVS4dOVHyDZZKW79+3wFtXCui6rOgRyjrhGUFjRmlqqLIzxEMNWKCdMNnUgPDImGs/L1UMmT5DBqlEf7VLeZAmFONBEcGQgji9u498FyXWT11X59xkKRLYby90nMfGSQmBEwuh5AMZ7P+fwynDQeXoQuUpktFPFUoT8RETW+3C5LvJHPGiqloW0tp7pno55BwEaBLHMFaZruc/Jt54Ixvlfy/DDwoRZvyzRDPbf3k+qCaCbbfNCe8321oxcJ4uSrZNIGbDqtLt2pIh4sepsV9KBI51prcnYXChMgvVt972GhWuB7t1tV6y2O+hANb4VBgB"}       }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0      }
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"text","text":""}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"Paris :"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" 18 "}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"°C."}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" Oslo : 18 "}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"°C."}            }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1    }
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"end_turn","stop_sequence":null,"stop_details":null,"container":null},"usage":{"input_tokens":726,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":151,"output_tokens_details":{"thinking_tokens":128}}}
+
+event: message_stop
+data: {"type":"message_stop"               }
+

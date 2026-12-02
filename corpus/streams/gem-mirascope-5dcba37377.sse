@@ -1,0 +1,4 @@
+data: {"candidates": [{"content": {"parts": [{"text": "{\"output\":"}],"role": "model"},"index": 0}],"usageMetadata": {"promptTokenCount": 28,"candidatesTokenCount": 3,"totalTokenCount": 82,"promptTokensDetails": [{"modality": "TEXT","tokenCount": 28}],"thoughtsTokenCount": 51},"modelVersion": "gemini-2.5-flash","responseId": "F1uKadSON--mmtkP9trS4A8"}
+
+data: {"candidates": [{"content": {"parts": [{"text": " 3}"}],"role": "model"},"finishReason": "STOP","index": 0}],"usageMetadata": {"promptTokenCount": 28,"candidatesTokenCount": 5,"totalTokenCount": 84,"promptTokensDetails": [{"modality": "TEXT","tokenCount": 28}],"thoughtsTokenCount": 51},"modelVersion": "gemini-2.5-flash","responseId": "F1uKadSON--mmtkP9trS4A8"}
+

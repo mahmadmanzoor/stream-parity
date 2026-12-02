@@ -1,0 +1,150 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-sonnet-5-5","id":"msg_011CgPFRjJS8cxyyW9dS9YUx","type":"message","role":"assistant","content":[],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":6013,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"output_tokens":8,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null}     }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"thinking","thinking":"","signature":""}         }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":""} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"signature_delta","signature":"CAQSzwUKEAgTGAI4AUIIdGhpbmtpbmcSDImMwkN4mPW1FCvexxoMeIltE5uJv/yikA4gIjBthk+B/nEun8JLLdEGf9HVouDRtWqJ+UG4T5XBZBgrjsAgTIeTBGy5bOw6FiJLylEq7AQHsZJoa3jvfHrVAEHlcg5pYN2pDugRjax6FaXWljlkBVoH7MutI/S8b4GJI+YLR5yGO9Gvq0jy7Vz67BwyyuE19KTApdASvifhV3C0fb2scic23No7UZaBzfHoSiubwLJ07v47xBPi5xmYd4kBo4SeorrWLMu6SGJMdvxVPqZzgMSslS0PVE1f6YD+n12KqzLNky/NuOxemIBNJkNhsTU3eZUvEy0h4UkrGPj0IIZNF9WOFZvzJIuhI+jWCvvvwLXErCqbFGx4QY0BtoUOChO2DGXefnZNan0NvqluEDVaX6Q/rHMq87XfwiEEuLGa5JPG0KBvoznYi0CO8QCqmECGoL3NgXcdnZWRTI+iWPSeKcFQouToPxHlcfjdRiJXetBgrqbupj2M1hKiTuNlo1AbZetGyQNPAValye37QIokw7yo2HFQO+l1i6qmpwNWX0IzWBLhRrDfbo9EH9C9dbiQr76ba5HzLx+TBCfuSpvLUC4K/KIU2cCDqVr4pTqfALqY4aaUV6/wV20TYbbaxfhkzJi6pBgmpryI8oiZ7iibudg1zSnY85567ByL80ITyRzDrkotfDwl8QXOeRHu+Rw8/savhlg64UVzBZuZAMZhyDgk6FWK3us5nTttzPHn9OFQoeG791jlXmWXpQWkaffZT6Nkr0E8CN5EsOoyT/w/kNv2Iz5VGM8LUhfILRtMMZ+BpY3TNOg2k1sb6GAu8jAJ6sYB6vNWio244wdrQgQwspPG4Ik9V62+CGQyXyogTpU7OKYlBjqKUl6l3rgUE1cUg26vp/FU1o3VssSUMRm5kw6UT1wdgFTDgRF4/BgB"}         }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0     }
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"text","text":""}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"I'll check"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" the"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" current date first."}  }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1    }
+
+event: content_block_start
+data: {"type":"content_block_start","index":2,"content_block":{"type":"server_tool_use","id":"srvtoolu_01QSRuA8Mpo6wiy9BFuz3wjf","name":"bash_code_execution","input":{}}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":""}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"{\"comma"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"nd\": \"d"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ate -d "}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"yesterd"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ay \\\"+%"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"B %d, %"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"Y\\\"\"}"}        }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":2     }
+
+event: content_block_start
+data: {"type":"content_block_start","index":3,"content_block":{"type":"bash_code_execution_tool_result","tool_use_id":"srvtoolu_01QSRuA8Mpo6wiy9BFuz3wjf","content":{"type":"bash_code_execution_result","stdout":"October 24, 2026\n","stderr":"","return_code":0,"content":[]}}          }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":3       }
+
+event: content_block_start
+data: {"type":"content_block_start","index":4,"content_block":{"type":"thinking","thinking":"","signature":""}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":4,"delta":{"type":"thinking_delta","thinking":""}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":4,"delta":{"type":"signature_delta","signature":"CAQSuAYKEAgTGAI4AUIIdGhpbmtpbmcSDI41aWjG8H77JIJZIBoMThOflwl6WmsGVfATIjB2VyJ+VQ+a7wW3bsDgkzq1q3ed75CsBFR77+sGRgkJeVIkBJbe9+tMkuJXK6j9/Ssq1QUNjIiulVX9CcWyVQst/DrD7UWwj/G50ggBKdKTYdLB/PR/b0ep5bVtCJtpBoAXIt6uTSAYDQv31T5T7Yh8HDw2jvuBw41fkI7DlQtqFHtoxJTXUtrkTU3kLhXt1jYp7haO4SHjHkiyni+OiDRjnScaz6j68QfvaulLUDcmKNv4escPcmbUApEGsVdr7pL5/MUK1qH2Fta6dL4dj9oO1ZDsiBoWjK8FWXml2AVC9GPckYMgo2GFbwr4lhA4VU1+kJPvY2GhbDdihCm6nZIjzy0pDDH0Df1LdZ54+GoQNtYi9JLa/xMrlG7JFrhqz+0JGIP4sNf+vP8IjA/M0hTqC9rXBq29Q1SZPMxJT1wDY4yPC3qevGkhbKHSGyRW4AL3HBbbuiJgMshy6dUIAK58z49U4IMiZhoePc6F7Obo3OsJOrZJZqmN8S/eVvDGNheLA0VLV0oBSxTUQ2pqwyK8Q7M4kMrwJFn9VRUKtRCtniPHPhhAFGyFXNsQC/gJ2w7d0rKKJABR++34XHZUH/SGfar5j361bt9dmzbjq6xmA73XgRnF75HVCNXPY0w5KVNjEZJboMY6SNnEHfhr1hQsTh0gcWrpbCJXmv5afjf4u84SybqufetjdNJojxLyOx04ICkPE+obU+K1W+IyLRXRb3lTRy0wFyN4EowMHESROtVwa0Zfxa7dxPqI0rUFaUARaEHyXBl1VG0LmCutPncKT+Ybkx9fpMlDmOj2WUHMGO1wkW78fgspSHG56WjRSAhAPerusluDg5TmJv45yXuxiURtHcM/0YzNxnZPGw+u7w+yJ/26i8b0t2UVFYnkQcQ9CkiX2TmN21RS4wZu/i+y5pvZ16617w/KP0MsTcJRj7ACW46RFsdIhkYJFbOKJzENsLwDgR8F67wrg6qe+O06Csct/MC0jGRJ8RR/SPxkERfesq3w6OkbCgRzOd1C3UzEv86boWbrOBgB"}  }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":4        }
+
+event: content_block_start
+data: {"type":"content_block_start","index":5,"content_block":{"type":"text","text":""}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":"On"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" October 24, 1945,"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" the United Nations Charter"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" came into force after en"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":"ough member"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" states ratified it. That is"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" why October"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" 24 is celebrated"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" as United Nations Day."}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":"\n\nThis"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" is from"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" memory, not"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" a search. The date com"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":"es from the sandbox cl"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":"ock, so"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" it"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" may not"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" match your local"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":5,"delta":{"type":"text_delta","text":" date."}            }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":5     }
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"end_turn","stop_sequence":null,"stop_details":null,"container":{"id":"container_01T9rZbNDPbJ825Wc7UfScWS","expires_at":"2026-10-25T17:12:10.601561Z"}},"usage":{"input_tokens":12166,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":264,"output_tokens_details":{"thinking_tokens":101},"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0}}   }
+
+event: message_stop
+data: {"type":"message_stop"               }
+

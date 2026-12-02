@@ -1,0 +1,92 @@
+{
+ "agree": {
+  "anth": 640,
+  "oai-chat": 149
+ },
+ "disagree": [],
+ "failed": [],
+ "gemini_notes": {
+  "gem-mirascope-2143b9bb17": [
+   "groundingMetadata in 7 chunks; last one kept"
+  ],
+  "gem-pydantic-63d0464aea": [
+   "groundingMetadata in 10 chunks; last one kept"
+  ],
+  "gem-pydantic-771cba1222": [
+   "groundingMetadata in 2 chunks; last one kept"
+  ]
+ },
+ "anthropic_stale_cache_breakdown": [
+  "anth-ai-4d34ffa0dd",
+  "anth-mirascope-52bd64bf03",
+  "anth-mirascope-5a0ccd0469",
+  "anth-mirascope-768c13af47",
+  "anth-mirascope-ae1fbe405a",
+  "anth-pydantic-46f91405fe",
+  "anth-pydantic-680f6e41f4"
+ ],
+ "official_chat_usage_reset": [
+  "oai-chat-pydantic-9ddc6efcb2",
+  "oai-chat-pydantic-e88f42f3fe"
+ ],
+ "responses_opaque_only": [
+  "oai-resp-ai-055e53f14a",
+  "oai-resp-ai-15903e3a06",
+  "oai-resp-ai-ec28433ecb",
+  "oai-resp-langchain-92f5ba5b74",
+  "oai-resp-langchain-98176fce80",
+  "oai-resp-langchain-b525ff08e1",
+  "oai-resp-langchain-da79829649",
+  "oai-resp-pydantic-073b6d6958",
+  "oai-resp-pydantic-31f0acf3be",
+  "oai-resp-pydantic-405b883fc1",
+  "oai-resp-pydantic-4e60e12bf0",
+  "oai-resp-pydantic-53e079aadb",
+  "oai-resp-pydantic-5ced5d5109",
+  "oai-resp-pydantic-8c665efc3d",
+  "oai-resp-pydantic-b408013479",
+  "oai-resp-pydantic-e635a31325",
+  "oai-resp-pydantic-fab1238090",
+  "oai-resp-pydantic-fc7bd3f790"
+ ],
+ "responses_self_inconsistent": {
+  "oai-resp-ai-15903e3a06": [
+   "5 output_item.done events, 1 items in the terminal response",
+   "argument deltas of output[0] do not add up to the terminal arguments",
+   "argument deltas of output[1] do not add up to the terminal arguments",
+   "item event differs from terminal response at output[0].arguments",
+   "item event differs from terminal response at output[0].call_id",
+   "item event differs from terminal response at output[0].content",
+   "item event differs from terminal response at output[0].id",
+   "item event differs from terminal response at output[0].name",
+   "item event differs from terminal response at output[0].role",
+   "item event differs from terminal response at output[0].status",
+   "item event differs from terminal response at output[0].summary",
+   "item event differs from terminal response at output[0].type",
+   "summary deltas of output[0].summary[0] do not add up to the terminal summary"
+  ],
+  "oai-resp-ai-1b416ff7dc": [
+   "item event differs from terminal response at output[0].id",
+   "item event differs from terminal response at output[1].id"
+  ],
+  "oai-resp-ai-49e49d35da": [
+   "text deltas of output[0].content[0] do not add up to the terminal text",
+   "text deltas of output[2].content[0] do not add up to the terminal text"
+  ],
+  "oai-resp-ai-95be49cdd3": [
+   "text deltas of output[2].content[0] do not add up to the terminal text"
+  ],
+  "oai-resp-ai-cb01366d8d": [
+   "2 output_item.done events, 1 items in the terminal response",
+   "item event differs from terminal response at output[0].action",
+   "item event differs from terminal response at output[0].call_id",
+   "item event differs from terminal response at output[0].content",
+   "item event differs from terminal response at output[0].id",
+   "item event differs from terminal response at output[0].role",
+   "item event differs from terminal response at output[0].type"
+  ],
+  "oai-resp-pydantic-51d6484a30": [
+   "2 output_item.done events, 4 items in the terminal response"
+  ]
+ }
+}

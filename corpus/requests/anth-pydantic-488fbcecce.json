@@ -1,0 +1,1 @@
+{"max_tokens": 512, "model": "claude-fable-5-2", "stream": true, "tool_choice": {"type": "auto"}, "thread": {"type": "continue", "previous_message_id": "msg_011CgwjKnvSYzursQBsXdge2"}}

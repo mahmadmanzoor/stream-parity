@@ -1,0 +1,1 @@
+{"$inferred": true, "max_tokens": 4096, "tools": [{"name": "updateIssueList", "description": "updateIssueList", "input_schema": {"type": "object", "properties": {}, "additionalProperties": true}}]}

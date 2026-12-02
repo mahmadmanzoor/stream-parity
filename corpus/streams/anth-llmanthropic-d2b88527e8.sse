@@ -1,0 +1,108 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-sonnet-4-6","id":"msg_011CdiPLDTXJznH4KWHARyGG","type":"message","role":"assistant","content":[],"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":852,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"output_tokens":67,"service_tier":"standard","inference_geo":"global"}}   }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"mcp_tool_use","id":"mcptoolu_01PbkkWTpLrWH9wKk6kbgE4K","name":"read_wiki_structure","input":{},"server_name":"deepwiki"}         }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":""}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"{\"repoName"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"\": \"simonw"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"/llm\"}"}       }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0            }
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"mcp_tool_result","tool_use_id":"mcptoolu_01PbkkWTpLrWH9wKk6kbgE4K","is_error":false,"content":[{"type":"text","text":"Available pages for simonw/llm:\n\n- 1 Overview\n  - 1.1 Installation and Setup\n  - 1.2 System Architecture\n- 2 Command Line Interface\n  - 2.1 Basic Usage and Commands\n  - 2.2 Interactive Chat Interface\n  - 2.3 Configuration Management\n  - 2.4 Complete Command Reference\n- 3 Model System\n  - 3.1 Model Classes and Abstractions\n  - 3.2 OpenAI Integration\n  - 3.3 Model Configuration and Aliases\n- 4 Plugin System\n  - 4.1 Plugin Ecosystem\n  - 4.2 Plugin Development\n- 5 Advanced Features\n  - 5.1 Tool System and Function Calling\n  - 5.2 Template System\n  - 5.3 Schema System and Structured Output\n  - 5.4 Fragments and Attachments\n- 6 Data Management\n  - 6.1 Logging System and Database Schema\n  - 6.2 Embedding System\n  - 6.3 Configuration Files\n- 7 Python API\n  - 7.1 Core API Functions\n  - 7.2 Model Interaction and Responses\n  - 7.3 Advanced API Usage"}]}        }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1}
+
+event: content_block_start
+data: {"type":"content_block_start","index":2,"content_block":{"type":"mcp_tool_use","id":"mcptoolu_01BgcC6M6UBMRDveiriX3fhy","name":"ask_question","input":{},"server_name":"deepwiki"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":""}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"{\"repoN"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ame\""}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":": \"sim"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"onw/llm\""}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":", \"question\""}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":": \"What "}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"does thi"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"s rep"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ository do? "}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"Give"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":" a brief "} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"summa"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"ry.\"}"}     }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":2            }
+
+event: content_block_start
+data: {"type":"content_block_start","index":3,"content_block":{"type":"mcp_tool_result","tool_use_id":"mcptoolu_01BgcC6M6UBMRDveiriX3fhy","is_error":false,"content":[{"type":"text","text":"This repository, `simonw/llm`, provides a command-line interface (CLI) tool and a Python library for interacting with various Large Language Models (LLMs) from providers like OpenAI, Anthropic, and Google, as well as local models  . It allows you to run prompts, manage API keys, store interactions in SQLite databases, generate embeddings, and extend functionality through a plugin system  .\n\n## Core Functionality\n\nThe `llm` tool offers several key features:\n*   **Prompt Execution**: You can run prompts directly from the command line  or programmatically using the Python API .\n*   **Model Support**: It supports a wide range of models, including those from OpenAI, Anthropic, Google, and local models, with extensibility for others via plugins  .\n*   **Data Storage**: All interactions, including prompts and responses, are persistently logged to SQLite databases (`logs.db`)  . It also supports generating and storing embeddings in `embeddings.db`  .\n*   **Plugin System**: A robust plugin system allows for extending the tool's capabilities by adding new models, embedding models, tools, CLI commands, and template/fragment loaders .\n*   **Tools and Schemas**: LLM enables models to execute Python functions as \"tools\"  and supports structured output extraction using schemas .\n*   **Conversations**: The tool facilitates multi-turn conversations with models .\n\n## Installation and Usage\nYou can install LLM using `pip`, Homebrew, `pipx`, or `uv` . After installation, you can set up API keys for various providers  and start interacting with models from your terminal .\n\n## Notes\nThe `pyproject.toml` file  provides metadata about the project, including its name (`llm`), version (`0.28`), description, authors, license, and dependencies . The `README.md`  and `docs/index.md`  files serve as the primary documentation for the project, outlining its features and providing quick start guides. The `docs/changelog.md`  details the version history and new features.\n\nWiki pages you might want to explore:\n- [Overview (simonw/llm)](/wiki/simonw/llm#1)\n- [Plugin System (simonw/llm)](/wiki/simonw/llm#4)\n\nView this search on DeepWiki: https://deepwiki.com/search/what-does-this-repository-do-g_67761f78-e713-4d47-aee8-ab29a2708ac1\n"}]}             }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":3              }
+
+event: content_block_start
+data: {"type":"content_block_start","index":4,"content_block":{"type":"text","text":""}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":4,"delta":{"type":"text_delta","text":"**"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":4,"delta":{"type":"text_delta","text":"`simonw/llm`** is a CLI tool and Python library that lets you interact with a wide variety of Large Language Models (LLMs) —"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":4,"delta":{"type":"text_delta","text":" from providers like OpenAI, Anthropic, and Google, as well as local models — with features like prompt execution, multi-turn conversations, persistent"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":4,"delta":{"type":"text_delta","text":" logging to SQLite, embeddings, structured output, and an extensible plugin system."}            }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":4}
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"end_turn","stop_sequence":null,"stop_details":null},"usage":{"input_tokens":4007,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":245,"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0}}     }
+
+event: message_stop
+data: {"type":"message_stop"}
+

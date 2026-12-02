@@ -1,0 +1,1 @@
+{"max_tokens": 128000, "model": "claude-sonnet-4-6", "temperature": 1.0, "tools": [{"type": "code_execution_20260521", "name": "code_execution"}], "stream": true}

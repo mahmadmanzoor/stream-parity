@@ -1,0 +1,1 @@
+{"model": "gpt-6.2-sol", "stream": true, "store": false, "text": {"format": {"type": "json_schema", "name": "FooDict", "description": "A trivial TypedDict schema used to exercise `response_format`.", "strict": false, "schema": {"type": "object", "properties": {"response": {"type": "string"}}, "required": ["response"]}}}}

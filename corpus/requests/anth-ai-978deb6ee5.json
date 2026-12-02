@@ -1,0 +1,1 @@
+{"$inferred": true, "max_tokens": 4096, "mcp_servers": [{"type": "url", "name": "echo", "url": "https://example.com/mcp"}]}

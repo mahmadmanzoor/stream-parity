@@ -1,0 +1,492 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-sonnet-5-5","id":"msg_011CgPJyh9xDdEPQbmr4d7cH","type":"message","role":"assistant","content":[],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":16,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"output_tokens":3,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null}              }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"thinking","thinking":"","signature":""}      }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"This se"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ems like a stra"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ightforward safety question, so"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" I want"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" to give clear practical steps"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" covering different sc"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"enarios—crosswal"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ks with signals, unmar"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ked cross"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ings, no"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" crosswalk at all—"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"plus general"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" safety tips and"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" a"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" note that rules can"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" vary by location"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"."}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"I should also cover cr"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ossing without a crosswal"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"k, mult"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"i-lane ro"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ads (the \"multiple thre"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"at\" sc"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"enario where one"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" lane stops but"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" another doesn't), nigh"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ttime visibility with"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" reflective clothing, and"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" crossing with kids. I"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"'ll keep the format"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" conc"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ise with headings and bullets"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":", maybe clos"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ing by off"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ering to tailor adv"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ice to a specific situation like"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" teaching a child or trave"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ling abroad."}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"signature_delta","signature":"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"}         }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0               }
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"text","text":""}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"#"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" How"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" to Cross the Street"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" Safely\n\n## At"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" a crosswalk or"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" intersection\n1. **"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"Stop at the curb**"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":", a"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" step"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" back from the edge.\n2"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":". **Press"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" the pedestrian button**"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" if"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" there is one, and"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" wait for the \""}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"Walk\" signal."}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"\n3. **Look and listen"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"**"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" in all directions."}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" In countries where traffic dr"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ives on the right, look left,"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" right, then"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" left again. In left-driving"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" countries like the UK,"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" Australia, and"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" Japan, look right first."}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" Also check for turning cars"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":".\n4. **Make e"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ye contact with"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" drivers** so you know they"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" see you.\n5. **"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"Walk,"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" don't run**"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":", and keep sc"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"anning as you cross."}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"\n\n## Re"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ading the signals\n- **"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"Walking person"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" or"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" \""}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"Walk\":"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"** you may"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" go, but still"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" wat"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ch for turning v"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ehicles.\n- **"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"Flashing hand or countd"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"own:** don't start cross"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ing. If you're already in the"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" street"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":", ke"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ep going.\n- **Sol"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"id red"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" hand or"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" \"Don't Wal"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"k\":** wait.\n\n##"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" If"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" there's no crosswalk"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"\n- Choose a spot"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" with a clear view in both direct"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ions,"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" not near a cur"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ve,"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" a"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" hill, or between parked c"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ars.\n- Wait for"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" a big"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" gap in traffic."}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"\n- Cross straight over"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" r"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ather than diagonally."}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"\n- Check your"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" local jaywalking laws"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":".\n\n##"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" Extra tips\n- **"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"Put your phone away"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"** and ke"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ep headphone"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" volume low.\n- **On"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" multi-lane roads,"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"** make sure every lane is"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" clear or"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" stopped. A car st"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"opping in one lane can"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" block your"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" view of a car"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" still"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" mo"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ving in the"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" next.\n- **At night,"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"** wear light"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" or re"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"flective clothing."} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"\n- **"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"Don't assume**"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" a"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" driver will stop,"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" even if you"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" have the right of way."}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"\n- **With children,** hold"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" their hand and have"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" them pract"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ice the"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" look"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"-and-listen rout"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ine.\n\nIf you"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" have a specific situation in m"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ind, such as teaching a"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" child, crossing in"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" a foreign country, or acc"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"essibility need"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"s, tell me and"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" I can t"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ailor the"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" advice."}           }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1  }
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"end_turn","stop_sequence":null,"stop_details":null,"container":null},"usage":{"input_tokens":16,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":1353,"output_tokens_details":{"thinking_tokens":772}}         }
+
+event: message_stop
+data: {"type":"message_stop"        }
+

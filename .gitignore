@@ -1,0 +1,12 @@
+.venv/
+node_modules/
+__pycache__/
+results/raw/
+results/logs/
+results/tmp_*/
+corpus/recorded_requests/
+third_party/
+*.aux
+*.log
+*.out
+.DS_Store

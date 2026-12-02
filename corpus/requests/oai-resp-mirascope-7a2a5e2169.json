@@ -1,0 +1,1 @@
+{"model": "gpt-4o", "stream": true, "text": {"format": {"type": "json_object"}}, "tools": [{"type": "function", "name": "get_book_info", "description": "Look up book information by ISBN.", "parameters": {"properties": {"isbn": {"title": "Isbn", "type": "string"}}, "required": ["isbn"], "additionalProperties": false, "type": "object"}, "strict": false}]}

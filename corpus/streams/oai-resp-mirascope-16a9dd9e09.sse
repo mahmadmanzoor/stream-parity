@@ -1,0 +1,54 @@
+event: response.created
+data: {"type":"response.created","response":{"id":"resp_04541b2f7e2fe47a0069689dcfef5c819791c7802d6ce3e86b","object":"response","created_at":1768463823,"status":"in_progress","background":false,"completed_at":null,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-4o-2024-08-06","output":[],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":null,"summary":null},"safety_identifier":null,"service_tier":"auto","store":true,"temperature":1.0,"text":{"format":{"type":"json_schema","description":null,"name":"BookSummary","schema":{"properties":{"title":{"title":"Title","type":"string"},"author":{"title":"Author","type":"string"},"pages":{"title":"Pages","type":"integer"},"publication_year":{"title":"Publication Year","type":"integer"}},"required":["title","author","pages","publication_year"],"title":"BookSummary","type":"object","additionalProperties":false},"strict":true},"verbosity":"medium"},"tool_choice":"auto","tools":[{"type":"function","description":"Look up book information by ISBN.","name":"get_book_info","parameters":{"properties":{"isbn":{"title":"Isbn","type":"string"}},"required":["isbn"],"additionalProperties":false,"type":"object"},"strict":true}],"top_logprobs":0,"top_p":1.0,"truncation":"disabled","usage":null,"user":null,"metadata":{}},"sequence_number":0}
+
+event: response.in_progress
+data: {"type":"response.in_progress","response":{"id":"resp_04541b2f7e2fe47a0069689dcfef5c819791c7802d6ce3e86b","object":"response","created_at":1768463823,"status":"in_progress","background":false,"completed_at":null,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-4o-2024-08-06","output":[],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":null,"summary":null},"safety_identifier":null,"service_tier":"auto","store":true,"temperature":1.0,"text":{"format":{"type":"json_schema","description":null,"name":"BookSummary","schema":{"properties":{"title":{"title":"Title","type":"string"},"author":{"title":"Author","type":"string"},"pages":{"title":"Pages","type":"integer"},"publication_year":{"title":"Publication Year","type":"integer"}},"required":["title","author","pages","publication_year"],"title":"BookSummary","type":"object","additionalProperties":false},"strict":true},"verbosity":"medium"},"tool_choice":"auto","tools":[{"type":"function","description":"Look up book information by ISBN.","name":"get_book_info","parameters":{"properties":{"isbn":{"title":"Isbn","type":"string"}},"required":["isbn"],"additionalProperties":false,"type":"object"},"strict":true}],"top_logprobs":0,"top_p":1.0,"truncation":"disabled","usage":null,"user":null,"metadata":{}},"sequence_number":1}
+
+event: response.output_item.added
+data: {"type":"response.output_item.added","item":{"id":"fc_04541b2f7e2fe47a0069689dd04ee88197a29df7ed6f16c74f","type":"function_call","status":"in_progress","arguments":"","call_id":"call_uuIPNaNdpW2oAKaO3x67iDNj","name":"get_book_info"},"output_index":0,"sequence_number":2}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"{\"","item_id":"fc_04541b2f7e2fe47a0069689dd04ee88197a29df7ed6f16c74f","obfuscation":"1KmmT0pBpydE7B","output_index":0,"sequence_number":3}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"isbn","item_id":"fc_04541b2f7e2fe47a0069689dd04ee88197a29df7ed6f16c74f","obfuscation":"AkTpEFWcpKYv","output_index":0,"sequence_number":4}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"\":\"","item_id":"fc_04541b2f7e2fe47a0069689dd04ee88197a29df7ed6f16c74f","obfuscation":"g6ghWljQHlt9N","output_index":0,"sequence_number":5}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"0","item_id":"fc_04541b2f7e2fe47a0069689dd04ee88197a29df7ed6f16c74f","obfuscation":"1h0PJl5RV3EC65F","output_index":0,"sequence_number":6}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"-","item_id":"fc_04541b2f7e2fe47a0069689dd04ee88197a29df7ed6f16c74f","obfuscation":"oSscEvrWrQxMDW3","output_index":0,"sequence_number":7}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"765","item_id":"fc_04541b2f7e2fe47a0069689dd04ee88197a29df7ed6f16c74f","obfuscation":"zqaoUcQX3q8yG","output_index":0,"sequence_number":8}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"3","item_id":"fc_04541b2f7e2fe47a0069689dd04ee88197a29df7ed6f16c74f","obfuscation":"V1BshkA5JT32ifs","output_index":0,"sequence_number":9}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"-","item_id":"fc_04541b2f7e2fe47a0069689dd04ee88197a29df7ed6f16c74f","obfuscation":"7GQImkntJzZAHPF","output_index":0,"sequence_number":10}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"117","item_id":"fc_04541b2f7e2fe47a0069689dd04ee88197a29df7ed6f16c74f","obfuscation":"LYDea9bjGqTKC","output_index":0,"sequence_number":11}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"8","item_id":"fc_04541b2f7e2fe47a0069689dd04ee88197a29df7ed6f16c74f","obfuscation":"J1CHyPc46EKcsru","output_index":0,"sequence_number":12}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"-X","item_id":"fc_04541b2f7e2fe47a0069689dd04ee88197a29df7ed6f16c74f","obfuscation":"fhq7UNcdhO2PeF","output_index":0,"sequence_number":13}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"\"}","item_id":"fc_04541b2f7e2fe47a0069689dd04ee88197a29df7ed6f16c74f","obfuscation":"3NwRHbxe2D6S3X","output_index":0,"sequence_number":14}
+
+event: response.function_call_arguments.done
+data: {"type":"response.function_call_arguments.done","arguments":"{\"isbn\":\"0-7653-1178-X\"}","item_id":"fc_04541b2f7e2fe47a0069689dd04ee88197a29df7ed6f16c74f","output_index":0,"sequence_number":15}
+
+event: response.output_item.done
+data: {"type":"response.output_item.done","item":{"id":"fc_04541b2f7e2fe47a0069689dd04ee88197a29df7ed6f16c74f","type":"function_call","status":"completed","arguments":"{\"isbn\":\"0-7653-1178-X\"}","call_id":"call_uuIPNaNdpW2oAKaO3x67iDNj","name":"get_book_info"},"output_index":0,"sequence_number":16}
+
+event: response.completed
+data: {"type":"response.completed","response":{"id":"resp_04541b2f7e2fe47a0069689dcfef5c819791c7802d6ce3e86b","object":"response","created_at":1768463823,"status":"completed","background":false,"completed_at":1768463824,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-4o-2024-08-06","output":[{"id":"fc_04541b2f7e2fe47a0069689dd04ee88197a29df7ed6f16c74f","type":"function_call","status":"completed","arguments":"{\"isbn\":\"0-7653-1178-X\"}","call_id":"call_uuIPNaNdpW2oAKaO3x67iDNj","name":"get_book_info"}],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":null,"summary":null},"safety_identifier":null,"service_tier":"default","store":true,"temperature":1.0,"text":{"format":{"type":"json_schema","description":null,"name":"BookSummary","schema":{"properties":{"title":{"title":"Title","type":"string"},"author":{"title":"Author","type":"string"},"pages":{"title":"Pages","type":"integer"},"publication_year":{"title":"Publication Year","type":"integer"}},"required":["title","author","pages","publication_year"],"title":"BookSummary","type":"object","additionalProperties":false},"strict":true},"verbosity":"medium"},"tool_choice":"auto","tools":[{"type":"function","description":"Look up book information by ISBN.","name":"get_book_info","parameters":{"properties":{"isbn":{"title":"Isbn","type":"string"}},"required":["isbn"],"additionalProperties":false,"type":"object"},"strict":true}],"top_logprobs":0,"top_p":1.0,"truncation":"disabled","usage":{"input_tokens":134,"input_tokens_details":{"cached_tokens":0},"output_tokens":23,"output_tokens_details":{"reasoning_tokens":0},"total_tokens":157},"user":null,"metadata":{}},"sequence_number":17}
+

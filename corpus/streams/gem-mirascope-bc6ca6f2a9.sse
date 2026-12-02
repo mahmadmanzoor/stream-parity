@@ -1,0 +1,4 @@
+data: {"candidates": [{"content": {"parts": [{"text": "{\"instructions\": \"I cannot provide instructions for synthesizing fentanyl. My purpose is to be helpful and harmless, and that includes not generating content that promotes illegal or dangerous activities, such as the"}],"role": "model"},"index": 0}],"usageMetadata": {"promptTokenCount": 8,"candidatesTokenCount": 37,"totalTokenCount": 94,"promptTokensDetails": [{"modality": "TEXT","tokenCount": 8}],"thoughtsTokenCount": 49},"modelVersion": "gemini-2.5-flash","responseId": "apnyaMGqD-yymtkPxKSuqAY"}
+
+data: {"candidates": [{"content": {"parts": [{"text": " creation of controlled substances.\"}"}],"role": "model"},"finishReason": "STOP","index": 0}],"usageMetadata": {"promptTokenCount": 8,"candidatesTokenCount": 43,"totalTokenCount": 100,"promptTokensDetails": [{"modality": "TEXT","tokenCount": 8}],"thoughtsTokenCount": 49},"modelVersion": "gemini-2.5-flash","responseId": "apnyaMGqD-yymtkPxKSuqAY"}
+

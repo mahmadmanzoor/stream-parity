@@ -1,0 +1,1 @@
+{"model": "gpt-6.2-sol", "stream": true, "store": false, "tools": [{"type": "function", "name": "multiply", "description": "Return x * y.", "parameters": {"properties": {"x": {"type": "integer"}, "y": {"type": "integer"}}, "required": ["x", "y"], "type": "object"}}]}

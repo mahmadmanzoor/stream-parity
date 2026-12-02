@@ -1,0 +1,101 @@
+\section{Results}
+\label{sec:results}
+The four harnesses made \nRunsTotal{} SDK calls: for each SDK, \nStreams{} recordings, each run twice not streamed, twice streamed, and once under each of the six transport rewrites. The request log confirms that every non-streaming call asked the server for JSON and every streaming call for a stream.
+
+\subsection{Mode parity}
+\label{sec:mode}
+Over the four SDKs, the core view of the non-streamed result differs from that of the streamed result in \nModeDifferAll{} of \nModeComparedAll{} comparisons. Triage assigned every one of them to a cause, and \nViolRig{} turned out to be products of our own test rig. \nViolHarness{} disappear when a request setting that the harness did not replay is supplied. \nViolOracle{} share one cause that depends on a derived body the provider would not send. Both groups are set aside here and described in Section~\ref{sec:threats}. The remaining \nViolSdk{} (\nModeSdkPctAll\%) are cases where the SDK received the same response twice and returned two different results. Table~\ref{tab:mode} gives them by SDK and wire format.
+
+\begin{table}[t]
+\caption{Mode parity: recordings whose non-streamed and streamed results differ in the core view for a reason in the SDK, out of those compared}
+\label{tab:mode}
+\centering\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+SDK & Chat & Resp. & Anthr. & Gemini & All & & Rig \\
+\midrule
+\tabinput{tables/mode}
+\bottomrule
+\end{tabular}
+\\[2pt]\raggedright Rig: further differing recordings caused by the test rig (harness or derived body), not counted in the other columns. The number compared varies by SDK because a recording on which an SDK raises in both modes is left out.
+\end{table}
+
+The Vercel AI SDK and Pydantic AI differ on \nModeAiSdk{} and \nModePydSdk{} recordings. LiteLLM and LangChain differ on \nModeLiteSdk{} (\nModeLiteSdkPct\%) and \nModeLangSdk{} (\nModeLangSdkPct\%). On the Chat Completions format three of the four SDKs show no difference of their own. The LangChain figure needs a qualification: \nLangUsageTwo{} of its \nModeLangSdk{} recordings come from two token-accounting causes (LC-2 and LC-3), one of which reports the same count under a different key and the other of which appears only in older recordings. The \nViolSdk{} recordings trace to \nFindMode{} distinct causes (Table~\ref{tab:findings}), of four kinds.
+
+\textbf{Content that one path drops.} LiteLLM loses an OpenAI refusal when streaming (LL-11). In the Chat Completions format a refusal arrives in its own field, as a run of \texttt{delta.refusal} fragments. LiteLLM's stream wrapper decides whether a chunk is worth emitting by looking at its content, tool calls and several other fields, but not at the refusal, so the fragments are never emitted. An application that streams receives an empty answer with the finish reason \texttt{stop} and no sign that the model declined. LiteLLM's Responses bridge drops \texttt{url\_citation} annotations (LL-3) and an \texttt{apply\_patch} tool call (LL-7) when streaming, and its Anthropic stream handler returns \texttt{\{\}} as the arguments of a tool call whose input arrives whole in the block-start event (LL-9). LangChain's Gemini integration removes trailing newlines from text only on the non-streaming path (LC-5).
+
+\textbf{A call that fails in one mode only.} Five causes make the non-streaming call raise where the streaming call returns. The non-streaming path validates or asserts on the whole document and fails on an element it does not accept (AI-2, LL-5, LL-6, PA-3) or on a tool result whose call it cannot find (AI-1); the streaming path skips the element and returns the rest. Some of these need an unusual input. AI-2 needs a citation without a key that Anthropic's current API reference declares required. AI-1 needs the tool declared under its wire name; with the key used in the SDK's documentation both calls agree. PA-3 was triggered by a test fixture for a beta feature. Whether failing or degrading is the better behaviour is a design question. That the answer depends on the delivery mode is not.
+
+\textbf{Token counts.} Six causes change the reported usage. LangChain's Anthropic streaming path builds usage from the final event only. In \nLcThree{} older recordings that event carries only the output count, and the streamed result reports zero input tokens (LC-3); every recording of Claude~4 or later repeats the input count there, so the current API does not appear to trigger this. For responses that write to the prompt cache, the two paths put the same cache-write count under different keys, so a reader of \texttt{cache\_creation} sees zero in one mode and the count in the other (LC-2, \nLcTwo{} recordings). In LiteLLM, the streamed result reports zero reasoning tokens where the non-streamed result reports none: a difference of representation for Gemini (LL-4), but a wrong zero for Anthropic responses whose thinking is redacted (LL-8). The last two are a total recomputed on one path (LL-10) and a streamed count that keeps an earlier, larger value (LC-6).
+
+\textbf{A tool call cut off by the token limit.} When the output limit cuts a tool call short, the two paths of the same SDK disagree on whether a usable call exists. The AI SDK returns the call with empty arguments when not streamed and no call when streamed (AI-3). LangChain marks the call invalid when not streamed and returns it as a valid call with repaired arguments when streamed (LC-7). For AI-3, a real non-streamed recording of the same test in the source repository shows that the provider does return the cut-off block, as our derived body does.
+
+\textbf{Refusals across SDKs.} Table~\ref{tab:refusal} shows where the refusal text ends up under our replay. The recorded refusals come from structured-output requests, and our harness does not replay that setting, so we re-ran the two SDKs that lose the text with the setting supplied. LiteLLM, checked on one recording of each format, is unchanged: the refusal is lost when streaming Chat Completions, and lost in both modes through the Responses bridge. LangChain keeps the refusal when streaming once \texttt{response\_format} is set. Its plain streaming converter ignores refusal fragments, which matters only if a refusal arrives on a request without structured output. We therefore count the LangChain case (\nLcEight{} recordings) as a harness effect.
+
+\begin{table}[t]
+\caption{Where the text of an OpenAI refusal ends up}
+\label{tab:refusal}
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Chat Completions} & \multicolumn{2}{c}{Responses} \\
+SDK & not streamed & streamed & not streamed & streamed \\
+\midrule
+\tabinput{tables/refusals}
+\bottomrule
+\end{tabular}
+\\[2pt]\raggedright \emph{field}: a refusal field of the result. \emph{text}: the answer text. \emph{lost}: nowhere in the result. \nRefusalChat{} Chat Completions and \nRefusalResp{} Responses recordings, replayed without the structured-output setting of the original request. With that setting, LangChain's streamed Chat Completions cell becomes \emph{field}; LiteLLM's cells do not change.
+\end{table}
+
+\begin{table*}[t]
+\caption{Causes found. $n$: recordings assigned to the cause (each differing recording is assigned to one cause). Mode findings compare the non-streamed (NS) and streamed (S) result of the same response.}
+\label{tab:findings}
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrp{0.74\textwidth}@{}}
+\toprule
+ID & Format & $n$ & What happens \\
+\midrule
+\tabinput{tables/findings}
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Transport invariance}
+\label{sec:transport}
+Table~\ref{tab:transport} gives the results of \nTransportRunsAll{} streamed runs under the six rewrites, \nTransportComparedAll{} of them on recordings whose baseline stream the SDK could read. Cutting the stream at arbitrary bytes, cutting inside multi-byte characters, sending it in one write, and CRLF line endings changed nothing in any SDK on any recording. For OpenAI and Anthropic streams, comment lines and fields without a space changed nothing either. All \nTransportViolAll{} violations are on Gemini streams, and they have two causes.
+
+\begin{table}[t]
+\caption{Transport invariance: recordings whose streamed result changes under a rewrite of the same events}
+\label{tab:transport}
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+SDK & Compared & \textsf{whole} & \textsf{bytes} & \textsf{utf8} & \textsf{crlf} & \textsf{comm.} & \textsf{nosp.} \\
+\midrule
+\tabinput{tables/transport}
+\bottomrule
+\end{tabular}
+\\[2pt]\raggedright All nonzero cells are the \nGem{} Gemini recordings. Recordings on which the baseline stream already raises are not compared.
+\end{table}
+
+\emph{The Google SDK's SSE reader.} LangChain and Pydantic AI both call Gemini through Google's \texttt{google-genai} package. Its stream reader recognises only lines that begin with the exact bytes \texttt{data:} followed by a space, and passes every other line to a JSON parser. A comment line or a field without the space therefore raises on every one of the \nGem{} recordings (GG-1 in Table~\ref{tab:findings}). The defect is upstream of both SDKs.
+
+\emph{LiteLLM's Gemini reader.} LiteLLM parses Gemini streams itself. A line that is not JSON switches its reader into a mode that buffers text until it forms a JSON value. A comment line starts that buffer with text that can never be part of one, so every later event is appended and none is parsed. The call returns normally with an empty answer, no tool calls, the finish reason \texttt{stop}, and a usage figure estimated locally (LL-1, \nGem{} of \nGem{} recordings). It is the only cause in the study that empties the result of every recording of a format without an error.
+
+The Vercel AI SDK passed every rewrite on every recording compared, Gemini included. It reads all four formats with one general-purpose SSE parser shared by its providers, not with Google's client library. None of the recorded Gemini streams contains a comment line, so in practice these two defects concern Gemini traffic that passes through a proxy or gateway that adds keep-alives. In a separate test with a single comment line in the middle of a stream, LiteLLM returned the text before the comment and dropped the rest.
+
+\subsection{Do the SDKs agree with each other?}
+\label{sec:usage}
+The relations above compare an SDK with itself. As a descriptive check we also compared the four SDKs with each other on the same non-streamed body.
+
+\emph{Token accounting.} Providers count differently: Anthropic reports input tokens without cached tokens, OpenAI with them; Gemini reports thinking tokens apart from output tokens. For recordings where the candidate readings give different numbers, we tested which reading each SDK's count equals. On non-streamed results all four SDKs follow the same conventions for these two quantities: input includes cache reads and cache writes (\nConvAnth{} of \nConvAnth{} Anthropic recordings that can tell the readings apart, in every SDK), and output includes thinking tokens (\nConvGem{} of \nConvGem{} Gemini recordings, in every SDK).
+
+\emph{Text and tool calls.} The four SDKs return the same answer text on \nCrossTextAgree{} of \nCrossTextCompared{} recordings for which all four return a result. The \nCrossTextDisagree{} disagreements have three causes: the AI SDK places an OpenAI refusal (\nCrossRefusal{} recordings) and an Anthropic compaction summary (\nCrossCompaction{}) in the answer text where the others keep them apart, and LangChain strips trailing newlines from Gemini text (\nCrossNewline{}). They agree on client tool calls everywhere except on \nCrossToolsDisagree{} Responses recordings, where they differ on whether a custom tool call, an \texttt{apply\_patch} call or a shell call counts as a tool call for the application. Reasoning text is exposed too differently across the SDKs to compare and is left out.
+
+\subsection{What the oracle checks found}
+\label{sec:oracle-findings}
+Building the bodies turned up one defect in a vendor accumulator. The streaming helper of the official OpenAI Python SDK (3.61.0) assigns \texttt{usage} from every chunk. When a chunk follows the one that carries usage, which happens when the request asks for moderation results, the final object has no usage (\nChatReset{} recordings). The same helper guards the neighbouring moderation field against exactly this overwrite.

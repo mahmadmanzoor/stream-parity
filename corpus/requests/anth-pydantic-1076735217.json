@@ -1,0 +1,1 @@
+{"max_tokens": 128000, "model": "claude-opus-4-7", "output_config": {"effort": "xhigh"}, "stream": true, "thinking": {"type": "adaptive", "display": "summarized"}}

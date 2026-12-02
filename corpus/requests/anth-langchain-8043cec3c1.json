@@ -1,0 +1,1 @@
+{"max_tokens": 4096, "model": "claude-opus-4-6", "context_management": {"edits": [{"type": "compact_20260112", "trigger": {"type": "input_tokens", "value": 50000}, "pause_after_compaction": false}]}, "stream": true}

@@ -1,0 +1,1 @@
+{"$inferred": true, "max_tokens": 4096, "tools": [{"type": "advisor_20260301", "name": "advisor", "model": "claude-opus-4-8"}]}

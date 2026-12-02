@@ -1,0 +1,186 @@
+[
+ {
+  "id": "AI-1",
+  "title": "When an Anthropic response carries a tool_search_tool_result whose server_tool_use was in an earlier turn and the BM25 tool is keyed 'tool_search_tool_bm25', generateText raises 'Tool call ... not found.' while streamText returns the result under the wrong name tool_search_tool_regex.",
+  "relation": "mode",
+  "apis": [
+   "anth"
+  ],
+  "class": "sdk",
+  "kind": "raises-in-json",
+  "recordings": [
+   "anth-pydantic-12bc188eff",
+   "anth-pydantic-3b92f9fbd1",
+   "anth-pydantic-966e12cadc"
+  ],
+  "n": 3,
+  "fields": [
+   "text",
+   "reasoning",
+   "tool_calls",
+   "tool_ids",
+   "server_tools",
+   "citations",
+   "finish",
+   "usage",
+   "error"
+  ],
+  "non_streamed": "Error 'Tool call srvtoolu_... not found.' (no result)",
+  "streamed": "client tool call (send_email / pay_rent), finish tool-calls, usage; plus a provider tool result for srvtoolu_... named 'tool_search_tool_regex' (not in the core view)",
+  "trigger": "Response content starts with {\"type\":\"tool_search_tool_result\",\"tool_use_id\":\"srvtoolu_01DK8xmuaWufByq8bCJ8Kfti\",\"content\":{\"type\":\"tool_search_tool_search_result\",...}} with no server_tool_use block for that id in the same response (it was issued in the previous turn), and the request declares {\"type\":\"tool_search_tool_bm25_20251119\",\"name\":\"tool_search_tool_bm25\"}, which the harness keys as tools['tool_search_tool_bm25'].",
+  "mechanism": "1) Same in both paths (@ai-sdk/anthropic): for a tool_search_tool_result with no recorded server_tool_use, the provider guesses the tool from the name mapping: it uses BM25 only if toCustomToolName('tool_search_tool_bm25') differs from 'tool_search_tool_bm25', else regex. toCustomToolName returns its input when the user key equals the provider name, so a BM25 tool keyed exactly 'tool_search_tool_bm25' is indistinguishable from an undeclared one, and the result is named toCustomToolName('tool_search_tool_regex') = 'tool_search_tool_regex' (or the regex tool's custom key if one is declared under another key). Any other key for the BM25 tool (e.g. 'toolSearch', or even 'tool_search_tool_regex') gives a name that exists in tools. 2) Where the paths split (ai core): generateText's convertToLanguageModelContent finds no matching tool-call, looks up tools[part.toolName] to allow deferred provider results, finds nothing under 'tool_search_tool_regex' and throws. streamText's model-call transform turns the orphan tool-result chunk into a provider-executed tool-result with input toolCall?.input (undefined) without checking the tools map, so it never throws. The BM25 tool itself declares supportsDeferredResults: true, so with a correctly resolved name generateText accepts the deferred result.",
+  "evidence": [
+   {
+    "file": "@ai-sdk/anthropic/src/anthropic-language-model.ts",
+    "lines": "2040-2060",
+    "quote": "case 'tool_search_tool_result': {\n  let providerToolName = serverToolCalls[part.tool_use_id];\n  if (providerToolName == null) { ... if (bm25CustomName !== 'tool_search_tool_bm25') { providerToolName = 'tool_search_tool_bm25'; }\n  ... else { providerToolName = 'tool_search_tool_regex'; } }"
+   },
+   {
+    "file": "@ai-sdk/anthropic/src/anthropic-language-model.ts",
+    "lines": "2895-2913",
+    "quote": "case 'tool_search_tool_result': { let providerToolName = serverToolCalls[part.tool_use_id]; if (providerToolName == null) { ... (same fallback in the stream transform) } }"
+   },
+   {
+    "file": "@ai-sdk/provider-utils/src/create-tool-name-mapping.ts",
+    "lines": "63-64",
+    "quote": "toCustomToolName: (providerToolName: string) =>\n  providerToolNameToCustomToolName[providerToolName] ?? providerToolName,"
+   },
+   {
+    "file": "ai/src/generate-text/convert-language-model-content.ts",
+    "lines": "100-107",
+    "quote": "if (toolCall == null) {\n  const tool = getOwn(tools, part.toolName);\n  const supportsDeferredResults = tool?.type === 'provider' && tool.supportsDeferredResults;\n  if (!supportsDeferredResults) { throw new Error(`Tool call ${part.toolCallId} not found.`); }"
+   },
+   {
+    "file": "ai/src/generate-text/stream-language-model-call.ts",
+    "lines": "840-851",
+    "quote": "case 'tool-result': {\n  const toolName = chunk.toolName as keyof TOOLS & string;\n  const toolCall = toolCallsByToolCallId.get(chunk.toolCallId);\n  ... input: toolCall?.input, providerExecuted: true, ..."
+   },
+   {
+    "file": "@ai-sdk/anthropic/src/tool/tool-search-bm25_20251119.ts",
+    "lines": "67",
+    "quote": "supportsDeferredResults: true,"
+   }
+  ],
+  "repro": {
+   "command": "node /tmp/triage_aisdk/bm25key.mjs anth-pydantic-966e12cadc claude-opus-5-5 <key>   (declares send_status, pay_rent and anthropic.tools.toolSearchBm25_20251119({}) under <key>; run with key tool_search_tool_bm25 and with key toolSearch)",
+   "observed": "key tool_search_tool_bm25: json RAISES Error Tool call srvtoolu_01DK8xmuaWufByq8bCJ8Kfti not found.; stream calls ['pay_rent'] results ['tool_search_tool_regex']. key toolSearch: json and stream both calls ['pay_rent'] results ['toolSearch']. Harness rerun of anth-pydantic-12bc188eff reproduces the baseline (json Error, stream send_email + result 'tool_search_tool_regex')."
+  },
+  "upstream_issues": [],
+  "confidence": "high",
+  "notes": "Two SDK behaviours combine: the name fallback in @ai-sdk/anthropic (mislabels in both paths) and the asymmetric orphan-result handling in ai core (only generateText validates). The harness keys provider tools by their wire name; that is a legitimate user choice (the SDK accepts any key), so this is not classed harness, but the json/stream difference disappears with any other key. The responses are real API recordings (pydantic-ai cassettes test_tool_search / test_unpaired_native_tool_calls, framing not rebuilt, request recorded). The pydantic-ai harness replay sends only the prompt 'replay', not the earlier turn that issued the server_tool_use; the provider's response is what it is either way. gh search vercel/ai ('tool_search_tool_result Tool call not found', 'tool_search_tool_bm25 regex', 'toolSearchBm25'): nothing on this symptom; nearest: #21919 (open) 'Replayed messages place a deferred provider tool result next to its call, which breaks prompt caching', #11829 (closed) 'Anthropic custom tool search tool not working'."
+ },
+ {
+  "id": "AI-2",
+  "title": "When an Anthropic text block has a content_block_location citation without a file_id key, generateText raises AI_APICallError 'Invalid JSON response' while streamText returns the text and reports one AI_TypeValidationError per citation chunk.",
+  "relation": "mode",
+  "apis": [
+   "anth"
+  ],
+  "class": "sdk",
+  "kind": "raises-in-json",
+  "recordings": [
+   "anth-langchain-01fa2baceb"
+  ],
+  "n": 1,
+  "fields": [
+   "text",
+   "reasoning",
+   "tool_calls",
+   "tool_ids",
+   "server_tools",
+   "citations",
+   "finish",
+   "usage",
+   "error"
+  ],
+  "non_streamed": "AI_APICallError 'Invalid JSON response' (cause: zod invalid_type at content[0].citations[0].file_id and content[2].citations[0].file_id, expected string, received undefined)",
+  "streamed": "text 'The grass is green and the sky is blue.', finish stop, usage 566/46, sources 0, streamError AI_TypeValidationError (two error parts, path delta.citation.file_id)",
+  "trigger": "{\"type\":\"content_block_location\",\"cited_text\":\"The grass is green\",\"document_index\":0,\"document_title\":null,\"start_block_index\":0,\"end_block_index\":1} (no file_id) in both the body and the citations_delta events.",
+  "mechanism": "anthropicCitationSchema in anthropic-api.ts declares file_id as z.string().nullish() for page_location and char_location but z.string().nullable() for content_block_location, so for that type the key must be present (null allowed, missing not). The same schema function is used by the response schema (text block citations) and by the chunk schema (citations_delta). Non-streamed: the whole response fails anthropicResponseSchema, and createJsonResponseHandler throws APICallError('Invalid JSON response'), so nothing is returned. Streamed: each SSE event is validated on its own; only the two citations_delta chunks fail, the transform enqueues {type:'error'} for each and returns, and all other chunks (text deltas, message_delta usage) are processed, so the text survives and the citations are lost.",
+  "evidence": [
+   {
+    "file": "@ai-sdk/anthropic/src/anthropic-api.ts",
+    "lines": "776-793",
+    "quote": "type: z.literal('char_location'), ... file_id: z.string().nullish(),\n...\ntype: z.literal('content_block_location'), ... end_block_index: z.number(),\nfile_id: z.string().nullable(),"
+   },
+   {
+    "file": "@ai-sdk/anthropic/src/anthropic-api.ts",
+    "lines": "842",
+    "quote": "citations: z.array(anthropicCitationSchema()).nullable().optional(),"
+   },
+   {
+    "file": "@ai-sdk/anthropic/src/anthropic-api.ts",
+    "lines": "1479-1480",
+    "quote": "type: z.literal('citations_delta'),\ncitation: anthropicCitationSchema(),"
+   },
+   {
+    "file": "@ai-sdk/provider-utils/src/response-handler.ts",
+    "lines": "274-277",
+    "quote": "if (!parsedResult.success) {\n  throw new APICallError({\n    message: 'Invalid JSON response',\n    cause: parsedResult.error,"
+   },
+   {
+    "file": "@ai-sdk/anthropic/src/anthropic-language-model.ts",
+    "lines": "2403-2406",
+    "quote": "if (!chunk.success) {\n  controller.enqueue({ type: 'error', error: chunk.error });\n  return;\n}"
+   }
+  ],
+  "repro": {
+   "command": "node /tmp/triage_aisdk/cite.mjs  (generateText on the recorded body, streamText on the recorded stream, printing zod issues)",
+   "observed": "json AI_APICallError Invalid JSON response | cause path [content,0,citations,0,file_id] and [content,2,citations,0,file_id] 'expected string, received undefined'; stream text 'The grass is green and the sky is blue.' sources 0 errors 2 x AI_TypeValidationError path [delta,citation,file_id]"
+  },
+  "upstream_issues": [],
+  "confidence": "high",
+  "notes": "Body and stream agree (neither has file_id), so this is not an oracle artefact. The recording is a real API response (langchain cassette test_citations.yaml.gz, recorded request); the API evidently omitted file_id for content_block_location at recording time. Whether today's API always sends file_id: null is unknown; if it does, the trigger only affects older or proxied responses. Both paths mishandle it (json loses everything, stream loses the citations), but differently. gh search vercel/ai ('content_block_location', 'content_block_location file_id', 'anthropic citations file_id', 'Invalid JSON response citations'): none found."
+ },
+ {
+  "id": "AI-3",
+  "title": "When max_tokens cuts an Anthropic tool_use block before its content_block_stop, generateText returns the tool call with input {} while streamText returns no tool call.",
+  "relation": "mode",
+  "apis": [
+   "anth"
+  ],
+  "class": "sdk",
+  "kind": "lost-in-stream",
+  "recordings": [
+   "anth-pydantic-a9aa1fbe74"
+  ],
+  "n": 1,
+  "fields": [
+   "tool_calls",
+   "tool_ids"
+  ],
+  "non_streamed": "tool_calls [['final_result', {}]], tool_ids ['toolu_01J9EatHVGP7grn1KJrVj9uT'], finish length",
+  "streamed": "tool_calls [], tool_ids [], finish length",
+  "trigger": "content_block_start {\"type\":\"tool_use\",\"id\":\"toolu_01J9EatHVGP7grn1KJrVj9uT\",\"name\":\"final_result\",\"input\":{}} then one input_json_delta with partial_json \"\", then message_delta stop_reason max_tokens and message_stop, with no content_block_stop for index 0. Body: content [{\"type\":\"tool_use\",\"input\":{},...}], stop_reason max_tokens.",
+  "mechanism": "Non-streamed: doGenerate maps every tool_use block in the body to a tool-call with input JSON.stringify(part.input) = '{}'. Streamed: content_block_start only records the block in contentBlocks and emits tool-input-start; the tool-call part is emitted only in the content_block_stop handler. No other handler (message_delta, message_stop, flush) walks contentBlocks to close open blocks, so a block that never gets content_block_stop is never emitted as a tool call.",
+  "evidence": [
+   {
+    "file": "@ai-sdk/anthropic/src/anthropic-language-model.ts",
+    "lines": "1773-1779",
+    "quote": "content.push({\n  type: 'tool-call',\n  toolCallId: part.id,\n  toolName: part.name,\n  input: JSON.stringify(part.input),"
+   },
+   {
+    "file": "@ai-sdk/anthropic/src/anthropic-language-model.ts",
+    "lines": "2587-2594",
+    "quote": "contentBlocks[value.index] = {\n  type: 'tool-call', toolCallId: part.id, toolName: part.name,\n  input: initialInput, firstDelta: initialInput.length === 0, ..."
+   },
+   {
+    "file": "@ai-sdk/anthropic/src/anthropic-language-model.ts",
+    "lines": "3030-3033",
+    "quote": "case 'content_block_stop': {\n  // when finishing a tool call block, send the full tool call:\n  if (contentBlocks[value.index] != null) {"
+   },
+   {
+    "file": "@ai-sdk/anthropic/src/anthropic-language-model.ts",
+    "lines": "3646-3651",
+    "quote": "flush(controller) {\n  // Preserve the existing no-output error path. Only partial output\n  // without a finish chunk receives an interrupted finish reason.\n  if (hasOutput && !hasStreamError) { ... (no handling of open contentBlocks)"
+   }
+  ],
+  "repro": {
+   "command": "node harness/run_aisdk.mjs corpus /tmp/triage_aisdk --only anth-pydantic-a9aa1fbe74 --modes json,stream --variants event",
+   "observed": "json toolCalls [('final_result', {})] finishReason length; stream toolCalls [] finishReason length"
+  },
+  "upstream_issues": [],
+  "confidence": "high",
+  "notes": "Classified sdk, not oracle. The body was built with Anthropic's official accumulator, but it matches what the real API returns non-streamed for the same truncation: the sibling cassette in pydantic/pydantic-ai at commit a654dd2 (tests/models/cassettes/test_anthropic/test_anthropic_tool_output_cut_off_by_max_tokens[False].yaml, same model claude-haiku-5-5, same usage 579 in / 40 out, stop_reason max_tokens) contains content [{type: tool_use, name: final_result, input: {}, caller: {type: direct}}]. So both paths received the same information and the provider's own non-streamed answer includes the truncated call. Dropping a call that never finished is defensible behaviour, but it is inconsistent with generateText. The real stream does omit content_block_stop here (framing not rebuilt). gh search vercel/ai ('truncated tool call max_tokens anthropic stream', 'max_tokens tool call missing streamText content_block_stop'): none found."
+ }
+]

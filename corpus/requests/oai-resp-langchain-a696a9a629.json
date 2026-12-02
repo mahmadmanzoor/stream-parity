@@ -1,0 +1,1 @@
+{"model": "gpt-4o-mini", "stream": true, "tools": [{"type": "function", "name": "multiply", "description": "return x * y", "parameters": {"properties": {"x": {"type": "integer"}, "y": {"type": "integer"}}, "required": ["x", "y"], "type": "object"}}, {"type": "web_search_preview"}]}

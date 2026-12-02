@@ -1,0 +1,1 @@
+{"max_tokens": 128000, "model": "claude-sonnet-4-6", "stream": true, "thinking": {"type": "adaptive"}, "top_p": 0.97}

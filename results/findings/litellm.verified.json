@@ -1,0 +1,252 @@
+[
+ {
+  "id": "LL-1",
+  "verdict": "confirmed-with-corrections",
+  "class": "sdk",
+  "kind": "lost-in-stream",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "all-recordings-share-trigger",
+   "direct-call",
+   "upstream-search"
+  ],
+  "corrections": "The comment the variant writes is a separate comment-only block (': keep-alive' followed by a blank line), not a line directly above the data line. Add 'media' to fields (3 recordings differ in media). finish becomes 'stop' in all 83 (24 had a different baseline finish, e.g. 'length' or 'tool_calls').",
+  "paper_sentence": "On all 83 Gemini recordings, adding an SSE comment line (': keep-alive') before each event made LiteLLM's streamed call return no text, no tool calls, finish 'stop' and a locally estimated usage (9 input, 0 output), without raising. LiteLLM's Gemini stream parser treats the comment as a broken JSON fragment, switches to fragment accumulation, and can never parse a later event.",
+  "when_it_matters": "Hits Gemini (and probably Vertex AI, which shares the same iterator; not tested) streaming through any proxy or server that sends SSE comment lines; a single comment mid-stream silently truncates the answer at that point; whether Google's own endpoints ever send comment lines is unknown (none of the 83 recordings has one).",
+  "upstream_issues": [],
+  "notes": "Re-derived: all 83 comment-variant results have content '', no tool_calls, finish 'stop', usage 9/0/9, no error; 9 = litellm.token_counter on the harness prompt [{'role':'user','content':'replay'}]. Direct test (/tmp/verify_litellm/gem_one_comment.py): one comment inserted after event 2 of a 7-event stream returns only the first 2 text deltas, so outside this variant the loss can be partial. gh search 'gemini keep-alive' (issues), 'gemini SSE comment' (prs): none."
+ },
+ {
+  "id": "LL-2",
+  "verdict": "confirmed-with-corrections",
+  "class": "oracle",
+  "kind": "different-value",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "all-recordings-share-trigger",
+   "upstream-search"
+  ],
+  "corrections": "The streamed completion count is a local count of the output text OR of the tool calls (13 of the 40 end in tool calls with empty text, e.g. 44 output tokens). Streamed reasoning_tokens is 0 for the 27 text answers and null for the 13 tool-call answers. Say plainly that OpenAI's own non-streaming endpoint always returns usage: the body's 'usage': null comes from accumulating a stream recorded without include_usage, so the json side is not what OpenAI itself would send.",
+  "paper_sentence": "On 40 OpenAI Chat recordings where neither the body nor the stream carries usage, LiteLLM's non-streamed result reports 0/0/0 tokens while its streamed result reports a local tiktoken estimate (prompt counted on the request messages, completion on the output text or tool calls). Neither number comes from the provider.",
+  "when_it_matters": "Hits users of OpenAI-compatible servers that omit usage in both modes; OpenAI's own API always returns usage when not streaming and returns it when streaming if stream_options.include_usage is set, so it does not produce this pair today.",
+  "upstream_issues": [],
+  "notes": "All 40 = exactly the oai-chat recordings with usage null in the body and no usage chunk in the stream (scripted). Prompt estimate 9 = token_counter on the harness prompt 'replay', not the original prompt. Class could be argued as oracle because the real OpenAI non-streaming response would carry usage; kept as sdk because both paths received identical (absent) usage and LiteLLM fills it two different ways. gh search 'stream_chunk_builder usage estimate', 'usage 0 non-streaming no usage': none.",
+  "adjudication": "Reclassified from sdk to oracle after the paper-level review. The body has usage null only because it was folded from a stream recorded without include_usage; OpenAI's non-streaming endpoint always returns usage, so the body is not what the provider would send. The observation itself stands: with no usage on either path, LiteLLM reports 0/0/0 when not streaming and a local estimate when streaming."
+ },
+ {
+  "id": "LL-3",
+  "verdict": "confirmed-with-corrections",
+  "class": "sdk",
+  "kind": "lost-in-stream",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "all-recordings-share-trigger",
+   "upstream-search"
+  ],
+  "corrections": "Non-streamed annotations keep the Responses API's flat shape {type, url, title, start_index, end_index}, not the Chat Completions nested url_citation shape; 'kept' is right, 'chat format' would not be. Upstream: not 'none found'; open PRs exist (see upstream_issues).",
+  "paper_sentence": "On 7 OpenAI Responses recordings with url_citation annotations (1 to 12 each), LiteLLM's chat-completions bridge returns the annotations when not streaming and none when streaming; the stream iterator has no branch for response.output_text.annotation.added and never reads annotations from the final events.",
+  "when_it_matters": "Hits anyone calling openai/responses/<model> (or another route through the Responses bridge) with web search and stream=True; the current API still sends url_citation annotations for web search.",
+  "upstream_issues": [
+   {
+    "number": 43818,
+    "title": "fix(responses): forward url_citation annotations on streaming bridge",
+    "state": "open"
+   },
+   {
+    "number": 45812,
+    "title": "fix(responses bridge): stop dropping reasoning items and url_citation annotations",
+    "state": "open"
+   },
+   {
+    "number": 44339,
+    "title": "fix(responses bridge): forward url_citation annotations on the Chat Completions stream",
+    "state": "closed"
+   }
+  ],
+  "notes": "All 7 streams have one annotation.added event per body annotation; texts identical in both modes. The issue is known upstream: two open PRs propose the fix, none merged in 1.111.1."
+ },
+ {
+  "id": "LL-4",
+  "verdict": "confirmed",
+  "class": "sdk",
+  "kind": "different-value",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "all-recordings-share-trigger",
+   "direct-call"
+  ],
+  "corrections": "",
+  "paper_sentence": "On 7 Gemini text-only answers whose usage has no thoughtsTokenCount, LiteLLM reports usage.completion_tokens_details.reasoning_tokens as null when not streaming and 0 when streaming; all other counts match. This is a difference in representation only.",
+  "when_it_matters": "Visible to anyone reading completion_tokens_details.reasoning_tokens on Gemini answers without a thought count (e.g. gemini-2.0-flash, or 2.5/3 answers that report no thoughts); it is cosmetic unless code treats null and 0 differently (e.g. sums the field); current models still omit thoughtsTokenCount when no thinking is reported.",
+  "upstream_issues": [],
+  "notes": "Exact split confirmed: of the 12 Gemini recordings without thoughtsTokenCount, all 7 with text-only parts differ; the 5 with functionCall, inlineData or thoughtSignature parts do not. Gemini's chunk_parser itself returns reasoning_tokens None (direct call); the 0 comes from stream_chunk_builder's simple-text path (reasoning_tokens=0). CustomStreamWrapper also calls stream_chunk_builder at end of stream and puts its usage on the usage chunk it yields, so the 0 is visible to a user who only reads the stream's usage chunk. In all 7, totalTokenCount = prompt + candidates, so 0 is also numerically correct."
+ },
+ {
+  "id": "LL-5",
+  "verdict": "confirmed",
+  "class": "sdk",
+  "kind": "raises-in-json",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "all-recordings-share-trigger",
+   "upstream-search"
+  ],
+  "corrections": "",
+  "paper_sentence": "On 6 OpenAI Responses recordings whose message carries a file_citation (4) or container_file_citation (2) annotation, LiteLLM's non-streamed bridge call raises APIConnectionError because its Message type only accepts url_citation annotations, while the streamed call returns the answer (without the annotations).",
+  "when_it_matters": "Hits non-streaming openai/responses/<model> calls that use file_search or code_interpreter and get file citations back; the current API still returns these annotation types.",
+  "upstream_issues": [
+   {
+    "number": 15098,
+    "title": "[Bug]: OpenRouter PDF file annotation in response fails Pydantic validation",
+    "state": "closed"
+   }
+  ],
+  "notes": "Error text confirmed: 'annotations.0.type Input should be 'url_citation' [input_value='file_citation']' (and 'container_file_citation'). #15098 is the same Literal check on another route, closed; the bridge path still fails in 1.111.1."
+ },
+ {
+  "id": "LL-6",
+  "verdict": "confirmed-with-corrections",
+  "class": "sdk",
+  "kind": "raises-in-json",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "all-recordings-share-trigger",
+   "upstream-search"
+  ],
+  "corrections": "Mechanism detail is wrong: McpListTools, McpApprovalRequest and LocalShellCall are pydantic BaseModels, so they take the 'elif isinstance(item, (dict, BaseModel))' branch (transformation.py 1561-1574) and _handle_raw_dict_response_item returns (None, index) for an unknown type (line ~1016, '# Unknown or unsupported type'); they do not reach 'else: pass' at 1576. The outcome (no choices, then ValueError at 1744-1745) is unchanged.",
+  "paper_sentence": "On 4 OpenAI Responses recordings whose output holds only mcp_list_tools/reasoning/mcp_approval_request (3) or reasoning/local_shell_call (1), LiteLLM's non-streamed bridge call raises 'Unknown items in responses API response', while the streamed call returns an empty answer with finish 'stop'. Both paths drop the approval request or shell call; only the non-streamed one says so.",
+  "when_it_matters": "Hits openai/responses/<model> users of remote MCP tools with approval required, or of local_shell; the current API still emits mcp_approval_request; whether local_shell is still served is unknown.",
+  "upstream_issues": [
+   {
+    "number": 37039,
+    "title": "[Bug]: chatgpt/* non-streaming chat completions fail with \"Unknown items in responses API response: []\" (streaming works)",
+    "state": "closed"
+   },
+   {
+    "number": 25429,
+    "title": "[Bug]: chatgpt/gpt-5.4 returns empty final Responses output, and completion() bridge fails with \"Unknown items in responses API response: []\"",
+    "state": "closed"
+   }
+  ],
+  "notes": "All 4 bodies have status 'completed' and no message/function_call item (scripted). The listed issues concern an empty output[] on chatgpt/, related but not the same trigger. gh search 'mcp_approval_request' found only feature request #17583 (closed)."
+ },
+ {
+  "id": "LL-7",
+  "verdict": "confirmed-with-corrections",
+  "class": "sdk",
+  "kind": "lost-in-stream",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "all-recordings-share-trigger",
+   "upstream-search"
+  ],
+  "corrections": "apply_patch_call_operation_diff.delta events appear in 2 of the 3 streams (not in oai-resp-ai-59c000c5f5). Operations seen: delete_file (1), create_file (2); no update_file in the data.",
+  "paper_sentence": "On 3 OpenAI Responses recordings with an apply_patch_call output item, LiteLLM's bridge returns an apply_patch tool call with finish 'tool_calls' when not streaming, and no tool call with finish 'stop' when streaming.",
+  "when_it_matters": "Hits agents that stream openai/responses/<model> with the apply_patch tool; an agent loop that runs tool calls stops after the streamed turn; the current API still offers apply_patch.",
+  "upstream_issues": [],
+  "notes": "gh search 'apply_patch stream' (issues), 'apply_patch_call stream' (prs): none."
+ },
+ {
+  "id": "LL-8",
+  "verdict": "confirmed",
+  "class": "sdk",
+  "kind": "different-value",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "all-recordings-share-trigger",
+   "upstream-search"
+  ],
+  "corrections": "",
+  "paper_sentence": "On 2 Anthropic recordings whose thinking is only redacted_thinking and whose usage has no thinking-token count, LiteLLM reports reasoning_tokens null (unknown) when not streaming and reasoning_tokens 0 with all output tokens as text_tokens when streaming. The streamed values are wrong, not just a different representation, because thinking did happen.",
+  "when_it_matters": "Hits Anthropic users who read completion_tokens_details from streamed responses with redacted thinking; newer recordings (claude-sonnet-5-5) carry usage.output_tokens_details.thinking_tokens, which both paths use, so current API responses probably do not trigger it (not tested for every model).",
+  "upstream_issues": [],
+  "notes": "Both recordings: thinking enabled with a budget, content [redacted_thinking..., text], usage without output_tokens_details (claude-3-7-sonnet, claude-sonnet-4-5). No other anth recording has redacted thinking. The streamed 0 is already on the usage chunk the stream yields. gh search 'redacted_thinking reasoning_tokens': none."
+ },
+ {
+  "id": "LL-9",
+  "verdict": "confirmed-with-corrections",
+  "class": "sdk",
+  "kind": "lost-in-stream",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "upstream-search"
+  ],
+  "corrections": "The rebuilt streamed tool call has arguments '{}', not ''. At content_block_stop, check_empty_tool_call_args returns False when no delta block was seen, so the input from content_block_start is never used.",
+  "paper_sentence": "On 1 Anthropic recording of a tool called from code execution, where the tool_use input arrives whole in content_block_start and no input_json_delta follows, LiteLLM's streamed result has the call with empty arguments ({}) while the non-streamed result has {'location': 'Boston'}.",
+  "when_it_matters": "Hits Anthropic programmatic tool calling (allowed_callers with code execution) when streamed; whether current API versions still send the input only in content_block_start is unknown beyond this December 2025 recording.",
+  "upstream_issues": [],
+  "notes": "Wire checked: content_block_start carries input {'location':'Boston'} with caller code_execution_20250825, followed directly by content_block_stop. Single recording. gh search 'programmatic tool calling stream arguments', 'content_block_start tool_use input' (prs): nothing relevant."
+ },
+ {
+  "id": "LL-10",
+  "verdict": "confirmed-with-corrections",
+  "class": "sdk",
+  "kind": "different-value",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "direct-call",
+   "upstream-search"
+  ],
+  "corrections": "Gemini's own stream chunk_parser returns total 764 (direct call); the 511 comes from stream_chunk_builder, and CustomStreamWrapper copies that usage onto the usage chunk it yields, so a streaming user sees 511 even without calling stream_chunk_builder. Upstream search not 'none': related issues exist.",
+  "paper_sentence": "On 1 Gemini recording with Google Search grounding (toolUsePromptTokenCount 253), LiteLLM reports total_tokens 764 (the provider total) when not streaming and 511 (prompt 32 + completion 479) when streaming. Neither result adds up: the non-streamed prompt plus completion is also 511.",
+  "when_it_matters": "Hits Gemini users with search grounding who read total_tokens from streamed responses; current Gemini responses with grounding still report toolUsePromptTokenCount.",
+  "upstream_issues": [
+   {
+    "number": 33530,
+    "title": "[Bug] Gemini grounded requests: toolUsePromptTokenCount not surfaced in Usage — causes prompt_tokens + completion_tokens != total_tokens",
+    "state": "closed"
+   },
+   {
+    "number": 47502,
+    "title": "[Bug]: Gemini 4 Argon (gemini-4-argon) sends unsupported candidate_count/penalty params and omits grounding toolUsePromptTokenCount from billable input tokens",
+    "state": "open"
+   }
+  ],
+  "notes": "Wire usageMetadata identical in stream and body (32/49/764, tool use 253, thoughts 430). Related issues are about the tool-use tokens and total in general, not the streamed/non-streamed split."
+ },
+ {
+  "id": "LL-11",
+  "verdict": "confirmed-with-corrections",
+  "class": "sdk",
+  "kind": "lost-in-stream",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "all-recordings-share-trigger",
+   "direct-call",
+   "upstream-search"
+  ],
+  "corrections": "Wrong function cited. The chunks are dropped by is_chunk_non_empty (streaming_handler.py 1156-1204), called in return_processed_chunk_logic (line 1325): it checks content, tool_calls, function_call, reasoning_content, provider_specific_fields, annotations, role, reasoning_items and thinking_blocks but not refusal, so a refusal-only chunk falls to the final else and is not returned. is_delta_empty (1116-1120) is only used on the finish chunk. Upstream: an open PR exists (not 'not done').",
+  "paper_sentence": "On all 4 OpenAI Chat recordings with a refusal (gpt-4o, 10 to 12 refusal deltas each), LiteLLM keeps the refusal in message.refusal when not streaming but yields none of the refusal chunks when streaming, so the streamed result is an empty answer with finish 'stop'.",
+  "when_it_matters": "Hits anyone streaming OpenAI Chat Completions (or a compatible server) through LiteLLM when the model refuses, e.g. with structured outputs; the current API still streams refusals as delta.refusal; no LiteLLM setting restores them.",
+  "upstream_issues": [
+   {
+    "number": 45423,
+    "title": "fix(streaming): keep delta.refusal chunks instead of dropping them",
+    "state": "open"
+   }
+  ],
+  "notes": "Probe (/tmp/verify_litellm/refusal_probe.py): 11 of 13 deltas reaching is_chunk_non_empty carry refusal; unpatched the stream yields 0 refusal chunks; forcing is_chunk_non_empty to accept refusal deltas yields 11 and stream_chunk_builder then rebuilds the full refusal. No configuration flag is read in is_chunk_non_empty, and 'refusal' does not appear anywhere in streaming_handler.py. repro/litellm_refusal.py reproduces the finding's observed output exactly. The 4 recordings are exactly the oai-chat recordings with refusal deltas (scripted)."
+ }
+]

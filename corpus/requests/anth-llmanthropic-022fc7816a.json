@@ -1,0 +1,1 @@
+{"max_tokens": 128000, "model": "claude-sonnet-4-6", "temperature": 1.0, "tools": [{"type": "web_fetch_20260318", "name": "web_fetch", "max_uses": 1}], "stream": true}

@@ -1,0 +1,528 @@
+[
+ {
+  "id": "LC-1",
+  "title": "Gemini streaming fails on every recording when the SSE stream has a ': keep-alive' comment line or 'data:' without a space, because google-genai's SSE reader only recognises the exact prefix 'data: '.",
+  "relation": [
+   "comment",
+   "nospace"
+  ],
+  "apis": [
+   "gem"
+  ],
+  "class": "upstream",
+  "kind": "raises-in-stream",
+  "recordings": [
+   "gem-mirascope-79cc192c6a",
+   "gem-mirascope-a8a64a827c",
+   "gem-mirascope-171ec4f217",
+   "gem-mirascope-682f0db96b",
+   "gem-mirascope-d76902db99",
+   "gem-mirascope-756681cb7b",
+   "gem-mirascope-74596c1fa0",
+   "gem-mirascope-81354b74b7",
+   "gem-mirascope-b2fe5af137",
+   "gem-mirascope-160ad87e9a",
+   "gem-mirascope-2651659632",
+   "gem-mirascope-8ffe733d6d",
+   "gem-mirascope-b4023a4e60",
+   "gem-mirascope-c0974780f9",
+   "gem-mirascope-f4ed0f08f8",
+   "gem-pydantic-05d0fcdaa0",
+   "gem-mirascope-fa8b7a7a50",
+   "gem-mirascope-1d9aa4212f",
+   "gem-pydantic-226b4d7340",
+   "gem-pydantic-3bae910190",
+   "gem-mirascope-1e1b893837",
+   "gem-mirascope-43cb95a832",
+   "gem-mirascope-a242039520",
+   "gem-mirascope-f1dd151bd6",
+   "gem-pydantic-eae83095f8",
+   "gem-pydantic-41c000b42a",
+   "gem-mirascope-5dcba37377",
+   "gem-mirascope-30dfc00b31",
+   "gem-mirascope-6d1e3620c9",
+   "gem-mirascope-f528d17c74",
+   "gem-mirascope-6cd7ab8d60",
+   "gem-mirascope-4adec09c2f",
+   "gem-mirascope-d564231465",
+   "gem-mirascope-bc6ca6f2a9",
+   "gem-pydantic-af823159d5",
+   "gem-pydantic-af53eec772",
+   "gem-mirascope-be96b64337",
+   "gem-mirascope-070c9ad684",
+   "gem-mirascope-8e6749e2d9",
+   "gem-mirascope-f9f856e06e",
+   "gem-mirascope-4f406489ed",
+   "gem-ai-436557b859",
+   "gem-mirascope-d9c5361493",
+   "gem-pydantic-ff6bf3e969",
+   "gem-mirascope-569674f470",
+   "gem-pydantic-17de5684af",
+   "gem-pydantic-771cba1222",
+   "gem-mirascope-cdbb28799b",
+   "gem-pydantic-517a2a82ac",
+   "gem-pydantic-6a5e5372b0",
+   "gem-mirascope-01a2527dd3",
+   "gem-mirascope-877e1e9cf9",
+   "gem-mirascope-cbab36888e",
+   "gem-mirascope-2fed87cce2",
+   "gem-mirascope-d4d060a469",
+   "gem-ai-cfa90c75ee",
+   "gem-mirascope-57f81faafc",
+   "gem-mirascope-a84f26c2bc",
+   "gem-pydantic-90ec4ef0bf",
+   "gem-mirascope-5376dc7d9b",
+   "gem-ai-c976d88d20",
+   "gem-mirascope-787f72e8bf",
+   "gem-pydantic-9fd5b37fda",
+   "gem-mirascope-35c2d761a5",
+   "gem-ai-11267af0b0",
+   "gem-mirascope-c8267f198f",
+   "gem-mirascope-c5eb959bd2",
+   "gem-pydantic-a80b32bae7",
+   "gem-mirascope-5c47d572b9",
+   "gem-mirascope-d6371a7d43",
+   "gem-ai-5908b22e42",
+   "gem-mirascope-800762e90b",
+   "gem-mirascope-0b78ad5132",
+   "gem-pydantic-e14778638e",
+   "gem-mirascope-2143b9bb17",
+   "gem-pydantic-1009c1eeb9",
+   "gem-pydantic-63d0464aea",
+   "gem-mirascope-adbe7d862d",
+   "gem-pydantic-3f70400368",
+   "gem-pydantic-5ca17a0d72",
+   "gem-pydantic-528c4013cf",
+   "gem-pydantic-e714e387d6",
+   "gem-pydantic-b7cd69e887"
+  ],
+  "n": 83,
+  "fields": [
+   "text",
+   "reasoning",
+   "tool_calls",
+   "tool_ids",
+   "server_tools",
+   "citations",
+   "finish",
+   "usage",
+   "error"
+  ],
+  "non_streamed": "(variant relation) baseline stream: normal result",
+  "streamed": "UnknownApiResponseError: Failed to parse response as JSON. Raw response: ': keep-alive' (comment) or 'data:{\"candidates\": ...' (nospace)",
+  "trigger": "Any SSE comment line ': keep-alive' before an event, or a field written 'data:{...}' with no space; both are valid per the WHATWG SSE spec.",
+  "mechanism": "google-genai 3.6.1 HttpResponse._iter_response_stream reads lines; a line that starts with exactly 'data: ' is buffered as data. Every other non-empty line is treated as part of a raw (non-SSE) JSON error body and fed to _RawJsonLineBuffer, which returns the line as a complete chunk as soon as its braces balance. ': keep-alive' has no braces, and 'data:{...}' has balanced braces, so each is yielded immediately as a chunk. segments() then passes it to _load_json_from_response, whose json.loads fails and raises UnknownApiResponseError. SSE comment lines are not ignored and the optional space after the colon is not optional. LangChain only consumes generate_content_stream, so the error comes from the dependency.",
+  "evidence": [
+   {
+    "file": "google/genai/_api_client.py",
+    "lines": "663-674",
+    "quote": "if line.startswith('data: '):\n  data_buffer.append(line[len('data: '):])\n  continue\nchunk = raw_buffer.add_line(line)"
+   },
+   {
+    "file": "google/genai/_api_client.py",
+    "lines": "431-433",
+    "quote": "self._lines.append(line)\nif self._depth == 0:\n  return self.flush()"
+   },
+   {
+    "file": "google/genai/_api_client.py",
+    "lines": "771-778",
+    "quote": "return json.loads(response)\nexcept json.JSONDecodeError as e:\n  raise errors.UnknownApiResponseError(\n    f'Failed to parse response as JSON. Raw response: {response}'"
+   },
+   {
+    "file": "langchain_google_genai/chat_models.py",
+    "lines": "4527-4531",
+    "quote": "response: Iterator[GenerateContentResponse] = (\n    self.client.models.generate_content_stream("
+   }
+  ],
+  "repro": {
+   "command": "python -W ignore harness/run_langchain.py corpus /tmp/triage_langchain/out --only gem-mirascope-79cc192c6a --modes stream --variants event,comment,nospace; and _RawJsonLineBuffer().add_line(': keep-alive') / add_line('data:{\"a\": 1}')",
+   "observed": "event: text '3', usage ok; comment: UnknownApiResponseError 'Raw response: : keep-alive'; nospace: UnknownApiResponseError 'Raw response: data:{\"candidates\": ...'. add_line returns ': keep-alive' and 'data:{\"a\": 1}' immediately as complete chunks."
+  },
+  "upstream_issues": [],
+  "confidence": "high",
+  "notes": "Package: google-genai 3.6.1 (googleapis/python-genai). Related but different: #3243 (closed, U+2028 line splitting). No issue found for SSE comments or 'data:' without space (searched 'keep-alive', 'SSE comment line', 'data: without space', 'UnknownApiResponseError stream'). Google's own endpoint is not known to send comments or omit the space, so impact is limited to proxies/gateways that rewrite SSE; the behaviour is still non-conformant SSE parsing."
+ },
+ {
+  "id": "LC-2",
+  "title": "Anthropic streamed usage reports cache writes as the generic cache_creation total, while the non-streamed result splits them into ephemeral_5m/1h and sets cache_creation to 0, because the stream path ignores message_start usage and message_delta has no nested cache_creation.",
+  "relation": "mode",
+  "apis": [
+   "anth"
+  ],
+  "class": "sdk",
+  "kind": "different-value",
+  "recordings": [
+   "anth-pydantic-b44b43445b",
+   "anth-pydantic-bc6d6351c7",
+   "anth-pydantic-6109dfb150",
+   "anth-pydantic-865d3ff7c1",
+   "anth-pydantic-c1422cfa8e",
+   "anth-pydantic-00cf5fa1b8",
+   "anth-pydantic-bc67e50ed2",
+   "anth-pydantic-48ced74ce7",
+   "anth-pydantic-4c26b06e87",
+   "anth-pydantic-fd6e66feb5",
+   "anth-pydantic-18fc17e237",
+   "anth-pydantic-e12dcc6edb",
+   "anth-pydantic-fa481db213",
+   "anth-pydantic-ec314a8c32",
+   "anth-pydantic-134d07c7d8",
+   "anth-pydantic-396fe22af3",
+   "anth-pydantic-88535708c7",
+   "anth-pydantic-583e399a3e",
+   "anth-pydantic-019afbb26e",
+   "anth-pydantic-e2c9b51612",
+   "anth-pydantic-fa43bd2778",
+   "anth-pydantic-98333cb38b",
+   "anth-pydantic-8376ed2ccd",
+   "anth-pydantic-bb6020b0c3",
+   "anth-pydantic-16027b690e",
+   "anth-pydantic-03b4cdac43",
+   "anth-pydantic-988f15db65",
+   "anth-pydantic-a2875dde94"
+  ],
+  "n": 28,
+  "fields": [
+   "usage"
+  ],
+  "non_streamed": "input_token_details {cache_read: 0, cache_creation: 0, ephemeral_5m_input_tokens: N, ephemeral_1h_input_tokens: 0}; core cache_write = 0",
+  "streamed": "input_token_details {cache_creation: N, cache_read: 0}, no ephemeral_* keys; core cache_write = N. input/output/total are equal.",
+  "trigger": "Prompt caching writes tokens: message_start usage has {\"cache_creation_input_tokens\":8021,\"cache_creation\":{\"ephemeral_5m_input_tokens\":8021,...}}; message_delta usage repeats {\"cache_creation_input_tokens\":8021} without the nested cache_creation object.",
+  "mechanism": "Non-streamed: _format_output calls _create_usage_metadata(data.usage) on the full Usage, which has the nested cache_creation; because the ephemeral_* sum is > 0, the function copies the ephemeral keys and sets the generic 'cache_creation' detail to 0 ('to avoid double counting'). Streamed: _make_message_chunk_from_anthropic_event deliberately emits no usage for message_start (comment: usage 'will be properly reported in message_delta'), and calls _create_usage_metadata(event.usage) only on message_delta; MessageDeltaUsage on the wire has no nested cache_creation, so the function keeps cache_creation=N and adds no ephemeral keys. The per-TTL breakdown sent in message_start is dropped and the detail dict has a different shape.",
+  "evidence": [
+   {
+    "file": "langchain_anthropic/chat_models.py",
+    "lines": "2535-2538",
+    "quote": "if event.type == \"message_start\" and stream_usage:\n    # Capture model name, but don't include usage_metadata yet\n    # as it will be properly reported in message_delta with complete info"
+   },
+   {
+    "file": "langchain_anthropic/chat_models.py",
+    "lines": "2696-2699",
+    "quote": "elif event.type == \"message_delta\":\n    usage_metadata = (\n        _create_usage_metadata(event.usage) if stream_usage else None"
+   },
+   {
+    "file": "langchain_anthropic/chat_models.py",
+    "lines": "3583-3590",
+    "quote": "for k in cache_creation_keys:\n    specific_cache_creation_tokens += cache_creation.get(k) or 0\n...\nif specific_cache_creation_tokens > 0:\n    input_token_details[\"cache_creation\"] = 0"
+   },
+   {
+    "file": "langchain_anthropic/chat_models.py",
+    "lines": "2800",
+    "quote": "msg.usage_metadata = _create_usage_metadata(data.usage)"
+   }
+  ],
+  "repro": {
+   "command": "python -W ignore harness/run_langchain.py corpus /tmp/triage_langchain/out --only anth-pydantic-b44b43445b --modes json,stream --variants event; plus _create_usage_metadata on MessageDeltaUsage vs Usage (/tmp/triage_langchain/repro.py)",
+   "observed": "json: input_token_details {cache_read:0, cache_creation:0, ephemeral_5m_input_tokens:8180, ephemeral_1h_input_tokens:0}; stream: {cache_creation:8180, cache_read:0}. Direct: delta usage -> cache_creation 8021; body usage -> cache_creation 0 + ephemeral_5m 8021."
+  },
+  "upstream_issues": [],
+  "confidence": "high",
+  "notes": "Same root as LC-3 (message_start usage is discarded on the stream path); separated because the effect and trigger differ. Predicate checked over all 639 anth recordings: every recording whose message_start has a nonzero ephemeral breakdown and whose message_delta lacks it differs, except anth-ai-4d34ffa0dd and anth-mirascope-5a0ccd0469 (flagged stale_usage_breakdown, body has no nested cache_creation, so no difference) and anth-mirascope-* with server tools where message_delta totals changed. None of these 28 is flagged stale_usage_breakdown: in each the nested breakdown in message_start sums to the final cache_creation_input_tokens, so the body's nested object is what the non-streaming API returns. Totals (input_tokens) agree; only the cache detail split differs. No upstream issue found."
+ },
+ {
+  "id": "LC-3",
+  "title": "Anthropic streamed usage has input_tokens 0 (and no cache details) when message_delta carries only output_tokens, as in older API responses, because the stream path discards the input counts sent in message_start.",
+  "relation": "mode",
+  "apis": [
+   "anth"
+  ],
+  "class": "sdk",
+  "kind": "lost-in-stream",
+  "recordings": [
+   "anth-openllmetry-ac31db248b",
+   "anth-openllmetry-ff683e9d7a",
+   "anth-openllmetry-f2c1e996c0",
+   "anth-openllmetry-3f9ade72bc",
+   "anth-openllmetry-3fe2f893c2",
+   "anth-openllmetry-0738738c72",
+   "anth-openllmetry-8ae362d4be",
+   "anth-openllmetry-fe6484b1de",
+   "anth-openllmetry-4fefc6944f",
+   "anth-openllmetry-a091769194",
+   "anth-openllmetry-afa2f1f9f2",
+   "anth-openllmetry-a269cf4cad",
+   "anth-openllmetry-1cbb282c8b",
+   "anth-openllmetry-dbc3099c5e",
+   "anth-openllmetry-29bddcae35",
+   "anth-openllmetry-db7f256ca8",
+   "anth-openllmetry-f9aad1e43b",
+   "anth-openllmetry-d870659229"
+  ],
+  "n": 18,
+  "fields": [
+   "usage"
+  ],
+  "non_streamed": "input_tokens = wire input_tokens (+ cache), e.g. 17; total = input + output; cache_read/cache_creation 0 when the wire has them",
+  "streamed": "input_tokens 0, total_tokens = output_tokens, input_token_details {}",
+  "trigger": "message_start usage {\"input_tokens\":17,\"output_tokens\":3}; message_delta usage {\"output_tokens\":92} with no input_tokens (wire format of claude-3.x era responses).",
+  "mechanism": "Non-streamed: _format_output -> _create_usage_metadata(data.usage) on the complete Usage (input_tokens present). Streamed: message_start produces a chunk with response_metadata only (no usage_metadata); message_delta produces usage via _create_usage_metadata(event.usage), where getattr(..., 'input_tokens', 0) is None/absent -> 0 and cache fields are None -> dropped. Chunks are summed with add_usage, so the only usage is the message_delta one. The SDK assumes message_delta repeats all counts, which current API versions do but older responses (and some proxies) do not.",
+  "evidence": [
+   {
+    "file": "langchain_anthropic/chat_models.py",
+    "lines": "2535-2545",
+    "quote": "if event.type == \"message_start\" and stream_usage:\n    # Capture model name, but don't include usage_metadata yet\n    # as it will be properly reported in message_delta with complete info"
+   },
+   {
+    "file": "langchain_anthropic/chat_models.py",
+    "lines": "2696-2699",
+    "quote": "usage_metadata = (\n    _create_usage_metadata(event.usage) if stream_usage else None\n)"
+   },
+   {
+    "file": "langchain_anthropic/chat_models.py",
+    "lines": "3595-3601",
+    "quote": "input_tokens = (\n    (getattr(anthropic_usage, \"input_tokens\", 0) or 0)  # Base input tokens"
+   }
+  ],
+  "repro": {
+   "command": "python -W ignore harness/run_langchain.py corpus /tmp/triage_langchain/out --only anth-openllmetry-ac31db248b --modes json,stream --variants event; plus _create_usage_metadata(MessageDeltaUsage(output_tokens=92))",
+   "observed": "json usage {input 17, output 20, total 37, cache_read 0, cache_creation 0}; stream {input 0, output 20, total 20, input_token_details {}}. Direct: delta-only usage -> input_tokens 0."
+  },
+  "upstream_issues": [],
+  "confidence": "high",
+  "notes": "All 18 are openllmetry cassettes of claude-3/3.5/3.7 models. 16 also differ in cache_read/cache_write (0 vs absent) because message_start had cache fields; 2 had none. Over all anth recordings, every recording with message_delta lacking input_tokens and message_start input>0 differs, except anth-ai-d92670e556, where both modes fail with the same harness ValueError (both-failed exclusion). The current API repeats input/cache counts in message_delta, so modern streams are unaffected; this matters for older recorded traffic and compatible proxies. No upstream issue found."
+ },
+ {
+  "id": "LC-4",
+  "title": "Anthropic streaming raises AttributeError ''dict' object has no attribute 'model_dump'' when message_delta carries context_management and the request goes through the non-beta client.",
+  "relation": "mode",
+  "apis": [
+   "anth"
+  ],
+  "class": "sdk",
+  "kind": "raises-in-stream",
+  "recordings": [
+   "anth-pydantic-680f6e41f4",
+   "anth-pydantic-46f91405fe",
+   "anth-langchain-8043cec3c1",
+   "anth-pydantic-6c63e6e849",
+   "anth-langchain-0fa224c817",
+   "anth-pydantic-11926ba3d4",
+   "anth-ai-efeb504f69",
+   "anth-pydantic-24f71744fa",
+   "anth-pydantic-338d22e214",
+   "anth-ai-a982b5ff9a",
+   "anth-langchain-3c32a20689",
+   "anth-ai-308231c2ae",
+   "anth-langchain-e0ec9d18a5",
+   "anth-pydantic-98d9523b4b",
+   "anth-ai-371069f420",
+   "anth-pydantic-eab9c198f2",
+   "anth-pydantic-5040b44229"
+  ],
+  "n": 17,
+  "fields": [
+   "text",
+   "reasoning",
+   "tool_calls",
+   "tool_ids",
+   "server_tools",
+   "citations",
+   "finish",
+   "usage",
+   "error"
+  ],
+  "non_streamed": "normal AIMessage (text/tool calls/usage)",
+  "streamed": "AttributeError: 'dict' object has no attribute 'model_dump'; whole stream lost",
+  "trigger": "message_delta event with a non-null context_management, e.g. {\"type\":\"message_delta\",...,\"context_management\":{\"applied_edits\":[]}}, on a request with no beta header (no betas, no beta-requiring tool).",
+  "mechanism": "_create routes to client.messages (non-beta) unless the payload has 'betas'. anthropic 2.16.0's non-beta RawMessageDeltaEvent has no context_management field, so construct() stores the unknown key in __pydantic_extra__ as a plain dict. In _make_message_chunk_from_anthropic_event, getattr(event, 'context_management') returns that dict and .model_dump() raises. The non-streamed path calls data.model_dump() on the whole Message and never touches the attribute, so it succeeds.",
+  "evidence": [
+   {
+    "file": "langchain_anthropic/chat_models.py",
+    "lines": "2707-2710",
+    "quote": "if context_management := getattr(event, \"context_management\", None):\n    response_metadata[\"context_management\"] = (\n        context_management.model_dump()\n    )"
+   },
+   {
+    "file": "langchain_anthropic/chat_models.py",
+    "lines": "2379-2381",
+    "quote": "if \"betas\" in payload:\n    return self._client.beta.messages.with_raw_response.create(**payload)\nreturn self._client.messages.with_raw_response.create(**payload)"
+   },
+   {
+    "file": "anthropic/_models.py",
+    "lines": "331-338",
+    "quote": "for key, value in values.items():\n    if key not in model_fields:\n        parsed = construct_type(value=value, type_=extra_field_type) if extra_field_type is not None else value"
+   },
+   {
+    "file": "anthropic/types/beta/beta_raw_message_delta_event.py",
+    "lines": "34",
+    "quote": "context_management: Optional[BetaContextManagementResponse] = None"
+   }
+  ],
+  "repro": {
+   "command": "python -W ignore harness/run_langchain.py corpus /tmp/triage_langchain/out --only anth-pydantic-680f6e41f4 --modes json,stream --variants event; plus construct_type(value=<message_delta with context_management>, type_=RawMessageStreamEvent vs BetaRawMessageStreamEvent)",
+   "observed": "json: text 'Hello!', usage ok; stream: AttributeError 'dict' object has no attribute 'model_dump'. Direct: non-beta event.context_management is dict; beta event.context_management is BetaContextManagementResponse."
+  },
+  "upstream_issues": [
+   {
+    "number": 41983,
+    "title": "langchain-anthropic: streaming crashes when message_delta carries context_management",
+    "state": "closed (not planned; auto-closed as programmatic submission, 2026-11-20)"
+   }
+  ],
+  "confidence": "high",
+  "notes": "All 19 anth recordings with a non-null message_delta context_management were checked: these 17 raise; the other 2 (anth-pydantic-8eebe5522b, anth-pydantic-f750f909f5) bind memory_20250818, which adds the context-management beta, so the beta client parses a typed object and they do not raise (control). Several of the 17 (anth-ai-*) requested no context_management at all, so the API sends this field on ordinary non-beta requests. The harness does not pass the recorded context_management setting; whether passing it would route through the beta client was not tested (langchain_anthropic does not add a beta for it in _get_request_payload as far as read). anth-pydantic-46f91405fe and -680f6e41f4 are flagged stale_usage_breakdown, but their difference is this raise, not usage."
+ },
+ {
+  "id": "LC-5",
+  "title": "Gemini non-streamed text loses trailing newlines because langchain-google-genai rstrips '\\n' from every text part only when not streaming.",
+  "relation": "mode",
+  "apis": [
+   "gem"
+  ],
+  "class": "sdk",
+  "kind": "lost-in-json",
+  "recordings": [
+   "gem-mirascope-1d9aa4212f",
+   "gem-pydantic-af823159d5",
+   "gem-pydantic-e714e387d6"
+  ],
+  "n": 3,
+  "fields": [
+   "text"
+  ],
+  "non_streamed": "text without trailing newline(s), e.g. 'The capital of France is Paris.'",
+  "streamed": "text as sent, e.g. 'The capital of France is Paris.\\n'",
+  "trigger": "A text part (in the body) ending in '\\n': {\"parts\":[{\"text\":\"The capital of France is Paris.\\n\"}]}",
+  "mechanism": "_parse_response_candidate is called with streaming=False from _generate (via _response_to_result) and with streaming=True from _stream. For each text part it does text.rstrip('\\n') only when not streaming ('Remove erroneous newline character if present'). In the stream the newline usually arrives in a chunk of its own or at the end of a chunk and is kept. The body is faithful: merge_gemini concatenates the streamed text parts, giving the same text the stream carries; google-genai passes text unchanged in both paths.",
+  "evidence": [
+   {
+    "file": "langchain_google_genai/chat_models.py",
+    "lines": "1919-1923",
+    "quote": "text = part.text\n# Remove erroneous newline character if present\nif not streaming:\n    text = text.rstrip(\"\\n\")"
+   }
+  ],
+  "repro": {
+   "command": "python -W ignore harness/run_langchain.py corpus /tmp/triage_langchain/out --only gem-mirascope-1d9aa4212f --modes json,stream --variants event",
+   "observed": "json text 'Here are all 50 U.S. states, listed alphabetically:'; stream text '...alphabetically:\\n\\n' (single-chunk stream, MAX_TOKENS)"
+  },
+  "upstream_issues": [],
+  "confidence": "high",
+  "notes": "Predicate exact over all 83 Gemini recordings: the 4 whose body has a text part ending in '\\n' are exactly the 4 with a text difference. gem-pydantic-41c000b42a also shows this text difference but is counted under LC-6 (its usage difference) so each recording appears once. The code comment calls the newline 'erroneous', but no documentation says invoke and stream should differ. No upstream issue found."
+ },
+ {
+  "id": "LC-6",
+  "title": "Gemini streamed usage keeps a larger earlier count when a later chunk reports a lower cumulative count, because chunk deltas are floored at zero and only input_tokens is corrected; non-streamed reads the final counts.",
+  "relation": "mode",
+  "apis": [
+   "gem"
+  ],
+  "class": "sdk",
+  "kind": "different-value",
+  "recordings": [
+   "gem-pydantic-41c000b42a",
+   "gem-pydantic-5ca17a0d72"
+  ],
+  "n": 2,
+  "fields": [
+   "usage"
+  ],
+  "non_streamed": "final usageMetadata: e.g. input 79, output 12, total 91 (41c000b42a); output 78 (5ca17a0d72)",
+  "streamed": "total 169 (41c000b42a); output 93 (5ca17a0d72)",
+  "trigger": "Cumulative usageMetadata that decreases across chunks: chunk1 {\"promptTokenCount\":169,\"totalTokenCount\":169}, final {\"promptTokenCount\":79,\"candidatesTokenCount\":12,\"totalTokenCount\":91}; or (server-side google_search) chunk1 {candidates 15, thoughts 78}, final {thoughts 78, no candidates}.",
+  "mechanism": "_stream keeps prev_usage_metadata = running sum of emitted chunk usages and calls _response_to_result(chunk, prev_usage=...), which emits subtract_usage(cumulative, prev). subtract_usage floors every field at max(l - r, 0), so a decrease is lost and the running sum stays at the earlier maximum. The code special-cases a lower final prompt count ('Gemini 2.0 returns a lower cumulative count of prompt tokens in the final chunk. We take this count to be ground truth') by fixing input_tokens only; total_tokens and output_tokens are not corrected. Non-streamed _generate reads the single response's usage directly.",
+  "evidence": [
+   {
+    "file": "langchain_google_genai/chat_models.py",
+    "lines": "2237-2248",
+    "quote": "lc_usage = subtract_usage(cumulative_usage, prev_usage)\nif prev_usage and cumulative_usage[\"input_tokens\"] < prev_usage.get(\n...\nlc_usage[\"input_tokens\"] = cumulative_usage[\"input_tokens\"] - prev_usage.get(\"input_tokens\", 0)"
+   },
+   {
+    "file": "langchain_core/messages/ai.py",
+    "lines": "798, 850",
+    "quote": "Token counts cannot be negative so the actual operation is `max(left - right, 0)`.\n(lambda le, ri: max(le - ri, 0)),"
+   },
+   {
+    "file": "langchain_google_genai/chat_models.py",
+    "lines": "4533-4552",
+    "quote": "prev_usage_metadata: UsageMetadata | None = None  # Cumulative usage\n...\nelse add_usage(prev_usage_metadata, message.usage_metadata)"
+   }
+  ],
+  "repro": {
+   "command": "python -W ignore harness/run_langchain.py corpus /tmp/triage_langchain/out --only gem-pydantic-41c000b42a --modes json,stream --variants event",
+   "observed": "json usage {input 79, output 12, total 91}; stream {input 79, output 12, total 169} (input corrected, total not)"
+  },
+  "upstream_issues": [],
+  "confidence": "medium",
+  "notes": "High confidence for gem-pydantic-41c000b42a: the SDK itself treats the final lower count as ground truth, and only total stays inflated (79+12 != 169). For gem-pydantic-5ca17a0d72 (gemini-3-flash-preview, google_search) the wire usage is non-monotonic and the final chunk omits candidatesTokenCount although text was produced; the body takes the last chunk's usage (merge_gemini rule), and what the real non-streaming API reports here is unknown, so the 'correct' value is uncertain, but the mechanism of the difference (floored deltas) is certain. 41c000b42a also has the LC-5 text difference. No upstream issue found."
+ },
+ {
+  "id": "LC-7",
+  "title": "OpenAI Responses: a function call cut off by max_output_tokens is an invalid_tool_call when not streamed but a valid tool call with repaired (partial-JSON) arguments when streamed.",
+  "relation": "mode",
+  "apis": [
+   "oai-resp"
+  ],
+  "class": "sdk",
+  "kind": "different-value",
+  "recordings": [
+   "oai-resp-pydantic-ced0998e12"
+  ],
+  "n": 1,
+  "fields": [
+   "tool_calls",
+   "tool_ids"
+  ],
+  "non_streamed": "tool_calls []; invalid_tool_calls [final_result, args = truncated string, error 'Unterminated string ...']",
+  "streamed": "tool_calls [final_result {cities: [Tokyo, Delhi, Shanghai, {}]}] (an empty object invented for the cut-off element); invalid_tool_calls []",
+  "trigger": "status incomplete, incomplete_details {reason: max_output_tokens}, function_call item with arguments '{\"cities\":[...,{\"name\":\"Shanghai\",\"country\":\"China\"},{\"' (same string in body and in response.function_call_arguments.done).",
+  "mechanism": "Non-streamed: _construct_lc_result_from_responses_api parses output.arguments with json.loads(strict=False); the JSONDecodeError makes it an invalid_tool_call. Streamed: argument deltas become tool_call_chunks; when chunks are added and the final AIMessageChunk is validated, AIMessageChunk.init_tool_calls parses each chunk's args with parse_partial_json, which closes open strings/brackets and returns a dict, so the call is valid; message_chunk_to_message keeps these tool_calls. The streamed path never re-checks the arguments strictly once the stream ends, and ignores the incomplete status.",
+  "evidence": [
+   {
+    "file": "langchain_openai/chat_models/base.py",
+    "lines": "5360-5365",
+    "quote": "try:\n    args = json.loads(output.arguments, strict=False)\n    error = None\nexcept JSONDecodeError as e:"
+   },
+   {
+    "file": "langchain_core/messages/ai.py",
+    "lines": "555-560",
+    "quote": "for chunk in self.tool_call_chunks:\n    try:\n        args_ = parse_partial_json(chunk[\"args\"]) if chunk[\"args\"] else {}\n        if isinstance(args_, dict):"
+   }
+  ],
+  "repro": {
+   "command": "python -W ignore harness/run_langchain.py corpus /tmp/triage_langchain/out --only oai-resp-pydantic-ced0998e12 --modes json,stream --variants event; plus parse_partial_json(args) vs json.loads(args)",
+   "observed": "json: tool_calls [], invalid_tool_calls 1; stream: tool_calls [{cities: [..., {}]}], invalid 0. parse_partial_json returns {'cities': [..., {}]}; json.loads raises 'Unterminated string starting at: line 1 column 121 (char 120)'."
+  },
+  "upstream_issues": [],
+  "confidence": "high",
+  "notes": "The mechanism is in langchain_core and applies to any provider that streams tool_call_chunks, not only oai-resp; only this recording in the corpus triggers it for LangChain. Searches 'parse_partial_json truncated tool call stream', 'incomplete tool call streaming invalid_tool_calls' found nothing."
+ },
+ {
+  "id": "LC-8",
+  "title": "An OpenAI Chat Completions refusal is kept in additional_kwargs['refusal'] by invoke and is lost when streamed.",
+  "relation": "mode",
+  "apis": [
+   "oai-chat"
+  ],
+  "class": "sdk",
+  "kind": "lost-in-stream",
+  "recordings": [
+   "oai-chat-ai-7932491ea7",
+   "oai-chat-ai-b0b4601dbd",
+   "oai-chat-mirascope-5f7fc3dffa",
+   "oai-chat-mirascope-d936e1ad5c"
+  ],
+  "n": 4,
+  "fields": [
+   "refusal"
+  ],
+  "non_streamed": "additional_kwargs['refusal'] holds the refusal text (and content_blocks has a refusal block)",
+  "streamed": "the aggregated message has no refusal anywhere and empty content",
+  "trigger": "chunks whose delta carries refusal text, e.g. {\"delta\":{\"refusal\":\"I'm\"}}",
+  "mechanism": "The non-streaming converter _convert_dict_to_message copies message.refusal into additional_kwargs. The streaming converter _convert_delta_to_message_chunk reads content, function_call and tool_calls from the delta and has no branch for refusal, so the fragments are discarded.",
+  "evidence": [
+   {
+    "file": "langchain_openai/chat_models/base.py",
+    "lines": "257-258",
+    "quote": "if refusal := _dict.get(\"refusal\"):\n    additional_kwargs[\"refusal\"] = refusal"
+   },
+   {
+    "file": "langchain_openai/chat_models/base.py",
+    "lines": "562-615",
+    "quote": "def _convert_delta_to_message_chunk(...)  # no use of \"refusal\" anywhere in this function"
+   }
+  ],
+  "repro": null,
+  "upstream_issues": [],
+  "confidence": "high",
+  "notes": "Found after refusal was added to the core view. Applies to the Chat Completions path only; with use_responses_api=True the refusal is kept in both modes. Upstream issue search not done."
+ }
+]

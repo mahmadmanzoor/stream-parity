@@ -1,0 +1,1 @@
+{"max_tokens": 128000, "model": "claude-sonnet-5-5", "output_config": {"format": {"type": "json_schema", "schema": {"type": "object", "properties": {"confidence": {"type": "number", "description": "{maximum: 1.0, minimum: 0.0}"}, "title": {"type": "string", "description": "{minLength: 1}"}}, "additionalProperties": false, "required": ["confidence", "title"]}}}, "stream": true}

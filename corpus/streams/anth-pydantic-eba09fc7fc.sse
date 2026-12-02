@@ -1,0 +1,288 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-sonnet-5-5","id":"msg_011CgPJ2NDPJ1bB9P8Ap2iqZ","type":"message","role":"assistant","content":[],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":5978,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"output_tokens":16,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null}         }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"server_tool_use","id":"srvtoolu_01PipHV6fag6qe2vYY8XXsch","name":"code_execution","input":{}}}
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":""}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"{\"code\": \"r = await web"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"_search({\\\"query\\\":"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":" \\\"San Francisco weather"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":" today\\\"})\\nfor i"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":",x in enumerate("}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"r[:5]):\\n    "}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"print(i, x.get('"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"title"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"'), x.get('url'"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"), x.get('page_age"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"'))\\n    print(x."}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"get('content','')[:800"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"]."}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"replace('"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"\\\\n',' '))\\n    "}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"print('---"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"')"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"\"}"}              }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0               }
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"server_tool_use","id":"srvtoolu_01KG5V9uUBUy6HFE2ATi8dB7","name":"web_search","input":{"query":"San Francisco weather today"},"caller":{"type":"code_execution_20260120","tool_id":"srvtoolu_01PipHV6fag6qe2vYY8XXsch"}}        }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1         }
+
+event: content_block_start
+data: {"type":"content_block_start","index":2,"content_block":{"type":"web_search_tool_result","tool_use_id":"srvtoolu_01KG5V9uUBUy6HFE2ATi8dB7","content":[{"type":"web_search_result","title":"San Francisco, CA Weather Forecast, Conditions, and Maps","url":"https://weather.yahoo.com/us/ca/san-francisco/","encrypted_content":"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","page_age":"247 days ago"},{"type":"web_search_result","title":"San Francisco, CA Weather forecast, Conditions and Maps - Yahoo Weather","url":"https://weather.yahoo.com/en-sg/us/ca/san-francisco/","encrypted_content":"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","page_age":null},{"type":"web_search_result","title":"San Francisco, CA Current Weather","url":"https://www.accuweather.com/en/us/san-francisco/94103/current-weather/347629","encrypted_content":"Et4KCioIFRgCIiRmMDIyNDhmOC1jZWJhLTRlNmMtYmU3MC0yMGZkNzI5ZWM4YTESDHfxNIi2g2k8B6BarxoM3J9unZ5AtwYL5+SOIjBP6ahQ1RDxXqFNpEvUdJh1PbEqbN75TPBtoWAtAHz/sEab7PN7msIKQobwpfiKY8Uq4Qm7b4MMwGEEifOCoi1Z/mZ1EcduL3Ss5tFeIDCrWXv0hZuJ5PfQw4d1pp6SWQ9TVs/rT0O7J7BLraU40ogVASRB+BAs/bC91VwFB36kyXWxc7Armeasvj3kz6h9139178D+HuLe0xkesUw4DuzbtbvRViS4CSwChGhPysFq4+LijP6j1t14OckthSETDZUMYz8b83P2nlONeR9f9KCKYnDqTefJvJ9SKGGkAmI2asVglNm+ki9i7NiLjmJ8wCjxPoOpoCAS8S/OWaVuIIslXNYVGwqRE7eqj90SRdVmhe0hhZ8SksrgWgPwej0TNl5tj2ksWCitA0rEqV/r+OmDKkUh073hrjDna7n842nqw+ljJKm+Vh+OEkusxeXvIwlp8WyDhEA1krcmGtH1P46s0y8W9QkVl45ZG0fW8sLLOCacrjT+QB99lGm9bApGhYW1DRqcA1xYit3YDvAxTAO7mMc3M0EME+cni0k7S3doFCkIHBOF2G4MZC53CFgrE4HpTga+sR9ssfACDSDhYUZOqgSr+sISMSxsc31kp3dUc65InYu3DUOkUQNF3zX0HROwAC2PdG+b9Mg6EAZH2BgcRIGWCveR/5n8Dxabxm+rH58oHq+2m19d5u+Zo38ACik8+wdqUQ4SauMX/C9YpDszTqZIi2TdnFLBe2W7AanohNWZ/1oXiX2AshorRvjyFftzRQTK7rm59tUYBF5X2GMwU7JpGa4Lrp+o7Mtj3YZjars0LHNjqtb5XWCr8GDyKnD/1d7JKuVrvt1hbx8YYsMA/4rrpYnCve+C9n1lEKwkPbWUrXWQLZ6PSqnJN0Mw0K6mZ9NclaQ17olfCD4fXIecJi3suKUP9h+EyfCZf6KPdstsD4t1s54K3RwQ28GwI3TQUUxPFG+Ti9lw8cD/dl2bFxNlI9FidQWszB1W0YwTruvPYwWZejQD76u9nk/MjkGmRcKtQCEYIZE/RZrYb3RY7fz99JkrxRzeLaOCRcrY0gqG56+hyslRbqWYJoqigJqtMMlVliAY9QmzcOLlkNtWAyv1jjXxvqESqwSUsV2DLP+rot167jy8J2UysQd8CnuUL2EJDFi/BD4EKW2r5cIL/QT0u2hL+8O+tJtKSmmASA88XuzAJ7Anq1Az4E8CYhEm5hqZfKL4umM46MWuSt0/F8CwiSHTMTqfm1zRaUQ/p7P5wMu9yuvYINsqq8JqM6B5UVk1etmwvOoE7y5RGR/MtKpHOaO6sXjz7lcpxj3YKZommHMocR0NrH43cHteun/nDJOuo3SojS02SwaAXKRcbVm3grM4LfnwrkOqmtJLVSWxtPWgmp+wCcP7uwv1AyIWFEb8LgHR6fR9/MCEPSMFrBzbR75deGqCe76YV1WY07nqN1m1njfaksqT3GMezNmX5i/btN4cxPdxfqdJLG0lka7m78Au7AabGzk72B2fLmIVHqA4ii7K2cgzg3PHL/nK0xjQ/o956R5EUzcylB6AIJFJ+XMtXfBVZhQPXNueQjvOAeE2Kj/eIPsuPHYbAT4e9CPBxzRGgqUFbIt80pRxdWEBKj1i/QSCxFfosNAc7a4/CMhEJfUNhh0YGjPjFgR4DkSnutPk0VyXSQ0WUj5B55QbMZ6HjxNQKP7WwweuPSAEm6cS3BP1pfFqE5qMQ2qyMY6gGAM=","page_age":"81 days ago"},{"type":"web_search_result","title":"San Francisco, CA Weather Forecast","url":"https://www.accuweather.com/en/us/san-francisco/94103/weather-forecast/347629","encrypted_content":"EpwJCioIFRgCIiRmMDIyNDhmOC1jZWJhLTRlNmMtYmU3MC0yMGZkNzI5ZWM4YTESDMJ+vQj9mgDxCm5GXhoM3H7dOe3f7jrM0PrqIjCrwQjZgHYGCpKPe1m1tezZneirooVts9NWSUHzorQ/tFXoz9p4PV12LIcAvyTctbUqnwhRs3cn0Gp7LzHcljCIrg4b775Cto+Y7vqa7hcGw891yYSW3e2ZFLzdGnnXzjnxV8Zqh0a1fEHVKgUO4RQ1YChZlTEiYIue5IZ6b7kBYWWWoBKHsbMpghNUrl6fJddsx+5Rm15YwcSCbaZISOw2oJaucd+qOCURmGjauhiybAUQoUuL4aN9Sb0kuGDo8s5w5Ha+wZA5SnNMkg0xWeOg03ajy2gOYX7nVXsdOR+FXMJx/Sw5Ghoo8RZBFH/k8+EqDR163kFrL1PeKc+2+Nw7JgFCTu2FNp5cQq3GqnVAxLUJbliyyedEi1IoJUJnojnB7zrpNwlGP56DT+JeON44jshXaw5CBEYXh09ciJXoCkHGW9z6JAq66TO7mrf1lE5XU0C1CVYwE+JM38XRAEti84jgCs5n19JF854xd+eiGDU/ZwnZlKBr4F0X4A9gMAWJVCTOE/ZqQwJJCSs9L3dBm1KOX5j7e2Y1Ko/OoXROLDTQ4LWl6UoOB8m1B90hTkGBjawSkCTGJk+FX/I5a1wM9mdZiAe6JQaCV9F0QFe0ASyi635+ga3J1Qu4/PtljEPZzxBmubON2Qn6uIRhRkXsUoqW+CUpDmUyxqbmT+9XaLNQdCA340U8m5Z3Sr8rYQGIuWESxx/KFoA0V4gzyO2JeBU4fpC06C1KxT94N4z9IqUANRM+9KtevfE7Zz6W/B4BfG1Ru4A8Hhf6sQMMmwoZF4djUS0r6fzFCvhkhVS3DRpZ8LHqjMgkPO/3sGiguTbE2gcUa8MnkcHm7U247o+HuYk90mH7hKrlrx9Pfdi3nreoc3d5+4EH3CkrZ+QAmPBwN2qccrinxifsYNiV1SJflgiX+MlxDRSiQy3q3md0UHB4xI47RWjVnZZnemrtVyDgaI5dxGEjJvvMOEXc2i2r9k0ArymmKR2VqU7MtRhxpKzlyW6iNNgm7yPmFiedHhf+m5JndXthl2Yifeeh4eAs02dFtz0yBKfIV5rrBZ3TBQ0uUyure808JYofxyRifao8xTv8WYM8DowS3r9kc5FRP4/aGhJHnrmzTK92c/gJFI1Ws+rlT99lb83/K06nV3QNrCD3jLQ/trf8msWHlwgUfZCBPrOFjlEYPDfgnrcXtmNxTRfCEvKA9cfr4LPD/sf9S2gqmt2hwu2c+byeC4dOzDDMQZF8Z10x8lulgzFAl/SIA3iukCkqm74Vd2x+s99qS/vdPZrKFOEJZ5N1OBiIRtd0/+Ap3zZfu52gGAQj6dov7sSc77QRRQWYxvSHpSQp9+ZkORikfZ748viHgktrERah6nGxCUvh/rxTFXg+I8defTgK/qTCXmsmUC+TLOXD2eaJvhDuPR5kHdJvLd47Ev8DDGv4r7q+oVFUyhnXECHN91axem+CkngjYTCQNmIOAhgD","page_age":"9 days ago"},{"type":"web_search_result","title":"San Francisco, CA Weather Forecast","url":"https://www.foxweather.com/local-weather/california/san-francisco","encrypted_content":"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","page_age":"3 days ago"},{"type":"web_search_result","title":"San Francisco, CA Current Weather - The Weather Network","url":"https://www.theweathernetwork.com/en/city/us/california/san-francisco/current","encrypted_content":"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","page_age":"9 days ago"},{"type":"web_search_result","title":"San Francisco, CA Hourly Weather Forecast","url":"https://www.wunderground.com/hourly/us/ca/san-francisco","encrypted_content":"Eq0GCioIFRgCIiRmMDIyNDhmOC1jZWJhLTRlNmMtYmU3MC0yMGZkNzI5ZWM4YTESDIxniPNKiNBS3HmSuhoMq6NdmDmlG0wJ8iR1IjCX9puBWIjv5zpbpX1sMpvqE09CvCftJxI68/kd+wBVX4lwcPIHs5HkogBd93WQ+7AqsAUKoaUFr/Ysu2Eq4EX/o9kj8FEe5TExgPGh8qpOvqETdlBUmynuoe4e8p7XIVHrUY7LXCf4JRABa7qaHa7QDQR3DmNoTY/tP4i0fi5vedoDxTLmhyRjHxH+quO6OhzsqViti+y2N7wUZ7gwt2JvVB2iTqWFiaa72VgqjgMovrCDdDhOqQIsHnOVAK+umKMy4R3AMTvJNXtd3mDQNb+j5q1sdCqvZKK/GCai5I5YwixBsSR4KEsg8Ol2Uz/3vaNA9E3K+yp5ivgi6MFzMNImUw+jmkNxW2BT2xvRl4CpyBMSiDSVI3Bes0oA0SzCtzVa32jzHY5WcukEHR1BI98piU9AR4WWflaZK4Zb+0uJwPuAa42vrJlQSFJCE34dKgVxXjxudY/2keK2yQQUW04BbxNpj+BS+W6Hd5TFi6pjE7Gbl8g+iCXtuibOuRVnCEqGXHGHcyjvkbeTTJN3rIfbsnETm3PmwSJ4wW5PKnG6mjD44eSfP/GnbmGuKLtDnFJDrmkvB+2ScOgGE/mR2d2rogoSZOn8EjP+btPD/EKjToNrqKojTmqzzuteDfVEVG2pDI3GF7/2mv5l6qhCpJ/G/uZ3mLveLdOcfM7npGztmIg8st7NkNY02wnGwPwPFnKqqxkyE/PNKMcS5mttC4gOkA1W8u5yz/xoDdlSxwJlFfg7xFmHq4l0WqWXTtT4Na7UjdLFJoS52IsRG7HkG3TezlJRLJRqZWh/6/qAYkte6VSZ4ErmkolEuqV6Tu/jnxHPT2H9euKZMyv5c+8Ywgk/fiEtYUQkrMhrDvoIkFjNVQHl5DZYBL9I4MQT3NLL54N2JclU+tiUg/FmHiQeHfpbB6jeDKxdr2B1mCDuhuhzgh5oMx1+QLfoZHd6wKS9kvUJUwzZySE2AjYuOODuKWmpeeJmGAM=","page_age":"304 days ago"},{"type":"web_search_result","title":"San Francisco, California, United States Weather Forecast","url":"https://www.msn.com/en-xl/weather/forecast/in-San-Francisco,%20California","encrypted_content":"Eu4FCioIFRgCIiRmMDIyNDhmOC1jZWJhLTRlNmMtYmU3MC0yMGZkNzI5ZWM4YTESDFINjKGuRGxLRRW4LhoMOr/Ysa+GKI3N4RVtIjDgDhMSL/kHPFRPGbr9Jqb89aAxPHRQRO87Le2bt1Q9G+Wvql9vCo1NcuF0jvSECR0q8QQQ9YIugqwvWjN96kGMJfKdEKJFlok3WX5spKA9mh4PaPcYLZSjj26GRerC7HIHNSPokb0hlYrgnpVuxapoNthboo+g7MaoKVqzsfH8Lb4xE9hik8K4HAifWEUOuthb8SGb0WE14KstjzAxbjHvXCnrlweFZQv70x747jjuzeX2olYiMzMeXbvEVGJfAM/w3LZgFLkdWt0y602MGr1/2IGA5hV9JmIxvZjiIbQrS0lJnOyNZu0wqCDja8nAURkerTUW4+a3Idmhfwn4opw3st5xsUQNDg4yIEbATF6DHTKeyuZ1g8gePAWTCEjndW8j6KcQJ2G9XLwPA7OvjFyctB3ydrD0W6GEqyVnMHBKilEbu5mtZZnqRWTHjHIOIo+VztctYnfQUMusiqqp+HL5pvd5GOB/yrB/hh/qAWrzkgmWwvQaRFTUDKMWhJHXzGMRNqNbI29u+4Kh4rMNRSijlTHhMvDPo7I0lNpDMCIKVwVJRrdkywlJZxM7po4sKmNAeW3AGXoYWFVc1w4KN+075WUufaywySoiQnqBhgeNWL4H1/y3ZOEO4dHa4Qit+njphbXn+gYwQY6cWTQvG5SG9PuUU6gwe5VZrY7fNaqOaI40ld9gWMIrfrf00cAkLYuTkQZOnJC0gyabN8JZhRRSuEZJV4J/mgautjdAZl2CxcOQRzYMytygIwmMRSlk2LUmolvu1/GOpn76yuRfVfOsC2CZeBoIgiBltdO5E2bWTQYK4JArMXCM6Mpn+o9yRdTX0x3u217AYkqPGiHZwuk7SBIbqbE+2F6Ggpl6MVNpCVe5oy0vLBjwpEpjF/zde1QmqnM+GAM=","page_age":null},{"type":"web_search_result","title":"Five Day Forecast San Francisco","url":"https://stripe.jhu.edu/news/five-day-forecast-san-francisco","encrypted_content":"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","page_age":null},{"type":"web_search_result","title":"San Francisco Weather Forecast California, United States of America","url":"https://www.weatherapi.com/weather/q/san-francisco-2550230","encrypted_content":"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","page_age":null}],"caller":{"type":"code_execution_20260120","tool_id":"srvtoolu_01PipHV6fag6qe2vYY8XXsch"}}        }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":2        }
+
+event: content_block_start
+data: {"type":"content_block_start","index":3,"content_block":{"type":"code_execution_tool_result","tool_use_id":"srvtoolu_01PipHV6fag6qe2vYY8XXsch","content":{"type":"encrypted_code_execution_result","encrypted_stdout":"Eo4BCioIFRgCIiRmMDIyNDhmOC1jZWJhLTRlNmMtYmU3MC0yMGZkNzI5ZWM4YTESDGL66dDU51qW1cxeuxoM+XsxSSSg+SebDoAkIjC02Gf+mC2728oRdDWhptAl+2g4qRmXZ08RJEex7PW3EgG02DpHd3jKzouZ8vsTkrIqElxQsZnC8ko21pB7RCb37i1dVBgD","stderr":"Traceback (most recent call last):\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 190, in run\n    return runner.run(main)\n           ^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/base_events.py\", line 654, in run_until_complete\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/tmp/srvtoolu_01PipHV6fag6qe2vYY8XXsch/cell.py\", line 10, in <module>\n    print(i, x.get('title'), x.get('url'), x.get('page_age'))\n             ^^^^^\nAttributeError: 'str' object has no attribute 'get'\n","return_code":1,"content":[]}}    }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":3    }
+
+event: content_block_start
+data: {"type":"content_block_start","index":4,"content_block":{"type":"server_tool_use","id":"srvtoolu_016Mhr9UiXu2TbA9UATC8FTc","name":"code_execution","input":{}}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":4,"delta":{"type":"input_json_delta","partial_json":""}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":4,"delta":{"type":"input_json_delta","partial_json":"{\"code\": \"print(type("}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":4,"delta":{"type":"input_json_delta","partial_json":"r), str(r)[:"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":4,"delta":{"type":"input_json_delta","partial_json":"1500])"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":4,"delta":{"type":"input_json_delta","partial_json":"\"}"}    }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":4   }
+
+event: content_block_start
+data: {"type":"content_block_start","index":5,"content_block":{"type":"code_execution_tool_result","tool_use_id":"srvtoolu_016Mhr9UiXu2TbA9UATC8FTc","content":{"type":"code_execution_result","stdout":"<class 'str'> [{\"type\": \"web_search_result\", \"title\": \"San Francisco, CA Weather Forecast, Conditions, and Maps\", \"url\": \"https://weather.yahoo.com/us/ca/san-francisco/\", \"content\": \"San Francisco. Mostly Sunny today with a high of 69\\u00b0F and a low of 52\\u00b0F. \\u2026 Stay ahead with real-time alerts on the Yahoo Weather app.\\n\\n# San Francisco\\n67\\u00b0\\n\\nRealFeel\\u00ae 68\\u00b0\\n\\nMostly Sunny today with a high of 69\\u00b0F and a low of 52\\u00b0F.\\n\\nH\\n\\n69\\u00b0\\n\\nL\\n\\n52\\u00b0\\n\\n7:27 AM\\n\\n6:21 PM\\n\\n## Next 8 days\\n1 in+/hr\\n\\n50%\\n\\n0.5 in/hr\\n\\nPrecipitation\\n\\nChance\\n\\nRate\\n\\nWind\\n\\nMPH\\n\\nNow\\n\\n67\\u00b0\\n\\n8 NW\\n\\n5 PM\\n\\n65\\u00b0\\n\\n9 W\\n\\n6 PM\\n\\n64\\u00b0\\n\\n8 W\\n\\n6:21 PM\\n\\nSunset\\n\\n8 W\\n\\n7 PM\\n\\n62\\u00b0\\n\\n7 W\\n\\n8 PM\\n\\n61\\u00b0\\n\\n6 W\\n\\n9 PM\\n\\n59\\u00b0\\n\\n6 W\\n\\n10 PM\\n\\n56\\u00b0\\n\\n6 W\\n\\n11 PM\\n\\n55\\u00b0\\n\\n5 W\\n\\nMidnight\\n\\n54\\u00b0\\n\\n4 SW\\n\\n1 AM\\n\\n54\\u00b0\\n\\n4 SW\\n\\n2 AM\\n\\n54\\u00b0\\n\\n4 SW\\n\\n3 AM\\n\\n54\\u00b0\\n\\n4 SW\\n\\n4 AM\\n\\n53\\u00b0\\n\\n4 SW\\n\\n5 AM\\n\\n52\\u00b0\\n\\n4 SW\\n\\n6 AM\\n\\n51\\u00b0\\n\\n4 SW\\n\\n7 AM\\n\\n52\\u00b0\\n\\n4 W\\n\\n7:28 AM\\n\\nSunrise\\n\\n4 W\\n\\n8 AM\\n\\n52\\u00b0\\n\\n4 NW\\n\\n9 AM\\n\\n54\\u00b0\\n\\n4 N\\n\\n10 AM\\n\\n56\\u00b0\\n\\n4 E\\n\\n11 AM\\n\\n59\\u00b0\\n\\n5 E\\n\\nNoon\\n\\n61\\u00b0\\n\\n6 NW\\n\\n1 PM\\n\\n63\\u00b0\\n\\n6 W\\n\\n2 PM\\n\\n65\\u00b0\\n\\n7 W\\n\\n3 PM\\n\\n64\\u00b0\\n\\n7 W\\n\\n4 PM\\n\\n64\\u00b0\\n\\n9 W\\n\\n5 PM\\n\\n61\\u00b0\\n\\n9 W\\n\\n6 PM\\n\\n59\\u00b0\\n\\n8 W\\n\\n6:19 PM\\n\\nSunset\\n\\n8 W\\n\\n7 PM\\n\\n58\\u00b0\\n\\n7 W\\n\\n8 PM\\n\\n57\\u00b0\\n\\n7 W\\n\\n9 PM\\n\\n57\\u0\n","stderr":"","return_code":0,"content":[],"abort_reason":null}}               }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":5  }
+
+event: content_block_start
+data: {"type":"content_block_start","index":6,"content_block":{"type":"thinking","thinking":"","signature":""}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":6,"delta":{"type":"thinking_delta","thinking":""}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":6,"delta":{"type":"signature_delta","signature":"CAQSmgYKEAgTGAI4AUIIdGhpbmtpbmcSDGIsSAFlqWIKKqL2ShoMQnAcQSrDf2A1C7FLIjDXNO5JTg8C2vslDU5hBHb/1Az3xM7JtYbsvy53kglFp6B/WcCRnRBsdP/eFj/OLpAqtwXxkpIH4V1ZKe7/sSMxoqxhqLuds4RFfAXAM8LDnvH4ckl0qzBFF2UW2eal0OyZn7SgZ3jEeja75yGPoFNsy3LAEk4AwEMX6eckPT+roklXzmaq5vm8ASSZJjmdVmsxfh5h0Ox0/RHnal1jbSz3go8K4hAfznzcmOR205jCvV44otKA/0Za9zZYrtZ/eezcGAWS6y6MqXiTFFIPh6ODqwboYciVHkftPeq6CV8DFWYlsi5zJYsFu2K/t51FlxUJ1931H09gm9h12oMLa/0ZJOlu2tC+Kaqd5jUZ+blfK/CSLMzVnL7GnO62+37JAGCUisjXno3c+vWNi+BTQZPLWlkSiXerw1ihIt9VV3TKtC97WRikXB0Vk9Qk1iFenesPQ+ZITTZve0ZtFSBEwsw2RoHDuLyuJTmTO+K3Ih6S9WRXyNWiqZ6D2Fuu3FiAPB3F7Hl4IQvYkP7gOB7eyDcf5teXDzUcM+veyhV9EF2yrkiXBG+gCeqopF9iROsWlEcsCxQwKoX9YQhPaqLI3A1BnVQSK5MxUVatXkKqh28KVHigapXp9EalbOLqL5M0fZM2oh+f0xkfyjYVBSflk3b14Z1Kwdb4qN1jWdhrgIPYfFBBTqv1zMHUfLzimtkNnPODusc2UItPrSqCA2YkKizbZ2AZ1Ea8FjI4r/WRU9+zuQI94CZyVektZJvoAEI/X8c+cKjgvW4tTZ46j/PfpmKnxxCnmU/zMH64NiFpRQtiVw69tfAklmCdo/OrxCr00BvETn0dKjVr+Ed8qRx5xgbhdbJACe66wloMiV28LpvuHchBRZydTXEYnn8aYLEKCgndz6Q7XR/F5xBRSHRcocMzHjDnG6GeStTPa8O2kcxSzcHe2ymX66VwoYamBs9vtA8Ar44fG5rvCBRwxniQ2T5JNUTGuu+0yl9GCRgB"}        }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":6            }
+
+event: content_block_start
+data: {"type":"content_block_start","index":7,"content_block":{"type":"text","text":""}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"According"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" to"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" Yahoo Weather,"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" San Francisco is most"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"ly sunny today, with a"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" high of "}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"69°F and a low of "}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"52°F. It"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" was"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" "}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"67°F at"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" the time of the sn"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"apshot, and the page"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" l"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"ists R"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"ealFeel at 68°"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"F.\n\n-"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" **Wind:** Light"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":","}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" around"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" 8 mph from the north"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"west or"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" west."}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"\n- **Evening:**"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" It c"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"ools g"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"radually,"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" to"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" about 62"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"°F by"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" 7 PM and the"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" m"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"id-50s by mid"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"night.\n- **S"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"un:** Sunr"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"ise is around"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" 7:27 AM and"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" sunset around"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" 6:21 PM."}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"\n\nThe page may"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" not be f"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"ully up to date, so check"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" a"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" live source"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" like we"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":"ather.gov or the"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" Yahoo Weather page"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" for"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" current"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":7,"delta":{"type":"text_delta","text":" conditions."}}
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":7 }
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"end_turn","stop_sequence":null,"stop_details":null,"container":{"id":"container_014eo6GTSsDHL4Tb1T31jivt","expires_at":"2026-10-25T17:46:18.315304Z"}},"usage":{"input_tokens":20194,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":484,"output_tokens_details":{"thinking_tokens":63},"server_tool_use":{"web_search_requests":1,"web_fetch_requests":0}}        }
+
+event: message_stop
+data: {"type":"message_stop"            }
+

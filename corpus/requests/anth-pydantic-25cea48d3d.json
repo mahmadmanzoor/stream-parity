@@ -1,0 +1,1 @@
+{"max_tokens": 512, "model": "claude-fable-5-2", "stream": true, "tool_choice": {"type": "auto"}, "tools": [{"name": "get_weather", "description": "Get the weather for a city.", "input_schema": {"additionalProperties": false, "properties": {"city": {"type": "string"}}, "required": ["city"], "type": "object"}}], "thread": {"type": "create"}}

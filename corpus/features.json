@@ -1,0 +1,5436 @@
+{
+"anth-ai-0fdb2d308d": [
+"other_block",
+"stop:end_turn",
+"text"
+],
+"anth-ai-1252fd4d5b": [
+"stop:refusal"
+],
+"anth-ai-1492f1b955": [
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-ai-2c4cc9287b": [
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-ai-308231c2ae": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-ai-371069f420": [
+"non_ascii",
+"other_block",
+"stop:end_turn",
+"text"
+],
+"anth-ai-3b7b9218c6": [
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-ai-4d34ffa0dd": [
+"cache_tokens",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-ai-5099519d4b": [
+"server_tool",
+"stop:end_turn"
+],
+"anth-ai-56a92f3593": [
+"citations",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-ai-575800d5b7": [
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-ai-58b8b8d97b": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-ai-67d0003b49": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-ai-788d2b217b": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-ai-978deb6ee5": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-ai-a982b5ff9a": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-ai-ac6dd24276": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-ai-accc3f7b85": [
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-ai-b3e5e9e3b2": [
+"stop:end_turn",
+"text"
+],
+"anth-ai-d92670e556": [
+"other_block",
+"reasoning",
+"stop:tool_use",
+"tool_call"
+],
+"anth-ai-dda93ca5f5": [
+"stop:end_turn",
+"text"
+],
+"anth-ai-efeb504f69": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-ai-f68cc2ca4e": [
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-ai-f7adf6f2db": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-ai-fb5b8b64be": [
+"stop:end_turn",
+"text"
+],
+"anth-langchain-01fa2baceb": [
+"citations",
+"stop:end_turn",
+"text"
+],
+"anth-langchain-0331e4c05f": [
+"citations",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-langchain-0fa224c817": [
+"other_block",
+"stop:end_turn",
+"text"
+],
+"anth-langchain-105f5b5a92": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-langchain-14255eaac2": [
+"citations",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-langchain-2f3f6590a3": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-langchain-33d064313e": [
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-langchain-3c32a20689": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-langchain-4c5585423d": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-langchain-505d0241b7": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-langchain-520a2ebe3a": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-langchain-58aa8b3eb9": [
+"stop:end_turn",
+"text"
+],
+"anth-langchain-5cfd1f9900": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-langchain-641511b6c0": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-langchain-71fb4ae163": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-langchain-794052999e": [
+"server_tool",
+"stop:tool_use",
+"tool_call"
+],
+"anth-langchain-8043cec3c1": [
+"stop:end_turn",
+"text"
+],
+"anth-langchain-bcf27ab14a": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-langchain-c9c84302b9": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-langchain-e0ec9d18a5": [
+"citations",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-langchain-fe736c2a25": [
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-0178900aa7": [
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-022fc7816a": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-05ab101dc6": [
+"reasoning",
+"stop:tool_use",
+"tool_call"
+],
+"anth-llmanthropic-0a4750c5a8": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-175b20b9a7": [
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-1adc17b46f": [
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-284bde5491": [
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-2ae9e51346": [
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-37e3f58621": [
+"stop:refusal"
+],
+"anth-llmanthropic-3b46fda8d4": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-3d47b6879b": [
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-431fc3be1d": [
+"stop:stop_sequence",
+"text"
+],
+"anth-llmanthropic-44739e29b5": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-44b69ccf87": [
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-57e01c7ae2": [
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-8973c62b7f": [
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-9462613572": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-9715230999": [
+"citations",
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-a445ae4e22": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-llmanthropic-a4ce76f119": [
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-ad8907da38": [
+"stop:refusal"
+],
+"anth-llmanthropic-b19307b11c": [
+"parallel_tool_calls",
+"stop:tool_use",
+"tool_call"
+],
+"anth-llmanthropic-b6d6a81cda": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-ba76cace33": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-beb5e02182": [
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-bf57db1c4c": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-bfb7418f57": [
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-cbe8631e72": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-llmanthropic-d2b88527e8": [
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-e5b7449b60": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-ee863e9baf": [
+"stop:end_turn",
+"text"
+],
+"anth-llmanthropic-f84c063313": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-004aa54ed0": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-071a230330": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-077e91c672": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-07c99120c7": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-0ec8cba665": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-112fdf46ff": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-126d9513c5": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-14e69e59c4": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-17ef4a9cf6": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-182c974136": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-1887ea8978": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-18d4993296": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-1b555cd7fa": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-1b97b83f3e": [
+"stop:max_tokens",
+"text"
+],
+"anth-mirascope-20512bf495": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-22272ae690": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-228a8bfc2c": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-23758ae92e": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-243442967a": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-25f4b63d7e": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-2a8b976a5b": [
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-mirascope-2bce50098f": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-304c854708": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-36312b1205": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-3b629cef0f": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-3df2b78fc5": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-3f4790e649": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-41dfd0bc3d": [
+"parallel_tool_calls",
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-mirascope-440870819f": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-45306e99b2": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-45b2f0764b": [
+"stop:max_tokens",
+"text"
+],
+"anth-mirascope-46444c9ee5": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-47135c38b9": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-480e6002d4": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-48982ddfaf": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-4935495e11": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-4a9109b2ab": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-4b1bd92c1f": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-4c65b14f2e": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-4c7c8e7b95": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-4de31c730d": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-52bd64bf03": [
+"cache_tokens",
+"citations",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-53943293e8": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-578b01a5af": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-57baecb8d3": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-57c4374408": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-58f341ece5": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-594371bffc": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-59a2a82b44": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-59e98f3fbb": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-5a0ccd0469": [
+"cache_tokens",
+"citations",
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-5ca34b52cb": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-5db6c80aae": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-5ff60c1373": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-63a06810ee": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-6428d3d0a5": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-653d81225e": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-65b644472b": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-65d1dcf203": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-67129c112f": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-6b2cd9dc68": [
+"parallel_tool_calls",
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-mirascope-6b986f35ea": [
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-mirascope-6c21aab257": [
+"stop:max_tokens",
+"text"
+],
+"anth-mirascope-6c368e4a0f": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-6cdd38a7b1": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-70ad76beb8": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-71d745331f": [
+"stop:max_tokens",
+"text"
+],
+"anth-mirascope-74e9c422d2": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-767881d81a": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-768153791e": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-768c13af47": [
+"cache_tokens",
+"citations",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-7939c4c3d3": [
+"parallel_tool_calls",
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-mirascope-795967c838": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-7baab1dbaa": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-7e713b9510": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-86016000d2": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-89af7aceeb": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-8ab481e94c": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-8e5882b4f9": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-8f2ef64d9c": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-91183de824": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-9476668cbe": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-990656c324": [
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-mirascope-9cf2ad17c3": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-9dcc9f2fff": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-a2cf5c19b4": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-a6abfab4cb": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-a99fe061d1": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-ace59af131": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-ae1fbe405a": [
+"cache_tokens",
+"citations",
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-ae8aee3c67": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-af7dfbd00e": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-b07ecacf99": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-b0c7affd70": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-b238535726": [
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-mirascope-b569b84240": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-b6e1364fc6": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-b73cc84aa1": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-b7d73ce54a": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-bc494d20a7": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-bfb67ecaef": [
+"parallel_tool_calls",
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-mirascope-c02db267dc": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-c047098e02": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-c2be170f45": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-c56f32e370": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-c64ad41250": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-c6f50f1002": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-c7533a8e2e": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-c79fe06e27": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-c7f7f68adf": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-c989dd3e83": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-ccda29c244": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-ccdc0a964c": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-ce7f8f6090": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-d1dbc4f634": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-d223327569": [
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-mirascope-d7c8b4199c": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-d9328b651a": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-da2b99d5cc": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-dd9c76c6ce": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-df44c0a805": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-e101b19a7e": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-e11e17beca": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-e2fad5ae6b": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-e4b980d57e": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-e5959721d2": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-e6d1bcabf3": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-e7a26a0123": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-eb812958e2": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-edf04b84ed": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-ef3e9e2697": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-mirascope-f1a8d44509": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-f3c747c0a4": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-f4f88d8018": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-f6d891745b": [
+"stop:end_turn",
+"text"
+],
+"anth-mirascope-fef0a794f2": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-openllmetry-0738738c72": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-openllmetry-1356a727a3": [
+"stop:end_turn",
+"text"
+],
+"anth-openllmetry-1cbb282c8b": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-openllmetry-29bddcae35": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-openllmetry-370f6038f4": [
+"stop:end_turn",
+"text"
+],
+"anth-openllmetry-3f9ade72bc": [
+"parallel_tool_calls",
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-openllmetry-3fe2f893c2": [
+"parallel_tool_calls",
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-openllmetry-4170b1543b": [
+"stop:end_turn",
+"text"
+],
+"anth-openllmetry-4fefc6944f": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-openllmetry-8ae362d4be": [
+"cache_tokens",
+"stop:end_turn",
+"text"
+],
+"anth-openllmetry-a091769194": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-openllmetry-a269cf4cad": [
+"cache_tokens",
+"stop:end_turn",
+"text"
+],
+"anth-openllmetry-ac31db248b": [
+"stop:end_turn",
+"text"
+],
+"anth-openllmetry-afa2f1f9f2": [
+"stop:end_turn",
+"text"
+],
+"anth-openllmetry-d870659229": [
+"stop:end_turn",
+"text"
+],
+"anth-openllmetry-db7f256ca8": [
+"cache_tokens",
+"stop:end_turn",
+"text"
+],
+"anth-openllmetry-dbc3099c5e": [
+"cache_tokens",
+"stop:end_turn",
+"text"
+],
+"anth-openllmetry-f2c1e996c0": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-openllmetry-f9aad1e43b": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-openllmetry-fe6484b1de": [
+"parallel_tool_calls",
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-openllmetry-ff683e9d7a": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-0079d7d458": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-00cf5fa1b8": [
+"cache_tokens",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-00ef195056": [
+"parallel_tool_calls",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-00f6f7252b": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-0128f11520": [
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-019afbb26e": [
+"cache_tokens",
+"reasoning",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-01eb633985": [
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-023607a517": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-036d49cf0e": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-03821ae6e3": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-03b4cdac43": [
+"cache_tokens",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-03edf18614": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-03f3405ac8": [
+"reasoning",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-042176ad1c": [
+"citations",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-0447df97dd": [
+"cache_tokens",
+"reasoning",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-0555e065db": [
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-0574cd8411": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-05e1b2343d": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-06100772bf": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-068eef3d8b": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-06f3f73519": [
+"other_block",
+"stop:compaction"
+],
+"anth-pydantic-082a8c738b": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-09cd20bb9a": [
+"reasoning",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-09ed94b641": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-0a5500d0f7": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-0afb0947f3": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-0b0ba8fef9": [
+"cache_tokens",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-0bc7574f25": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-0c8a737da8": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-0c8bed7d15": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-0dbfbbe516": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-0e45eeb011": [
+"non_ascii",
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-0e56ce61ca": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-0eeba045bf": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-0f0213a4e8": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-0f36e1ebbf": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-0feb0baeda": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-1031dbf907": [
+"parallel_tool_calls",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-1076735217": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-11926ba3d4": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-1246e4768b": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-12bc188eff": [
+"server_tool",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-134d07c7d8": [
+"cache_tokens",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-145d550903": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-14c82dfdd4": [
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-15c2f60447": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-16027b690e": [
+"cache_tokens",
+"reasoning",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-162681060f": [
+"citations",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-176fcede8f": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-186a982bcd": [
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-1873094078": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-18fc17e237": [
+"cache_tokens",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-19ebce8705": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-1da7ef3199": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-1ded19a420": [
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-1f50a5553d": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-200733de97": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-2023e4c875": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-2062050606": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-207567425f": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-20e0e52f03": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-21dd053f89": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-223535686d": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-24f71744fa": [
+"other_block",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-2598b0a810": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-25cea48d3d": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-2603ee565d": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-26c48a7772": [
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-pydantic-2744214c23": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-27500ae671": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-27e8365fc8": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-28ab04d065": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-28af48d560": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-28e37ffe5b": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-2985bf03a6": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-29c030867c": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-2adeab8edb": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-2bdd95b87b": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-2c73e57260": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-2d952a124f": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-2db7603d13": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-2f3d3343ca": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-3303ca80a8": [
+"reasoning",
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-pydantic-336958bcc8": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-338d22e214": [
+"other_block",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-33b2d1af70": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-3439d248fb": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-35363151c2": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-35b72c2b7c": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-3729855878": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-38137e5f9e": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-38830b209f": [
+"cache_tokens",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-38c45d5d5e": [
+"citations",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-396fe22af3": [
+"cache_tokens",
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-39a52751d8": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-3b9234332d": [
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-pydantic-3b92f9fbd1": [
+"reasoning",
+"server_tool",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-3bc989bdfc": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-3c32b6cde6": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-3e876555d0": [
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-3ec81c8f52": [
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-pydantic-3f2c1efcaa": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-414df25f94": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-41e54d5d23": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-41eb378e0f": [
+"cache_tokens",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-4209623b95": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-437ce2a9b0": [
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-448d383adc": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-45595ece03": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-46960dc5e3": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-46f91405fe": [
+"other_block",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-476c5912c8": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-47eddcb940": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-4821787be6": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-488fbcecce": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-48ced74ce7": [
+"cache_tokens",
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-493835cbec": [
+"parallel_tool_calls",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-494c5397c3": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-4993c07ca5": [
+"parallel_tool_calls",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-49d3470f30": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-49da673158": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-4a69163903": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-4acaf1a036": [
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-4c26b06e87": [
+"cache_tokens",
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-4d18a65266": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-4d3ec49fdf": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-4df5ac7761": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-4f0602efaa": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-5040b44229": [
+"server_tool",
+"stop:pause_turn",
+"text"
+],
+"anth-pydantic-52030378cc": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-526c434f4d": [
+"non_ascii",
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-534aa79a21": [
+"other_block",
+"stop:compaction"
+],
+"anth-pydantic-53c2d746a1": [
+"cache_tokens",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-5437630599": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-54be3c4768": [
+"citations",
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-5513807c9b": [
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-pydantic-558288610f": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-567c96abb5": [
+"citations",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-583e399a3e": [
+"cache_tokens",
+"reasoning",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-5973ea6a7b": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-59c94d7a3c": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-5b762e02bf": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-5bd83f5a2e": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-5c1f1adba8": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-5cdee20090": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-5d5f547683": [
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-5f6b5792a6": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-5f8fb409b7": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-5f9ad35763": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-5fd244fead": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-6109dfb150": [
+"cache_tokens",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-613d20aeb2": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-63094e6aa3": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-640c5c63fa": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-647b44a5c3": [
+"reasoning",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-6487ba8879": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-65438c1a7f": [
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-6581f26382": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-6630a0723b": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-66394434ba": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-6643f34d50": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-66944afafe": [
+"reasoning",
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-pydantic-680f6e41f4": [
+"other_block",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-68256f0297": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-68c82b0845": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-69913e03a3": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-6a6a18d7a1": [
+"citations",
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-6b0984095a": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-6c63e6e849": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-6c930a892a": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-6d0a8e2416": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-6d51ff06a7": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-6ea1879baa": [
+"non_ascii",
+"reasoning",
+"server_tool",
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-pydantic-6f39c6910e": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-7015f0be21": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-71158314f7": [
+"citations",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-71e0f4c30e": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-725093e05b": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-729ed93ff6": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-72ecae13a9": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-732620ccb6": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-734ec483e0": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-736771cc98": [
+"reasoning",
+"server_tool",
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-pydantic-745dda13c7": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-74ed0a0e93": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-74f8cbb0d6": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-7575469984": [
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-75bb1f6257": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-78b39ae0a8": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-7928dcfadf": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-793f5b91fe": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-7a45a15a9d": [
+"parallel_tool_calls",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-7a8e8b7014": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-7a9557f7a1": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-7af89c4698": [
+"non_ascii",
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-7c7d838e02": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-7cc13a9ccf": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-7d97385f54": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-7e6c54c7b2": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-7e7702aa40": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-7ecd05444a": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-7fe89d5fea": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-8017cfa462": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-81c52df841": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-82738cd819": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-82e2102333": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-8376ed2ccd": [
+"cache_tokens",
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-83a775e2fc": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-83c82c23d4": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-847a181d6f": [
+"citations",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-85af918094": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-8604c710f6": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-865d3ff7c1": [
+"cache_tokens",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-876c8455af": [
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-88535708c7": [
+"cache_tokens",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-8996c7ab74": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-8b3b8f7375": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-8e6bb6e43a": [
+"reasoning",
+"server_tool",
+"stop:pause_turn",
+"text"
+],
+"anth-pydantic-8e86cd8224": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-8eebe5522b": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-8f46c04572": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-8f84c40dc0": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-91bd9f052a": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-91c7541c62": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-91e3d8d9b4": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-921a143608": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-926ac43d91": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-93d9197bc2": [
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-pydantic-94a54a0e3e": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-963584b69f": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-966e12cadc": [
+"server_tool",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-9674dca133": [
+"server_tool",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-96d684aece": [
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-9769930ea1": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-98333cb38b": [
+"cache_tokens",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-9877635e37": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-988f15db65": [
+"cache_tokens",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-98d9523b4b": [
+"citations",
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-9a6555c425": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-9b35ac2766": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-9b369e35c3": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-9bfdec70ed": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-9c0cc404eb": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-9cea1fd58a": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-9d7e307b98": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-9db98e8f8c": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-9e83139902": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-9ec4130676": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-9f6f561873": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-a038ea9e62": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-a07f69a8b7": [
+"non_ascii",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-a1ff1a1f22": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-a2875dde94": [
+"cache_tokens",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-a3e7106830": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-a3ec10c86c": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-a5091ce983": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-a769ee87c5": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-a7a1471db0": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-a7d3cdc655": [
+"citations",
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-a813db2b44": [
+"cache_tokens",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-a956ca12e4": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-a984ffd5f0": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-a9aa1fbe74": [
+"stop:max_tokens",
+"tool_call"
+],
+"anth-pydantic-a9bde4d9dd": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-aa7035575a": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-ab8d292020": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-abfb8aeece": [
+"reasoning",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-ac91b99bf4": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-acceeb013a": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-adc1f6ef61": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-afda7a8bb7": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-afdbb590c1": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-afdbe61c8f": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-afe2045e1b": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-b06dc4ca28": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-b245642fd3": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-b2913e2019": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-b29876fa48": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-b2c146b115": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-b409a3d25a": [
+"non_ascii",
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-pydantic-b44b43445b": [
+"cache_tokens",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-b4c4f02ca6": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-b63792d0bb": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-b66ccafead": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-b84ec1e272": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-b95ee0f239": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-b9d6332827": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-ba354790a4": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-ba8edc21f3": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-bb43b9cb8f": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-bb6020b0c3": [
+"cache_tokens",
+"reasoning",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-bba104d2f1": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-bc5edf340e": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-bc67e50ed2": [
+"cache_tokens",
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-bc6d6351c7": [
+"cache_tokens",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-bc8e6c3438": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-bd935c848f": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-be3d6e6ccf": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-be4270f5cb": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-bed547b42e": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-bedbe2144d": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-bfb358ee24": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-c025244778": [
+"cache_tokens",
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-c136880364": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-c1422cfa8e": [
+"cache_tokens",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-c2218220ce": [
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-c34b033418": [
+"reasoning",
+"stop:tool_use",
+"text",
+"tool_call"
+],
+"anth-pydantic-c3c8457bb9": [
+"other_block",
+"stop:compaction"
+],
+"anth-pydantic-c56aa2f819": [
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-c56c1b623e": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-c5d0d1ca4b": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-c5e4a09e6c": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-c6707418a5": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-c7067f633d": [
+"parallel_tool_calls",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-c7d9373142": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-c83cf24a5f": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-c8c2d9a04b": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-c99713c097": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-c9dfc291bc": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-c9ec9f05f5": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-c9f0291d9e": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-ca57ba78a6": [
+"other_block",
+"stop:compaction"
+],
+"anth-pydantic-ca771b42db": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-cafc07c7f3": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-cb2351c562": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-cb3da2fc70": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-cbb6849dfc": [
+"non_ascii",
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-ce52e4d20f": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-cec8b73719": [
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-cfdc6beb56": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-cffae97f1e": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-d0e022a7d8": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-d13132004b": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-d16e082603": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-d22fcb41b7": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-d27678d0c3": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-d2bc21df15": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-d2de29e65f": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-d37642048b": [
+"cache_tokens",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-d551965a8e": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-d5b20c4740": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-d63688360d": [
+"reasoning",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-d64ae5b02f": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-d6d2032195": [
+"other_block",
+"stop:compaction"
+],
+"anth-pydantic-d6f6051a18": [
+"cache_tokens",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-d785072ef2": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-d90f100b49": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-d96c15c9f4": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-db5ce8459a": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-dc1a5ceb17": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-dc9d5f4363": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-dd74df9d3b": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-de35f3a517": [
+"server_tool",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-de69485537": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-de90c3dd66": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-df219f5d4a": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-e0d230f6e3": [
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-e12dcc6edb": [
+"cache_tokens",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-e1864b5f4a": [
+"reasoning",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-e27d58b4c6": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-e291a36712": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-e2c9b51612": [
+"cache_tokens",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-e38f45cca8": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-e3b837e5f9": [
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-e4a3cf5675": [
+"reasoning",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-e540c295b5": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-e59e5376a6": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-e85487b527": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-e8ca4e9f0a": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-e9f5e87ab3": [
+"reasoning",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-eab9c198f2": [
+"citations",
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-eba09fc7fc": [
+"non_ascii",
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-ec314a8c32": [
+"cache_tokens",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-eccc8b2d00": [
+"non_ascii",
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-ed9f19dfc4": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-edc8cee1fd": [
+"reasoning",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-eeda71d62a": [
+"reasoning",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-ef5211a7dc": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-ef7fee0a8e": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-f037e4756f": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-f0669bb5a1": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-f0e172ad70": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-f3497da625": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-f3bdfdf468": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-f40d7d08ca": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-f4762fd2f2": [
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-f5653831f9": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-f59b4ff698": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-f63e627b3f": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-f64537d9dd": [
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-f6dfa4de23": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-f6f75311f6": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-f750f909f5": [
+"non_ascii",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-fa3c836aa0": [
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-fa43bd2778": [
+"cache_tokens",
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-fa481db213": [
+"cache_tokens",
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-fa4c85fd4f": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-fa9839a86b": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-fb15661205": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-fc0e2e0693": [
+"reasoning",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-fc2f7d8053": [
+"non_ascii",
+"server_tool",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-fd6e66feb5": [
+"cache_tokens",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-fd922cb4c5": [
+"non_ascii",
+"stop:end_turn",
+"text"
+],
+"anth-pydantic-fdd9b48635": [
+"stop:tool_use",
+"tool_call"
+],
+"anth-pydantic-fde27936d0": [
+"reasoning",
+"stop:end_turn",
+"text"
+],
+"gem-ai-11267af0b0": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-ai-436557b859": [
+"reasoning_tokens",
+"stop:STOP",
+"tool_call"
+],
+"gem-ai-5908b22e42": [
+"reasoning_tokens",
+"stop:STOP",
+"tool_call"
+],
+"gem-ai-c976d88d20": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-ai-cfa90c75ee": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-01a2527dd3": [
+"reasoning_tokens",
+"stop:STOP",
+"tool_call"
+],
+"gem-mirascope-070c9ad684": [
+"parallel_tool_calls",
+"reasoning_tokens",
+"stop:STOP",
+"tool_call"
+],
+"gem-mirascope-0b78ad5132": [
+"reasoning_tokens",
+"stop:STOP",
+"tool_call"
+],
+"gem-mirascope-160ad87e9a": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-171ec4f217": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-1d9aa4212f": [
+"reasoning_tokens",
+"stop:MAX_TOKENS",
+"text"
+],
+"gem-mirascope-1e1b893837": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-2143b9bb17": [
+"citations",
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-2651659632": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-2fed87cce2": [
+"reasoning_tokens",
+"stop:STOP",
+"tool_call"
+],
+"gem-mirascope-30dfc00b31": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-35c2d761a5": [
+"reasoning_tokens",
+"stop:STOP",
+"tool_call"
+],
+"gem-mirascope-43cb95a832": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-4adec09c2f": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-4f406489ed": [
+"stop:STOP",
+"text"
+],
+"gem-mirascope-5376dc7d9b": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-569674f470": [
+"parallel_tool_calls",
+"reasoning_tokens",
+"stop:STOP",
+"tool_call"
+],
+"gem-mirascope-57f81faafc": [
+"reasoning_tokens",
+"stop:STOP",
+"tool_call"
+],
+"gem-mirascope-5c47d572b9": [
+"reasoning_tokens",
+"stop:STOP",
+"tool_call"
+],
+"gem-mirascope-5dcba37377": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-682f0db96b": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-6cd7ab8d60": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-6d1e3620c9": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-74596c1fa0": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-756681cb7b": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-787f72e8bf": [
+"reasoning_tokens",
+"stop:STOP",
+"tool_call"
+],
+"gem-mirascope-79cc192c6a": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-800762e90b": [
+"citations",
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-81354b74b7": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-877e1e9cf9": [
+"reasoning_tokens",
+"stop:STOP",
+"tool_call"
+],
+"gem-mirascope-8e6749e2d9": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-8ffe733d6d": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-a242039520": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-a84f26c2bc": [
+"reasoning_tokens",
+"stop:STOP",
+"tool_call"
+],
+"gem-mirascope-a8a64a827c": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-adbe7d862d": [
+"non_ascii",
+"reasoning",
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-b2fe5af137": [
+"reasoning_tokens",
+"stop:MAX_TOKENS",
+"text"
+],
+"gem-mirascope-b4023a4e60": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-bc6ca6f2a9": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-be96b64337": [
+"reasoning_tokens",
+"stop:STOP",
+"tool_call"
+],
+"gem-mirascope-c0974780f9": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-c5eb959bd2": [
+"reasoning",
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-c8267f198f": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-cbab36888e": [
+"reasoning_tokens",
+"stop:STOP",
+"tool_call"
+],
+"gem-mirascope-cdbb28799b": [
+"stop:STOP",
+"text"
+],
+"gem-mirascope-d4d060a469": [
+"reasoning_tokens",
+"stop:STOP",
+"tool_call"
+],
+"gem-mirascope-d564231465": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-d6371a7d43": [
+"reasoning",
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-d76902db99": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-d9c5361493": [
+"stop:STOP",
+"text"
+],
+"gem-mirascope-f1dd151bd6": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-f4ed0f08f8": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-f528d17c74": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-mirascope-f9f856e06e": [
+"reasoning_tokens",
+"stop:STOP",
+"tool_call"
+],
+"gem-mirascope-fa8b7a7a50": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-pydantic-05d0fcdaa0": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-pydantic-1009c1eeb9": [
+"other_block",
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-pydantic-17de5684af": [
+"reasoning_tokens",
+"stop:STOP",
+"tool_call"
+],
+"gem-pydantic-226b4d7340": [
+"stop:STOP",
+"tool_call"
+],
+"gem-pydantic-3bae910190": [
+"stop:STOP",
+"tool_call"
+],
+"gem-pydantic-3f70400368": [
+"reasoning",
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-pydantic-41c000b42a": [
+"non_ascii",
+"stop:STOP",
+"text"
+],
+"gem-pydantic-517a2a82ac": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-pydantic-528c4013cf": [
+"stop:STOP",
+"text"
+],
+"gem-pydantic-5ca17a0d72": [
+"citations",
+"other_block",
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-pydantic-63d0464aea": [
+"citations",
+"non_ascii",
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-pydantic-6a5e5372b0": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-pydantic-771cba1222": [
+"citations",
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-pydantic-90ec4ef0bf": [
+"reasoning_tokens",
+"stop:STOP",
+"tool_call"
+],
+"gem-pydantic-9fd5b37fda": [
+"citations",
+"other_block",
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-pydantic-a80b32bae7": [
+"other_block",
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-pydantic-af53eec772": [
+"stop:STOP",
+"text"
+],
+"gem-pydantic-af823159d5": [
+"stop:STOP",
+"text"
+],
+"gem-pydantic-b7cd69e887": [
+"other_block",
+"stop:STOP",
+"text"
+],
+"gem-pydantic-e14778638e": [
+"citations",
+"non_ascii",
+"other_block",
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"gem-pydantic-e714e387d6": [
+"other_block",
+"stop:STOP",
+"text"
+],
+"gem-pydantic-eae83095f8": [
+"stop:MAX_TOKENS",
+"text"
+],
+"gem-pydantic-ff6bf3e969": [
+"reasoning_tokens",
+"stop:STOP",
+"text"
+],
+"oai-chat-ai-3c5e18a47f": [
+"non_ascii",
+"stop:stop",
+"text"
+],
+"oai-chat-ai-7932491ea7": [
+"logprobs",
+"refusal",
+"stop:stop"
+],
+"oai-chat-ai-b0b4601dbd": [
+"refusal",
+"stop:stop"
+],
+"oai-chat-langchain-4f921432b3": [
+"stop:stop",
+"tool_call"
+],
+"oai-chat-langchain-b1802967f1": [
+"non_ascii",
+"stop:stop",
+"text"
+],
+"oai-chat-langchain-d54cf1c910": [
+"stop:stop",
+"tool_call"
+],
+"oai-chat-mirascope-023ac2bea9": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-02ed11ff3c": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-06fe1abf9c": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-081111aa23": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-08308eaec4": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-084daca39d": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-09621b4777": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-0a2497e320": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-0d6d402a1d": [
+"stop:stop",
+"tool_call"
+],
+"oai-chat-mirascope-0f0e189196": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-0f9962dd71": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-10eb31b6c4": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-110f0dd49a": [
+"stop:stop",
+"tool_call"
+],
+"oai-chat-mirascope-1563ea6e16": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-15bb3c4cf2": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-172dac88a6": [
+"stop:length",
+"text"
+],
+"oai-chat-mirascope-1a38f940b6": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-1ddb3e0058": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-1e7468cbcb": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-20ec35cc74": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-231a09d7b7": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-2b37912427": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-32a33f7009": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-3564de61e9": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-404a89ec09": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-409c932ee2": [
+"parallel_tool_calls",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-41598889c0": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-46f46c7b4d": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-4864063d4c": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-526cccffee": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-534157a4b1": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-5ab4ab1529": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-5d9b3a3468": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-5f7fc3dffa": [
+"refusal",
+"stop:stop"
+],
+"oai-chat-mirascope-60f64f2a51": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-63a60b2867": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-66d7a8ee9f": [
+"stop:stop",
+"tool_call"
+],
+"oai-chat-mirascope-6b90da1d14": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-6d1b16ca4c": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-6d1beab4fb": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-6dadb0d2e3": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-6ec04c2fe4": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-6f6e6f5b67": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-75246205a3": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-7c16e47ae7": [
+"parallel_tool_calls",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-7dafdd5a63": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-7ea4daa480": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-7f5c8b00ad": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-8472495412": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-853621a465": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-860b624def": [
+"reasoning_tokens",
+"stop:length"
+],
+"oai-chat-mirascope-88968effa8": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-89dde7654d": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-8aa9f4662a": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-92efd78e16": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-99d6602cda": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-9eb8b84b13": [
+"reasoning_tokens",
+"stop:length"
+],
+"oai-chat-mirascope-9f924fb6db": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-a1dd1ad0ac": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-a8cc017aa3": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-b5ac5d5358": [
+"stop:length",
+"text"
+],
+"oai-chat-mirascope-b77fbdca69": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-bc497532f9": [
+"parallel_tool_calls",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-c045af20cf": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-c0ea9e8720": [
+"parallel_tool_calls",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-c3a8466c88": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-c7e2a5b547": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-cb1c235bfe": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-cb24ec9fd5": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-cb37c78bbc": [
+"stop:stop",
+"tool_call"
+],
+"oai-chat-mirascope-cf625d8a7a": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-d25c126a72": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-d5646b3e46": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-d6bbc2b729": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-d710d91bde": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-d936e1ad5c": [
+"refusal",
+"stop:stop"
+],
+"oai-chat-mirascope-dc01a18e89": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-dcfde8b65a": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-e0bf23d46a": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-e0ed96f9a2": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-e1c2c1b6c0": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-e1eed3cbb0": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-e2c4bf4da1": [
+"stop:stop",
+"text"
+],
+"oai-chat-mirascope-e30dfb6eeb": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-ef56f3822a": [
+"parallel_tool_calls",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-f60b87984c": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-fd8f2e4b9d": [
+"parallel_tool_calls",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-mirascope-fe6327d271": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-openllmetry-01be178c64": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-04916d6940": [
+"no_usage",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-openllmetry-05968a45ad": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-0734133a07": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-12b24a2250": [
+"no_usage",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-openllmetry-159e039f19": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-198d02820e": [
+"no_usage",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-openllmetry-1aeab39a63": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-2cf550995c": [
+"no_usage",
+"parallel_tool_calls",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-openllmetry-3f42e4a73c": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-4e1fc4a544": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-5dcabbe6e4": [
+"no_usage",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-openllmetry-5e871d809f": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-6132658b5d": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-695d324b3c": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-6b61fdc1f9": [
+"no_usage",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-openllmetry-6c0a42b999": [
+"no_usage",
+"parallel_tool_calls",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-openllmetry-6cc83f0851": [
+"no_usage",
+"parallel_tool_calls",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-openllmetry-76d1058fde": [
+"no_usage",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-openllmetry-78c51c6ac6": [
+"no_usage",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-openllmetry-8149549905": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-81b747ac0a": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-84494a1f34": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-8534350bc6": [
+"no_usage",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-openllmetry-8573cb14f1": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-87418e04fe": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-8890f9adb8": [
+"no_usage",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-openllmetry-8c9a860bc7": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-a585671553": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-a9458bb1e8": [
+"no_usage",
+"parallel_tool_calls",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-openllmetry-bd81a59ef2": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-c65a4d698c": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-cf8b1a37b2": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-ddaa4ca0e4": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-e95661f7ad": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-ea9b56d860": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-ec970e4aed": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-openllmetry-fe97f00849": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-otel-036632dc33": [
+"stop:stop",
+"text"
+],
+"oai-chat-otel-05419ae65e": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-otel-1497a3f5e0": [
+"stop:stop",
+"text"
+],
+"oai-chat-otel-2a07bcb0da": [
+"parallel_tool_calls",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-otel-5884d3f188": [
+"stop:stop",
+"text"
+],
+"oai-chat-otel-68fee6257f": [
+"no_usage",
+"stop:stop",
+"text"
+],
+"oai-chat-otel-d98c403b9f": [
+"parallel_tool_calls",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-otel-dc30fa6303": [
+"parallel_tool_calls",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-otel-e21b871b6f": [
+"parallel_tool_calls",
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-otel-fd619d779c": [
+"stop:stop",
+"text"
+],
+"oai-chat-pydantic-058f9847a5": [
+"citations",
+"non_ascii",
+"stop:stop",
+"text"
+],
+"oai-chat-pydantic-0dc3ab723b": [
+"stop:stop",
+"text"
+],
+"oai-chat-pydantic-1038aec5ba": [
+"stop:length",
+"text"
+],
+"oai-chat-pydantic-67224d2298": [
+"stop:length",
+"text"
+],
+"oai-chat-pydantic-9ddc6efcb2": [
+"stop:stop",
+"text"
+],
+"oai-chat-pydantic-d1b6039150": [
+"stop:tool_calls",
+"tool_call"
+],
+"oai-chat-pydantic-e88f42f3fe": [
+"stop:stop",
+"text"
+],
+"oai-resp-ai-055e53f14a": [
+"reasoning",
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"tool_call"
+],
+"oai-resp-ai-0b2fa5cea8": [
+"refusal",
+"stop:completed"
+],
+"oai-resp-ai-125a3c454d": [
+"reasoning",
+"server_tool",
+"stop:completed"
+],
+"oai-resp-ai-15903e3a06": [
+"stop:completed",
+"text"
+],
+"oai-resp-ai-1b416ff7dc": [
+"non_ascii",
+"reasoning",
+"reasoning_tokens",
+"stop:completed",
+"text"
+],
+"oai-resp-ai-22ab421403": [
+"server_tool",
+"stop:completed"
+],
+"oai-resp-ai-23adfce230": [
+"server_tool",
+"stop:completed"
+],
+"oai-resp-ai-2a95edab5b": [
+"cache_tokens",
+"reasoning",
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-ai-343987e485": [
+"non_ascii",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-ai-3e32d3350a": [
+"cache_tokens",
+"citations",
+"non_ascii",
+"reasoning",
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-ai-3f43c8156d": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-ai-4422622111": [
+"cache_tokens",
+"citations",
+"non_ascii",
+"reasoning",
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-ai-49e49d35da": [
+"cache_tokens",
+"non_ascii",
+"reasoning_tokens",
+"stop:completed",
+"text"
+],
+"oai-resp-ai-515697ac3c": [
+"stop:completed",
+"text"
+],
+"oai-resp-ai-59c000c5f5": [
+"server_tool",
+"stop:completed"
+],
+"oai-resp-ai-66e6b4654b": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-ai-67819052ba": [
+"reasoning",
+"server_tool",
+"stop:completed"
+],
+"oai-resp-ai-75925b6695": [
+"server_tool",
+"stop:completed"
+],
+"oai-resp-ai-7be360d492": [
+"cache_tokens",
+"citations",
+"non_ascii",
+"reasoning",
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-ai-95be49cdd3": [
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-ai-9e22dc7e15": [
+"non_ascii",
+"reasoning",
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-ai-ac00cc50d4": [
+"reasoning",
+"reasoning_tokens",
+"server_tool",
+"stop:completed"
+],
+"oai-resp-ai-aee93dd10c": [
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"tool_call"
+],
+"oai-resp-ai-b378d9b880": [
+"non_ascii",
+"reasoning",
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-ai-b94d7f7d43": [
+"cache_tokens",
+"non_ascii",
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-ai-c40a3fa0b2": [
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-ai-cb01366d8d": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-ai-d1c873c8f7": [
+"stop:completed",
+"text"
+],
+"oai-resp-ai-d4ce8c92e0": [
+"cache_tokens",
+"citations",
+"non_ascii",
+"reasoning",
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-ai-ec28433ecb": [
+"cache_tokens",
+"non_ascii",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-1122520ba8": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-langchain-14ca5c8f64": [
+"reasoning",
+"reasoning_tokens",
+"stop:completed",
+"tool_call"
+],
+"oai-resp-langchain-1a9c79c905": [
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-2493edc7d9": [
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-2d9c722158": [
+"citations",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-3b69de0e36": [
+"server_tool",
+"stop:completed"
+],
+"oai-resp-langchain-404702eb77": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-langchain-43cb4e76b6": [
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-4d62b04306": [
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-58f74eabe8": [
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-59067456b0": [
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-590cd4c051": [
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-5955f29c6b": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-langchain-5d1fef634d": [
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-5ee5468f5e": [
+"server_tool",
+"stop:completed"
+],
+"oai-resp-langchain-65fea43f94": [
+"non_ascii",
+"reasoning",
+"reasoning_tokens",
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-7e10b6696d": [
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-7f32510b98": [
+"stop:incomplete",
+"text"
+],
+"oai-resp-langchain-86db0f204c": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-8ff5703368": [
+"reasoning",
+"reasoning_tokens",
+"server_tool",
+"stop:completed"
+],
+"oai-resp-langchain-91931282fd": [
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-92f5ba5b74": [
+"reasoning",
+"reasoning_tokens",
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-98176fce80": [
+"cache_tokens",
+"non_ascii",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-9e366bafd1": [
+"reasoning",
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-a10483e4f3": [
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-a696a9a629": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-langchain-ab0c5ee3ff": [
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-ac7f6e1048": [
+"cache_tokens",
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-ad09158768": [
+"citations",
+"non_ascii",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-b14681c4b7": [
+"reasoning",
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-b1bc69c4db": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-b1e4825d53": [
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-b525ff08e1": [
+"cache_tokens",
+"non_ascii",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-bbd3d0ae7d": [
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-bca2a1f602": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-c21a3b6f91": [
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-ca7044dc0d": [
+"reasoning",
+"reasoning_tokens",
+"stop:completed",
+"text",
+"tool_call"
+],
+"oai-resp-langchain-cf1da53a0e": [
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"tool_call"
+],
+"oai-resp-langchain-d55a8f30f2": [
+"reasoning",
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-da79829649": [
+"reasoning",
+"reasoning_tokens",
+"server_tool",
+"stop:completed"
+],
+"oai-resp-langchain-dd4d78f04a": [
+"reasoning",
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-de4c010cca": [
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-e9c8385e3b": [
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-eacca562af": [
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-ebd37d36ee": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-langchain-f624563bee": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-langchain-fdadde5570": [
+"reasoning",
+"reasoning_tokens",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-02dd4aaecc": [
+"reasoning",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-037450b3b7": [
+"reasoning",
+"reasoning_tokens",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-063ed77fca": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-0995b07064": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-09b6cdd5ab": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-09c20a4755": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-09ccdbb29a": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-0b601ae2cf": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-0b646f8834": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-0d4c34d1f5": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-0d52a19fe0": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-0d86be235e": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-0e0f9bf215": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-0e276a1811": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-10795990a2": [
+"refusal",
+"stop:completed"
+],
+"oai-resp-mirascope-1180abb7cd": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-13505d888b": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-13e44bb876": [
+"parallel_tool_calls",
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-14687d786c": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-14f0d6b76e": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-153d2cb843": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-15915b3007": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-162ef10075": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-16a9dd9e09": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-16c66ef29e": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-174b0a388e": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-1750320509": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-183f3c9226": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-19bf6ed125": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-1a40d02261": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-1c3ada7203": [
+"stop:incomplete",
+"text"
+],
+"oai-resp-mirascope-1cbc8000b8": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-1d41dfa135": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-1f02946da2": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-1fb9c0b7d7": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-1fc99d4149": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-22532596ea": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-23b7eb3741": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-23e70fabc1": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-2414e41aa2": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-28720adb9d": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-287d055e1c": [
+"parallel_tool_calls",
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-2a46e1e4ef": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-2b47561408": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-2e665a0e7f": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-3057c66567": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-30aa1a0a72": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-30f90b6df9": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-327402ffa4": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-337d2702ad": [
+"citations",
+"non_ascii",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-3902aaa776": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-41165964d7": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-4145b62055": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-4184bba3f7": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-437e8d90aa": [
+"parallel_tool_calls",
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-440862e137": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-471b9a590c": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-47b54ffd0e": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-490735255b": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-49d696bf95": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-4a7f2f7184": [
+"parallel_tool_calls",
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-4aec1d0482": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-4d9e324c00": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-4ddc63fbf5": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-4e5e14311e": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-52665baa3c": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-550e3b6f6f": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-56d275e8d6": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-594419b636": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-59826f137e": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-5b24cc5780": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-5c283c5857": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-5c7e26b37f": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-602aeb0670": [
+"citations",
+"non_ascii",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-618997a5b4": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-61e0b32cf0": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-6276118274": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-665944ddbd": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-66bf5a4f64": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-6883c2bca9": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-6c0951e144": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-6cd2324f08": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-77213c08dd": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-7883e73b21": [
+"refusal",
+"stop:completed"
+],
+"oai-resp-mirascope-7a2a5e2169": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-7d79208aff": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-7da4bd14f8": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-7fb4981ff7": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-7fe57e2aa6": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-8084a0ebec": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-871741101e": [
+"reasoning",
+"reasoning_tokens",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-87f32cf8c7": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-88b42d198e": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-8a540da981": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-8a8a2b47cd": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-8b9aee13c2": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-8d4875577d": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-8f1299c8f9": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-9102c60340": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-9109b51d6a": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-9126d50d5d": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-9345a7ab2a": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-99d394b6e8": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-9b7ae4d426": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-9cf7266e67": [
+"reasoning",
+"reasoning_tokens",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-9d20675c1e": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-9e99212d23": [
+"parallel_tool_calls",
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-a0837584c7": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-a110543a79": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-a3013dd3c3": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-a8a5e55085": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-aaeb3fdb41": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-ac5904316e": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-ae5bdf8312": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-b07fd0adb2": [
+"parallel_tool_calls",
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-b20efa20b2": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-b3e41295d7": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-b44aa138d8": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-b7e96214ca": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-b971017676": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-b9a5f0304c": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-baa8714d5d": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-baaacf08c7": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-bdd96bb86f": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-be6db9ef95": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-c0ee0cd150": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-c2071bb693": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-c4f7c87168": [
+"stop:incomplete",
+"text"
+],
+"oai-resp-mirascope-cb0b91dae2": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-ce19078c37": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-d092966a7e": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-d182fcc0d5": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-d1d8578c04": [
+"stop:completed",
+"text",
+"tool_call"
+],
+"oai-resp-mirascope-d6c0e68ac9": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-db8b93d399": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-dcc9d90dd0": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-dd2997b72f": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-dd684e3b38": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-dfb1c9b102": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-dfc531a293": [
+"reasoning",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-e10608907c": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-e24bc9858f": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-e339c114bc": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-e4d7feff9a": [
+"reasoning",
+"reasoning_tokens",
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-e6e0070516": [
+"parallel_tool_calls",
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-e74ecbcaf1": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-e7c650970a": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-ee50a9786f": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-f28db9f0e5": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-f2b4290b2f": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-f3c99b791b": [
+"stop:completed",
+"text"
+],
+"oai-resp-mirascope-f683e17e6c": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-mirascope-f953bca6cb": [
+"parallel_tool_calls",
+"stop:completed",
+"tool_call"
+],
+"oai-resp-openllmetry-0e6da0fc10": [
+"stop:completed",
+"text"
+],
+"oai-resp-openllmetry-199a3e6cfc": [
+"stop:completed",
+"text"
+],
+"oai-resp-openllmetry-46645168ec": [
+"stop:completed",
+"text"
+],
+"oai-resp-openllmetry-466df0bd64": [
+"stop:completed",
+"text"
+],
+"oai-resp-openllmetry-653f87b7a5": [
+"stop:completed",
+"text"
+],
+"oai-resp-openllmetry-657fd18410": [
+"stop:completed",
+"text"
+],
+"oai-resp-openllmetry-6bc63d907b": [
+"stop:completed",
+"text"
+],
+"oai-resp-openllmetry-6fbb4ab116": [
+"stop:completed",
+"text"
+],
+"oai-resp-openllmetry-70d0aec790": [
+"stop:completed",
+"text"
+],
+"oai-resp-openllmetry-cb1af4c014": [
+"stop:completed",
+"text"
+],
+"oai-resp-openllmetry-d85f8a50d2": [
+"stop:completed",
+"text"
+],
+"oai-resp-openllmetry-dd629c7b59": [
+"stop:completed",
+"text"
+],
+"oai-resp-openllmetry-efbedf8849": [
+"stop:completed",
+"text"
+],
+"oai-resp-openllmetry-f6bdeaba06": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-otel-25d2ee353d": [
+"stop:completed",
+"text"
+],
+"oai-resp-otel-49d96c1d08": [
+"stop:completed",
+"text"
+],
+"oai-resp-otel-55fd732128": [
+"stop:completed",
+"text"
+],
+"oai-resp-otel-6ccec00bc9": [
+"stop:completed",
+"text"
+],
+"oai-resp-otel-971c3c4b2d": [
+"stop:completed",
+"text"
+],
+"oai-resp-otel-9ccd525a9b": [
+"stop:completed",
+"text"
+],
+"oai-resp-otel-c3c7566038": [
+"stop:completed",
+"text"
+],
+"oai-resp-otel-d4d9e93a97": [
+"stop:completed",
+"text"
+],
+"oai-resp-otel-e407c7c3f7": [
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-04e51d8fac": [
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-073b6d6958": [
+"cache_tokens",
+"reasoning",
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-13e11574e0": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-1944e85bc9": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-pydantic-31f0acf3be": [
+"reasoning",
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-3ef4ada683": [
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-405b883fc1": [
+"reasoning",
+"reasoning_tokens",
+"stop:completed",
+"tool_call"
+],
+"oai-resp-pydantic-4b3f852d1b": [
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-4e60e12bf0": [
+"reasoning",
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-4f41b13cfe": [
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-51d6484a30": [
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-53e079aadb": [
+"non_ascii",
+"reasoning",
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-555a83374e": [
+"cache_tokens",
+"citations",
+"non_ascii",
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-5b84e3ac4b": [
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-5ced5d5109": [
+"non_ascii",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-799084f8fd": [
+"non_ascii",
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-828e032768": [
+"citations",
+"non_ascii",
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-8a990b6495": [
+"cache_tokens",
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-8c665efc3d": [
+"cache_tokens",
+"non_ascii",
+"reasoning",
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-8dadf6945a": [
+"stop:completed",
+"tool_call"
+],
+"oai-resp-pydantic-a631e87533": [
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-a6fbe2d47e": [
+"citations",
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-a928421322": [
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-b408013479": [
+"reasoning",
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-c24086da9f": [
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-cb2dc885e6": [
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-cb3468bff8": [
+"citations",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-ced0998e12": [
+"stop:incomplete",
+"tool_call"
+],
+"oai-resp-pydantic-cfa43c2f6b": [
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-d6b13764c9": [
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-e635a31325": [
+"citations",
+"non_ascii",
+"reasoning",
+"reasoning_tokens",
+"server_tool",
+"stop:completed",
+"text"
+],
+"oai-resp-pydantic-fab1238090": [
+"non_ascii",
+"reasoning",
+"reasoning_tokens",
+"stop:completed",
+"text",
+"tool_call"
+],
+"oai-resp-pydantic-fc7bd3f790": [
+"non_ascii",
+"reasoning",
+"reasoning_tokens",
+"stop:completed",
+"text"
+]
+}

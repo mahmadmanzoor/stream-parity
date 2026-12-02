@@ -1,0 +1,1 @@
+{"max_tokens": 16000, "model": "claude-sonnet-4-5", "output_config": {"format": {"schema": {"type": "object", "description": "Wrapper for primitive type int", "title": "intOutput", "properties": {"output": {"type": "integer", "title": "Output"}}, "additionalProperties": false, "required": ["output"]}, "type": "json_schema"}}, "stream": true}

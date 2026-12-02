@@ -1,0 +1,1009 @@
+[
+ {
+  "source": "ai",
+  "path": "packages/anthropic/src/__fixtures__/anthropic-programmatic-tool-calling.1.chunks.txt",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "more than one message"
+ },
+ {
+  "source": "ai",
+  "path": "packages/anthropic/src/__fixtures__/anthropic-tool-search-bm25.1.chunks.txt",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "more than one message"
+ },
+ {
+  "source": "ai",
+  "path": "packages/anthropic/src/__fixtures__/anthropic-tool-search-deferred-bm25.chunks.txt",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "more than one message"
+ },
+ {
+  "source": "ai",
+  "path": "packages/anthropic/src/__fixtures__/anthropic-tool-search-deferred-regex.chunks.txt",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "more than one message"
+ },
+ {
+  "source": "ai",
+  "path": "packages/anthropic/src/__fixtures__/anthropic-tool-search-regex.1.chunks.txt",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "more than one message"
+ },
+ {
+  "source": "ai",
+  "path": "packages/anthropic/src/__fixtures__/duplicate-message-start.chunks.txt",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "more than one message"
+ },
+ {
+  "source": "ai",
+  "path": "packages/anthropic/src/__fixtures__/spliced-message-start.chunks.txt",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "more than one message"
+ },
+ {
+  "source": "ai",
+  "path": "packages/google/src/__fixtures__/google-stream-no-args-tool-call.chunks.txt",
+  "interaction": 0,
+  "api": "gem",
+  "reason": "streamed function-call arguments"
+ },
+ {
+  "source": "ai",
+  "path": "packages/google/src/__fixtures__/google-stream-tool-call-arguments.chunks.txt",
+  "interaction": 0,
+  "api": "gem",
+  "reason": "streamed function-call arguments"
+ },
+ {
+  "source": "ai",
+  "path": "packages/google/src/__fixtures__/google-stream-tool-call-array-arguments-missing-terminal-function-call.chunks.txt",
+  "interaction": 0,
+  "api": "gem",
+  "reason": "streamed function-call arguments"
+ },
+ {
+  "source": "ai",
+  "path": "packages/google/src/__fixtures__/google-vertex-stream-tool-call-arguments-nested.1.chunks.txt",
+  "interaction": 0,
+  "api": "gem",
+  "reason": "streamed function-call arguments"
+ },
+ {
+  "source": "ai",
+  "path": "packages/google/src/interactions/__fixtures__/basic.chunks.txt",
+  "interaction": 0,
+  "reason": "not one of the four wire APIs"
+ },
+ {
+  "source": "ai",
+  "path": "packages/google/src/interactions/__fixtures__/google-search.chunks.txt",
+  "interaction": 0,
+  "reason": "not one of the four wire APIs"
+ },
+ {
+  "source": "ai",
+  "path": "packages/google/src/interactions/__fixtures__/image-output-modify.chunks.txt",
+  "interaction": 0,
+  "reason": "not one of the four wire APIs"
+ },
+ {
+  "source": "ai",
+  "path": "packages/google/src/interactions/__fixtures__/image-output.chunks.txt",
+  "interaction": 0,
+  "reason": "not one of the four wire APIs"
+ },
+ {
+  "source": "ai",
+  "path": "packages/google/src/interactions/__fixtures__/multi-turn-stateful-turn1.chunks.txt",
+  "interaction": 0,
+  "reason": "not one of the four wire APIs"
+ },
+ {
+  "source": "ai",
+  "path": "packages/google/src/interactions/__fixtures__/multi-turn-stateful-turn2.chunks.txt",
+  "interaction": 0,
+  "reason": "not one of the four wire APIs"
+ },
+ {
+  "source": "ai",
+  "path": "packages/google/src/interactions/__fixtures__/multi-turn-stateless-turn1.chunks.txt",
+  "interaction": 0,
+  "reason": "not one of the four wire APIs"
+ },
+ {
+  "source": "ai",
+  "path": "packages/google/src/interactions/__fixtures__/multi-turn-stateless-turn2.chunks.txt",
+  "interaction": 0,
+  "reason": "not one of the four wire APIs"
+ },
+ {
+  "source": "ai",
+  "path": "packages/google/src/interactions/__fixtures__/tool-call-step1.chunks.txt",
+  "interaction": 0,
+  "reason": "not one of the four wire APIs"
+ },
+ {
+  "source": "ai",
+  "path": "packages/google/src/interactions/__fixtures__/tool-call-step2.chunks.txt",
+  "interaction": 0,
+  "reason": "not one of the four wire APIs"
+ },
+ {
+  "source": "ai",
+  "path": "packages/google/src/speech-translation/__fixtures__/google-live-speech-translation.chunks.txt",
+  "interaction": 0,
+  "reason": "not one of the four wire APIs"
+ },
+ {
+  "source": "ai",
+  "path": "packages/openai/src/chat/__fixtures__/azure-model-router.1.chunks.txt",
+  "interaction": 0,
+  "reason": "not one of the four wire APIs"
+ },
+ {
+  "source": "ai",
+  "path": "packages/openai/src/completion/__fixtures__/openai-completion-text.chunks.txt",
+  "interaction": 0,
+  "reason": "not one of the four wire APIs"
+ },
+ {
+  "source": "ai",
+  "path": "packages/openai/src/responses/__fixtures__/openai-error.1.chunks.txt",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "error event"
+ },
+ {
+  "source": "ai",
+  "path": "packages/openai/src/responses/__fixtures__/parallel-tool-call-wrapper.1.chunks.txt",
+  "interaction": 0,
+  "reason": "not one of the four wire APIs"
+ },
+ {
+  "source": "ai",
+  "path": "packages/openai/src/speech-translation/__fixtures__/openai-realtime-speech-translation.chunks.txt",
+  "interaction": 0,
+  "reason": "not one of the four wire APIs"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_abatch.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_abatch.yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_agent_loop[model0].yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_agent_loop[model0].yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_agent_loop[model1].yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_agent_loop[model1].yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_ainvoke.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_ainvoke_with_model_override.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_anthropic_inputs.yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_anthropic_inputs.yaml.gz",
+  "interaction": 2,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_astream[model0].yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_astream[model1].yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_astream_events_v3.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_astream_with_model_override.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_audio_inputs.yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_audio_inputs.yaml.gz",
+  "interaction": 2,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_batch.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_batch.yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_bind_runnables_as_tools.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_conversation.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_double_messages_conversation.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_image_inputs.yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_image_inputs.yaml.gz",
+  "interaction": 2,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_image_inputs.yaml.gz",
+  "interaction": 3,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_image_tool_message.yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_image_tool_message.yaml.gz",
+  "interaction": 2,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_invoke.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_invoke_with_model_override.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_json_mode.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_json_mode.yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_json_mode.yaml.gz",
+  "interaction": 2,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_json_mode.yaml.gz",
+  "interaction": 3,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_message_with_name.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_pdf_inputs.yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_pdf_inputs.yaml.gz",
+  "interaction": 2,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_pdf_tool_message.yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_stop_sequence.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_stop_sequence.yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_stream[model0].yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_stream[model1].yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_stream_events_v3.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_stream_time.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_stream_with_model_override.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_few_shot_examples.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output[json_schema].yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output[json_schema].yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output[pydantic].yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output[pydantic].yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output[typeddict].yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output[typeddict].yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output_async[json_schema].yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output_async[json_schema].yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output_async[pydantic].yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output_async[pydantic].yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output_async[typeddict].yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output_async[typeddict].yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output_optional_param.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output_optional_param.yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output_optional_param.yaml.gz",
+  "interaction": 2,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output_optional_param.yaml.gz",
+  "interaction": 3,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output_pydantic_2_v1.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output_pydantic_2_v1.yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output_pydantic_2_v1.yaml.gz",
+  "interaction": 2,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_structured_output_pydantic_2_v1.yaml.gz",
+  "interaction": 3,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_tool_calling[model0].yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_tool_calling[model0].yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_tool_calling[model1].yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_tool_calling[model1].yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_tool_calling_async.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_tool_calling_async.yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_tool_calling_with_no_arguments.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_tool_calling_with_no_arguments.yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_tool_choice.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_tool_choice.yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_tool_message_error_status.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_tool_message_histories_list_content.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_tool_message_histories_string_content.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_unicode_tool_call_integration.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_unicode_tool_call_integration.yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_usage_metadata.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_usage_metadata.yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_usage_metadata_streaming.yaml.gz",
+  "interaction": 0,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "langchain",
+  "path": "libs/partners/openai/tests/cassettes/TestChatOpenAICodexStandard.test_usage_metadata_streaming.yaml.gz",
+  "interaction": 1,
+  "api": "oai-resp",
+  "reason": "ChatGPT Codex backend, not the public API"
+ },
+ {
+  "source": "pydantic-ai",
+  "path": "tests/models/google/cassettes/test_long_decode/test_recorded_long_decode[stream].yaml",
+  "interaction": 0,
+  "api": "gem",
+  "reason": "asks for a follow-up request"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-anthropic/tests/cassettes/test_messages/test_anthropic_message_streaming_with_events_with_content.yaml",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "duplicate of anth-openllmetry-d870659229"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-anthropic/tests/cassettes/test_messages/test_anthropic_message_streaming_with_events_with_no_content.yaml",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "duplicate of anth-openllmetry-d870659229"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-anthropic/tests/cassettes/test_messages/test_async_anthropic_message_streaming_with_events_with_content.yaml",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "duplicate of anth-openllmetry-afa2f1f9f2"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-anthropic/tests/cassettes/test_messages/test_async_anthropic_message_streaming_with_events_with_no_content.yaml",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "duplicate of anth-openllmetry-afa2f1f9f2"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-anthropic/tests/cassettes/test_prompt_caching/test_anthropic_prompt_caching_async_stream_with_events_with_content.yaml",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "duplicate of anth-openllmetry-db7f256ca8"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-anthropic/tests/cassettes/test_prompt_caching/test_anthropic_prompt_caching_async_stream_with_events_with_content.yaml",
+  "interaction": 1,
+  "api": "anth",
+  "reason": "duplicate of anth-openllmetry-a269cf4cad"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-anthropic/tests/cassettes/test_prompt_caching/test_anthropic_prompt_caching_async_stream_with_events_with_no_content.yaml",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "duplicate of anth-openllmetry-db7f256ca8"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-anthropic/tests/cassettes/test_prompt_caching/test_anthropic_prompt_caching_async_stream_with_events_with_no_content.yaml",
+  "interaction": 1,
+  "api": "anth",
+  "reason": "duplicate of anth-openllmetry-a269cf4cad"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-anthropic/tests/cassettes/test_prompt_caching/test_anthropic_prompt_caching_stream_with_events_with_content.yaml",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "duplicate of anth-openllmetry-8ae362d4be"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-anthropic/tests/cassettes/test_prompt_caching/test_anthropic_prompt_caching_stream_with_events_with_content.yaml",
+  "interaction": 1,
+  "api": "anth",
+  "reason": "duplicate of anth-openllmetry-dbc3099c5e"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-anthropic/tests/cassettes/test_prompt_caching/test_anthropic_prompt_caching_stream_with_events_with_no_content.yaml",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "duplicate of anth-openllmetry-8ae362d4be"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-anthropic/tests/cassettes/test_prompt_caching/test_anthropic_prompt_caching_stream_with_events_with_no_content.yaml",
+  "interaction": 1,
+  "api": "anth",
+  "reason": "duplicate of anth-openllmetry-dbc3099c5e"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-anthropic/tests/cassettes/test_thinking/test_anthropic_thinking_streaming_with_events_with_content.yaml",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "duplicate of anth-openllmetry-ff683e9d7a"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-anthropic/tests/cassettes/test_thinking/test_anthropic_thinking_streaming_with_events_with_no_content.yaml",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "duplicate of anth-openllmetry-ff683e9d7a"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-anthropic/tests/cassettes/test_thinking/test_async_anthropic_thinking_streaming_with_events_with_content.yaml",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "duplicate of anth-openllmetry-f2c1e996c0"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-anthropic/tests/cassettes/test_thinking/test_async_anthropic_thinking_streaming_with_events_with_no_content.yaml",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "duplicate of anth-openllmetry-f2c1e996c0"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-openai/tests/traces/cassettes/test_chat/test_chat_async_streaming_with_events_with_content.yaml",
+  "interaction": 0,
+  "api": "oai-chat",
+  "reason": "duplicate of oai-chat-openllmetry-bd81a59ef2"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-openai/tests/traces/cassettes/test_chat/test_chat_async_streaming_with_events_with_no_content.yaml",
+  "interaction": 0,
+  "api": "oai-chat",
+  "reason": "duplicate of oai-chat-openllmetry-bd81a59ef2"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-openai/tests/traces/cassettes/test_chat/test_chat_streaming_memory_leak_prevention.yaml",
+  "interaction": 0,
+  "api": "oai-chat",
+  "reason": "duplicate of oai-chat-openllmetry-8573cb14f1"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-openai/tests/traces/cassettes/test_chat/test_chat_streaming_not_consumed.yaml",
+  "interaction": 0,
+  "api": "oai-chat",
+  "reason": "duplicate of oai-chat-openllmetry-8573cb14f1"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-openai/tests/traces/cassettes/test_chat/test_chat_streaming_partial_consumption.yaml",
+  "interaction": 0,
+  "api": "oai-chat",
+  "reason": "duplicate of oai-chat-openllmetry-8573cb14f1"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-openai/tests/traces/cassettes/test_chat/test_chat_streaming_with_events_with_content.yaml",
+  "interaction": 0,
+  "api": "oai-chat",
+  "reason": "duplicate of oai-chat-openllmetry-8573cb14f1"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-openai/tests/traces/cassettes/test_chat/test_chat_streaming_with_events_with_no_content.yaml",
+  "interaction": 0,
+  "api": "oai-chat",
+  "reason": "duplicate of oai-chat-openllmetry-8573cb14f1"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-openai/tests/traces/cassettes/test_chat/test_chat_tools_async_streaming_with_events_with_content.yaml",
+  "interaction": 0,
+  "api": "oai-chat",
+  "reason": "duplicate of oai-chat-openllmetry-12b24a2250"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-openai/tests/traces/cassettes/test_chat/test_chat_tools_async_streaming_with_events_with_no_content.yaml",
+  "interaction": 0,
+  "api": "oai-chat",
+  "reason": "duplicate of oai-chat-openllmetry-12b24a2250"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-openai/tests/traces/cassettes/test_chat/test_chat_tools_streaming_with_events_with_content.yaml",
+  "interaction": 0,
+  "api": "oai-chat",
+  "reason": "duplicate of oai-chat-openllmetry-8534350bc6"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-openai/tests/traces/cassettes/test_chat/test_chat_tools_streaming_with_events_with_no_content.yaml",
+  "interaction": 0,
+  "api": "oai-chat",
+  "reason": "duplicate of oai-chat-openllmetry-8534350bc6"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-openai/tests/traces/cassettes/test_functions/test_open_ai_function_calls_tools_streaming_parallel_with_events_with_content.yaml",
+  "interaction": 0,
+  "api": "oai-chat",
+  "reason": "duplicate of oai-chat-openllmetry-6cc83f0851"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-openai/tests/traces/cassettes/test_functions/test_open_ai_function_calls_tools_streaming_parallel_with_events_with_no_content.yaml",
+  "interaction": 0,
+  "api": "oai-chat",
+  "reason": "duplicate of oai-chat-openllmetry-6cc83f0851"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-openai/tests/traces/cassettes/test_functions/test_open_ai_function_calls_tools_streaming_with_events_with_content.yaml",
+  "interaction": 0,
+  "api": "oai-chat",
+  "reason": "duplicate of oai-chat-openllmetry-6b61fdc1f9"
+ },
+ {
+  "source": "openllmetry",
+  "path": "packages/opentelemetry-instrumentation-openai/tests/traces/cassettes/test_functions/test_open_ai_function_calls_tools_streaming_with_events_with_no_content.yaml",
+  "interaction": 0,
+  "api": "oai-chat",
+  "reason": "duplicate of oai-chat-openllmetry-6b61fdc1f9"
+ },
+ {
+  "source": "otel-contrib",
+  "path": "instrumentation-genai/opentelemetry-instrumentation-openai-v2/tests/cassettes/test_async_chat_completion_multiple_choices_streaming.yaml",
+  "interaction": 0,
+  "api": "oai-chat",
+  "reason": "more than one choice"
+ },
+ {
+  "source": "otel-contrib",
+  "path": "instrumentation-genai/opentelemetry-instrumentation-openai-v2/tests/cassettes/test_async_chat_completion_streaming_unsampled.yaml",
+  "interaction": 0,
+  "api": "oai-chat",
+  "reason": "duplicate of oai-chat-otel-fd619d779c"
+ },
+ {
+  "source": "otel-contrib",
+  "path": "instrumentation-genai/opentelemetry-instrumentation-openai-v2/tests/cassettes/test_chat_completion_multiple_choices_streaming.yaml",
+  "interaction": 0,
+  "api": "oai-chat",
+  "reason": "more than one choice"
+ },
+ {
+  "source": "llm-anthropic",
+  "path": "tests/cassettes/test_anthropic/test_web_search_tool_result_ordering.yaml",
+  "interaction": 0,
+  "api": "anth",
+  "reason": "duplicate of anth-llmanthropic-9715230999"
+ }
+]

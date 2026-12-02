@@ -1,0 +1,52 @@
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"role":"assistant","content":"","refusal":null},"logprobs":null,"finish_reason":null}],"obfuscation":"uIOWi"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":"Why"},"logprobs":null,"finish_reason":null}],"obfuscation":"C4Ti"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":" did"},"logprobs":null,"finish_reason":null}],"obfuscation":"dYK"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":" the"},"logprobs":null,"finish_reason":null}],"obfuscation":"WQl"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":" op"},"logprobs":null,"finish_reason":null}],"obfuscation":"Dz8I"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":"ente"},"logprobs":null,"finish_reason":null}],"obfuscation":"Jyu"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":"lemetry"},"logprobs":null,"finish_reason":null}],"obfuscation":""}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":" developer"},"logprobs":null,"finish_reason":null}],"obfuscation":"r5fEAAJLu5cwQ"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":" go"},"logprobs":null,"finish_reason":null}],"obfuscation":"Diai"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":" to"},"logprobs":null,"finish_reason":null}],"obfuscation":"AllX"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":" therapy"},"logprobs":null,"finish_reason":null}],"obfuscation":"s5GAp9DZuF9Xum4"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":"?"},"logprobs":null,"finish_reason":null}],"obfuscation":"aXN5bZ"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":" They"},"logprobs":null,"finish_reason":null}],"obfuscation":"dX"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":" couldn"},"logprobs":null,"finish_reason":null}],"obfuscation":""}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":"'t"},"logprobs":null,"finish_reason":null}],"obfuscation":"W7LAl"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":" stop"},"logprobs":null,"finish_reason":null}],"obfuscation":"lt"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":" tracing"},"logprobs":null,"finish_reason":null}],"obfuscation":"cqgOFk2gXeglP15"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":" their"},"logprobs":null,"finish_reason":null}],"obfuscation":"l"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":" problems"},"logprobs":null,"finish_reason":null}],"obfuscation":"dtaLUwRnWY6asi"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":" back"},"logprobs":null,"finish_reason":null}],"obfuscation":"RK"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":" to"},"logprobs":null,"finish_reason":null}],"obfuscation":"xX5g"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":" their"},"logprobs":null,"finish_reason":null}],"obfuscation":"k"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":" childhood"},"logprobs":null,"finish_reason":null}],"obfuscation":"WOQ8bycH9U0xD"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{"content":"!"},"logprobs":null,"finish_reason":null}],"obfuscation":"mUjJ3L"}
+
+data: {"id":"chatcmpl-DPTMxTCQd4W8APktiNMeKt2IuGZoE","object":"chat.completion.chunk","created":1774963467,"model":"gpt-3.5-turbo-0125","service_tier":"default","system_fingerprint":null,"choices":[{"index":0,"delta":{},"logprobs":null,"finish_reason":"stop"}],"obfuscation":"Y"}
+
+data: [DONE]
+

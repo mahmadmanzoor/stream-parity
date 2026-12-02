@@ -1,0 +1,66 @@
+event: response.created
+data: {"type":"response.created","response":{"id":"resp_087fd66e6fa25afd0069689b3300e481938dfcbc91e6a546ec","object":"response","created_at":1768463155,"status":"in_progress","background":false,"completed_at":null,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-4o-2024-08-06","output":[],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":null,"summary":null},"safety_identifier":null,"service_tier":"auto","store":true,"temperature":1.0,"text":{"format":{"type":"text"},"verbosity":"medium"},"tool_choice":"auto","tools":[{"type":"function","description":"A tool that requires a password to retrieve a secret.","name":"secret_retrieval_tool","parameters":{"properties":{"password":{"title":"Password","type":"string"}},"required":["password"],"additionalProperties":false,"type":"object"},"strict":true}],"top_logprobs":0,"top_p":1.0,"truncation":"disabled","usage":null,"user":null,"metadata":{}},"sequence_number":0}
+
+event: response.in_progress
+data: {"type":"response.in_progress","response":{"id":"resp_087fd66e6fa25afd0069689b3300e481938dfcbc91e6a546ec","object":"response","created_at":1768463155,"status":"in_progress","background":false,"completed_at":null,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-4o-2024-08-06","output":[],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":null,"summary":null},"safety_identifier":null,"service_tier":"auto","store":true,"temperature":1.0,"text":{"format":{"type":"text"},"verbosity":"medium"},"tool_choice":"auto","tools":[{"type":"function","description":"A tool that requires a password to retrieve a secret.","name":"secret_retrieval_tool","parameters":{"properties":{"password":{"title":"Password","type":"string"}},"required":["password"],"additionalProperties":false,"type":"object"},"strict":true}],"top_logprobs":0,"top_p":1.0,"truncation":"disabled","usage":null,"user":null,"metadata":{}},"sequence_number":1}
+
+event: response.output_item.added
+data: {"type":"response.output_item.added","item":{"id":"fc_087fd66e6fa25afd0069689b33ab908193943bbfb9aea1ff4c","type":"function_call","status":"in_progress","arguments":"","call_id":"call_X6173PYkiubC8YJRPzr8osHX","name":"secret_retrieval_tool"},"output_index":0,"sequence_number":2}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"{","item_id":"fc_087fd66e6fa25afd0069689b33ab908193943bbfb9aea1ff4c","obfuscation":"vPrt1eoimiXfA0G","output_index":0,"sequence_number":3}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"\"password","item_id":"fc_087fd66e6fa25afd0069689b33ab908193943bbfb9aea1ff4c","obfuscation":"yIsWqae","output_index":0,"sequence_number":4}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"\":","item_id":"fc_087fd66e6fa25afd0069689b33ab908193943bbfb9aea1ff4c","obfuscation":"EBoWUCDiRTstQF","output_index":0,"sequence_number":5}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"\"m","item_id":"fc_087fd66e6fa25afd0069689b33ab908193943bbfb9aea1ff4c","obfuscation":"ehJZDd0hcO6p55","output_index":0,"sequence_number":6}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"ell","item_id":"fc_087fd66e6fa25afd0069689b33ab908193943bbfb9aea1ff4c","obfuscation":"IxCI0Kzd46qsZ","output_index":0,"sequence_number":7}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"on","item_id":"fc_087fd66e6fa25afd0069689b33ab908193943bbfb9aea1ff4c","obfuscation":"61r07kEIRc64o9","output_index":0,"sequence_number":8}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"\"}","item_id":"fc_087fd66e6fa25afd0069689b33ab908193943bbfb9aea1ff4c","obfuscation":"Pjo5yiVoU9Qe7c","output_index":0,"sequence_number":9}
+
+event: response.function_call_arguments.done
+data: {"type":"response.function_call_arguments.done","arguments":"{\"password\":\"mellon\"}","item_id":"fc_087fd66e6fa25afd0069689b33ab908193943bbfb9aea1ff4c","output_index":0,"sequence_number":10}
+
+event: response.output_item.done
+data: {"type":"response.output_item.done","item":{"id":"fc_087fd66e6fa25afd0069689b33ab908193943bbfb9aea1ff4c","type":"function_call","status":"completed","arguments":"{\"password\":\"mellon\"}","call_id":"call_X6173PYkiubC8YJRPzr8osHX","name":"secret_retrieval_tool"},"output_index":0,"sequence_number":11}
+
+event: response.output_item.added
+data: {"type":"response.output_item.added","item":{"id":"fc_087fd66e6fa25afd0069689b33c1288193970a49066a9cda57","type":"function_call","status":"in_progress","arguments":"","call_id":"call_OiUVT2dz7nh3PHrEPGnvLPyi","name":"secret_retrieval_tool"},"output_index":1,"sequence_number":12}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"{","item_id":"fc_087fd66e6fa25afd0069689b33c1288193970a49066a9cda57","obfuscation":"zPhyMgjFzrjl4x2","output_index":1,"sequence_number":13}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"\"password","item_id":"fc_087fd66e6fa25afd0069689b33c1288193970a49066a9cda57","obfuscation":"UYB9Dqw","output_index":1,"sequence_number":14}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"\":","item_id":"fc_087fd66e6fa25afd0069689b33c1288193970a49066a9cda57","obfuscation":"wsoIeMo0MRwKZR","output_index":1,"sequence_number":15}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"\"radi","item_id":"fc_087fd66e6fa25afd0069689b33c1288193970a49066a9cda57","obfuscation":"MWyIcq5X9ju","output_index":1,"sequence_number":16}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"ance","item_id":"fc_087fd66e6fa25afd0069689b33c1288193970a49066a9cda57","obfuscation":"rUpRGsdD7QLu","output_index":1,"sequence_number":17}
+
+event: response.function_call_arguments.delta
+data: {"type":"response.function_call_arguments.delta","delta":"\"}","item_id":"fc_087fd66e6fa25afd0069689b33c1288193970a49066a9cda57","obfuscation":"2otEGUx7cB0CIg","output_index":1,"sequence_number":18}
+
+event: response.function_call_arguments.done
+data: {"type":"response.function_call_arguments.done","arguments":"{\"password\":\"radiance\"}","item_id":"fc_087fd66e6fa25afd0069689b33c1288193970a49066a9cda57","output_index":1,"sequence_number":19}
+
+event: response.output_item.done
+data: {"type":"response.output_item.done","item":{"id":"fc_087fd66e6fa25afd0069689b33c1288193970a49066a9cda57","type":"function_call","status":"completed","arguments":"{\"password\":\"radiance\"}","call_id":"call_OiUVT2dz7nh3PHrEPGnvLPyi","name":"secret_retrieval_tool"},"output_index":1,"sequence_number":20}
+
+event: response.completed
+data: {"type":"response.completed","response":{"id":"resp_087fd66e6fa25afd0069689b3300e481938dfcbc91e6a546ec","object":"response","created_at":1768463155,"status":"completed","background":false,"completed_at":1768463155,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-4o-2024-08-06","output":[{"id":"fc_087fd66e6fa25afd0069689b33ab908193943bbfb9aea1ff4c","type":"function_call","status":"completed","arguments":"{\"password\":\"mellon\"}","call_id":"call_X6173PYkiubC8YJRPzr8osHX","name":"secret_retrieval_tool"},{"id":"fc_087fd66e6fa25afd0069689b33c1288193970a49066a9cda57","type":"function_call","status":"completed","arguments":"{\"password\":\"radiance\"}","call_id":"call_OiUVT2dz7nh3PHrEPGnvLPyi","name":"secret_retrieval_tool"}],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":null,"summary":null},"safety_identifier":null,"service_tier":"default","store":true,"temperature":1.0,"text":{"format":{"type":"text"},"verbosity":"medium"},"tool_choice":"auto","tools":[{"type":"function","description":"A tool that requires a password to retrieve a secret.","name":"secret_retrieval_tool","parameters":{"properties":{"password":{"title":"Password","type":"string"}},"required":["password"],"additionalProperties":false,"type":"object"},"strict":true}],"top_logprobs":0,"top_p":1.0,"truncation":"disabled","usage":{"input_tokens":36,"input_tokens_details":{"cached_tokens":0},"output_tokens":54,"output_tokens_details":{"reasoning_tokens":0},"total_tokens":90},"user":null,"metadata":{}},"sequence_number":21}
+

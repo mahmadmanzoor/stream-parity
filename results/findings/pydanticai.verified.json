@@ -1,0 +1,116 @@
+[
+ {
+  "id": "PA-1",
+  "verdict": "confirmed",
+  "class": "upstream",
+  "kind": "raises-in-stream",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "all-recordings-share-trigger",
+   "upstream-main",
+   "upstream-search"
+  ],
+  "corrections": "Minor: name the package and functions exactly: google-genai 3.6.1, google/genai/_api_client.py, HttpResponse._aiter_response_stream (683-735, httpx branch) via async_segments (601-611). The sync path (_iter_response_stream, line 663) and the aiohttp branch (745) have the same 'data: ' check. The same code is on python-genai main (still version 3.6.1).",
+  "paper_sentence": "On all 83 Gemini recordings, pydantic-ai's streamed call fails with ModelAPIError when the SSE stream contains a comment line (': keep-alive') or a 'data:' field without the optional space, both valid SSE; the unchanged stream works. The fault is in google-genai 3.6.1, whose stream reader only strips the exact prefix 'data: ' and passes any other line to a JSON parser.",
+  "when_it_matters": "Anyone streaming Gemini through google-genai (pydantic-ai or direct) behind a proxy or gateway that adds SSE comments or drops the space after 'data:'; Google's own endpoint is not known to do either (unknown).",
+  "upstream_issues": [],
+  "notes": "Verified lines: _api_client.py 709-713 (startswith('data: ')), 715-720 (other lines go to _RawJsonLineBuffer), 431-433 (flush at brace depth 0, so ': keep-alive' and a balanced 'data:{...}' line are returned whole), 771-778 (json.loads -> UnknownApiResponseError); pydantic_ai/models/google.py 1750 and _decode_errors.py 31-32 turn it into ModelAPIError, so pydantic-ai only relays it. Counts: comment and nospace each have 83 differing ids, equal to the 83 recordings with api gem in the manifest and to the finding's list. Rerun of gem-mirascope-a8a64a827c in /tmp/verify_pydanticai: event ok; comment ModelAPIError '... Raw response: : keep-alive'; nospace ModelAPIError '... Raw response: data:{\"candidates\": ...'. gh search googleapis/python-genai ('keep-alive', 'SSE comment', 'data: prefix space', 'Failed to parse response as JSON stream'): nothing on this symptom (#2705 is about TCP keepalive, unrelated)."
+ },
+ {
+  "id": "PA-2",
+  "verdict": "confirmed",
+  "class": "harness",
+  "kind": "lost-in-stream",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "repro-with-setting",
+   "all-recordings-share-trigger",
+   "docs",
+   "upstream-search"
+  ],
+  "corrections": "Say 'documented in a code comment' rather than 'documented': the asymmetry is acknowledged only in a source comment in _streaming.py 160-163, not in the user documentation. The 7928dcfadf non-streamed list is 4 code_execution calls (one bash_code_execution, three code_execution on the wire) plus 1 web_search call.",
+  "paper_sentence": "On 2 Anthropic recordings whose request let code execution call web search (allowed_callers), the harness did not pass the matching pydantic-ai setting; the non-streamed result then keeps the code-execution tool calls and the streamed result drops them. With anthropic_web_tools_allowed_callers set as in the recorded request, both calls give the same result, so this is a harness artefact.",
+  "when_it_matters": "Not a user-facing bug when the request pydantic-ai sends matches the response; the residual asymmetry (non-streamed keeps, streamed drops a server tool call whose name pydantic-ai did not enable) shows only when the response contains server tools the request did not provision, e.g. replays or a gap in the enabled-name list.",
+  "upstream_issues": [],
+  "notes": "Verified: __init__.py 2285-2287 keeps an unenabled server_tool_use if its result id is in the response; _streaming.py 159-166 drops it and the comment says 'Unlike non-streaming, this cannot pre-scan later result blocks, so a gap in the enabled-name set would leave their return part orphaned'; _get_enabled_server_tool_names (2373-2395) docstring says the set is derived from the same call that builds the request 'so the filter can't drift from what is actually sent'; provisions_code_execution (_native_tools.py 103-118) adds the code-execution names when a tool's allowed_callers names a code-execution caller. Wire: both requests declare only web_search_20250305 with allowed_callers ['code_execution_20260120']; bodies have server_tool_use bash_code_execution / code_execution, each with a later result block. Repro (/tmp/verify_pydanticai/scripts/repro_anth.py): without the setting, f0669bb5a1 json [call, return, text] vs stream [return, text]; with anthropic_web_tools_allowed_callers=['code_execution_20260120'] json and stream identical for both f0669bb5a1 and 7928dcfadf (4 code_execution calls + 1 web_search call in each). gh search pydantic/pydantic-ai ('allowed_callers streaming server_tool_use'): none."
+ },
+ {
+  "id": "PA-3",
+  "verdict": "confirmed-with-corrections",
+  "class": "sdk",
+  "kind": "raises-in-json",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "upstream-issue",
+   "upstream-main"
+  ],
+  "corrections": "Add that the input is a hand-built vercel/ai fixture (anthropic-fallback.chunks.txt, framing rebuilt, request not recorded), not a real API recording, and that the fallback block comes from a beta feature (server-side fallback, per #12149). Note the installed pydantic-ai is 2.66.0; the assert is still on main (line 2679) and the latest release is 2.77.0.",
+  "paper_sentence": "On 1 Anthropic input carrying a server-side fallback content block (a fixture from the AI SDK's tests), pydantic-ai's non-streamed call fails with an AssertionError while the streamed call skips the block and returns the text. This is already reported upstream as pydantic-ai issue #12149, which is open.",
+  "when_it_matters": "Anthropic users who turn on the server-side fallback beta and get a response served by the fallback model; still unfixed on pydantic-ai main (2026-12-02).",
+  "upstream_issues": [
+   {
+    "number": 12149,
+    "title": "[P2] AnthropicModel crashes with AssertionError on a server-side fallback `fallback` content block",
+    "state": "open"
+   },
+   {
+    "number": 12155,
+    "title": "fix(anthropic): support server-side fallback content blocks",
+    "state": "closed (PR, not merged)"
+   },
+   {
+    "number": 12183,
+    "title": "Anthropic model crashes with TypeError on an unrecognized content block type",
+    "state": "closed"
+   }
+  ],
+  "notes": "Verified: __init__.py 2326-2327 assert; _streaming.py 128-130 and 245-257 if/elif chain with no else for content_block_start. #12149 (opened 2026-11-01, open, 6 comments) describes exactly this: AssertionError on BetaFallbackBlock in _process_response, and that streaming does not crash but drops the block. PR #13836 (merged 2026-11-18, fixes #12183) skips unknown block types but explicitly leaves BetaFallbackBlock to #12149. Rerun: json AssertionError ...BetaFallbackBlock; stream text 'The printing press was invented by Johannes Gutenberg around 1440.', finish stop, usage 412/264. The fixture block lacks a 'trigger' field that #12149 says real blocks carry; that does not affect the assert."
+ },
+ {
+  "id": "PA-4",
+  "verdict": "confirmed",
+  "class": "unknown",
+  "kind": null,
+  "checked": [
+   "evidence",
+   "data"
+  ],
+  "corrections": "",
+  "paper_sentence": "Two hand-built AI SDK fixtures fail in both pydantic-ai modes and are left out of the comparison.",
+  "when_it_matters": "Not a relation violation; the streamed TypeError on anth-ai-d92670e556 depends on fixture usage entries that omit fields the anthropic SDK types declare required, so it should not be reported as an SDK bug without a real recording.",
+  "upstream_issues": [
+   {
+    "number": 12149,
+    "title": "[P2] AnthropicModel crashes with AssertionError on a server-side fallback `fallback` content block",
+    "state": "open"
+   },
+   {
+    "number": 8856,
+    "title": "OpenAI Responses streaming: tool_search_call added event without `arguments` raises UnexpectedModelBehavior (Vercel AI Gateway)",
+    "state": "open"
+   }
+  ],
+  "notes": "Raw results match: anth-ai-d92670e556 json AssertionError, stream TypeError; oai-resp-ai-23adfce230 UnexpectedModelBehavior in both. _response.py 146-148 and openai.py 7828-7839 match; beta_fallback_message_iteration_usage.py declares the cache fields as plain int. #8856 state not re-checked."
+ },
+ {
+  "id": "PA-5",
+  "verdict": "confirmed",
+  "class": "design",
+  "kind": null,
+  "checked": [
+   "evidence",
+   "data"
+  ],
+  "corrections": "Minor: 'a custom timeout is set' means a timeout in the model settings or a client timeout different from the default.",
+  "paper_sentence": "pydantic-ai's non-streamed Anthropic call switches to a streamed request when max_tokens is left to the model default above 21,333 with a custom timeout, or when the anthropic SDK refuses a long non-streamed request; this never happened in our run, where every non-streamed Anthropic request was sent with stream=false.",
+  "when_it_matters": "Users comparing streamed and non-streamed Anthropic calls with large default max_tokens; did not affect this study.",
+  "upstream_issues": [],
+  "notes": "Verified __init__.py 848-852 and 1638-1649, anthropic/_base_client.py 867-876. requests.jsonl now shows 1,283 'pydanticai:json' Anthropic requests, all stream=false; the 3 extra are this verification's reruns."
+ }
+]

@@ -1,0 +1,1 @@
+{"model": "gpt-4o-mini", "stream": true, "tools": [{"type": "file_search", "vector_store_ids": ["vs_67d0baa0544c8191be194a85e19cbf92"]}]}

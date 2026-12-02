@@ -1,0 +1,1 @@
+{"include": ["reasoning.encrypted_content"], "model": "gpt-5.6-sol", "prompt_cache_options": {"comparison_response_id": "resp_0a6744a53d1b530f006abc45b263f487d192be2022411d0e26"}, "reasoning": {"context": "all_turns"}, "stream": true}

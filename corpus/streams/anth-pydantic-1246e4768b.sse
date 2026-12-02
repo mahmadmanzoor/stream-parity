@@ -1,0 +1,45 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-haiku-5-5","id":"msg_011CgTZ1x4LgUMh8AphsicRm","type":"message","role":"assistant","content":[],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":491,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"output_tokens":3,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null}   }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"thinking","thinking":"","signature":""}       }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":""}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"signature_delta","signature":"CAQSkwoKEAgTGAI4AUIIdGhpbmtpbmcSDFExZFe1o4aOit3RshoMBNBMzSQ+T8p9sMXAIjBlyOe5smRz/Gi5GjxI59BaYC4CNSxFD6WaSfKpM8sxY6mpo5yypk8K7TNKiqV5zz8qsAllVq/OiyJfg2bLuCQPzOEeF7SfQjl1dztVHfZ3T0xpMsbsYp30L91snDLUyWdAWi6LNdki6tSNtbGmY4BpAE3BXjGCmI8ZgojeOk+wqOyHI10Pz1Uvx+bKGR2zXtaZD46lGYQ5jlsW9BaMfEMaI9zi1fJGjHIOL8pi/Wlha765ctgDlZ6QJGkaEVugVWeyBx+PjdWUWAyUPdgXRwJN3AQ1brIUE0GULuhUQINCkOMVr8ZZGsIDBMt5Ir/I136Q42dxG0N+qNh5elrc6wELmI7q8RaXP8dwaTud3hnrzrCO1JXEvvFCcrAXFp7x/GTzoqmEKMw1xGMnLcVKKHVAHljZwH6g4aYKcmPuPMDlKhPtqIjBTp7mMtdj+w00LNRMF6I+3UmydIkm5Dtucug/QoxlxQUgiw6FbW8zJZiZHdp26ZgAL8o4Fc3jqUrZY5uALzaliHfL+qP2dLSvzuwFwPl4qgmOrjmljy4nFQ+IwslMARwltvwiD02lYlhJydbFMVJ/z+UY5IRZ+AUD2uBPCY5FV6mWUJwNRiYSQxPrLXiqlC1eesg1MMKXbRiuLCae55+vMcptnuqnSonuUcmuvA3irVBTE3XJSBnw6aswwcqXkufZVe7PmX0hB1U90JI51QdfXJYdNwbniKZsDKkpLwDT7PmtZaA6ju3CpeuOEeFZmR3t5ZJkwZD5hSta1FRHHK+4TxgOhHc8mH3w5VgQ9etOz5Qsrr/swbHxQ0Imik2GgHzmRiAhviLuHxjHOteiAmWHjnt8IVWEw72Hb8+Iye5xngMEaJpsymhrz+QoWTNlQoLsmexd+Gas1372s5qgx6lO63AXipwMHp9eNwZc9k/uq4oG+0+DYJjzlfqZopkj11NF8WQETMwDXhEnLrzJLoIX18HVUHYCn2xeGOWVHqptFWW3wbRD0lQ30ck3GIqnSeRPrDix/Dc2aF3ynQtVvkx3RSYP9DbLOt4DpDziLT49XyNJzkp9SUPWHaYX+20c4t6o7Ut3E9BM9Lggt3C7aRAENmfWrsXq9wq620k7E4M6CtxwLSPLimrSYMru7C3UPaezHmem0VWVQ4Zbi/r1wb87VEZpoAl9jxRh4fXkjVto7zwMs2mUEvCRZsXhWzxIv80zOSmE2L+FYv5ySrhO+A3BVfHTTW65XPxPnLvrWut4NNo+XTl0HDkMMWKLFgfLERu0Ue9aATcwCMTlgeATH/g940DIg01eSSUJs21HF2skylqBHozavOrWpFV2JiVHzGyI2c+Q7U0ymA4AUIzJ9UwiZ4g/F154xnATdJLYp2+e20eZ0z9du85vpdqzCCMx6bNkBQyPrpPUBSggbFxL30FQT/+rKyY/7mwkiD757rFz1gPxtGiDElYWvTCyWzfaq9/x/oUIxQCyiJm9+RV3IrMveM/8IQaewXGO6JvKSEE9rWD4k0Gu7gXJi9cHACP3j7GomcSGVQP4lykAxCqNUQ8uectmFYwjCo+C7Xlw5yPTgv83MqTrk6e+Zxy2FQAItDHt6SzLVH2BnS75PDv57j3/s01aygm+hdGR7HfXmiAe4swm17ZLUhEmlrx1Xo8MDsNFF1+Az/qCpeFW4IJPT/wYAQ=="} }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0         }
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"text","text":""}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"Your"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" favorite color is teal,"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" based"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" on what you told me earlier"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"."}       }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1   }
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"end_turn","stop_sequence":null,"stop_details":null,"container":null},"usage":{"input_tokens":491,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":204,"output_tokens_details":{"thinking_tokens":182},"iterations":[{"input_tokens":491,"output_tokens":204,"cache_read_input_tokens":0,"cache_creation_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"type":"message"}]}              }
+
+event: message_stop
+data: {"type":"message_stop"           }
+

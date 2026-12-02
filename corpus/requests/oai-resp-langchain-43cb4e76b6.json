@@ -1,0 +1,1 @@
+{"model": "gpt-4.1", "stream": true, "tools": [{"type": "image_generation", "quality": "low", "output_format": "jpeg", "output_compression": 100, "size": "1024x1024", "partial_images": 1}]}

@@ -1,0 +1,1155 @@
+event: response.created
+data: {"type":"response.created","sequence_number":0,"response":{"id":"resp_6887c094e938819d8f9adfcd675c428a0659f4a524c23cd5","object":"response","created_at":1753727124,"status":"in_progress","background":false,"error":null,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-4o-mini-2024-07-18","output":[],"parallel_tool_calls":true,"previous_response_id":null,"prompt_cache_key":null,"reasoning":{"effort":null,"summary":null},"safety_identifier":null,"service_tier":"auto","store":true,"temperature":1.0,"text":{"format":{"type":"text"}},"tool_choice":"auto","tools":[{"type":"web_search_preview","search_context_size":"medium","user_location":{"type":"approximate","city":null,"country":"US","region":null,"timezone":null}}],"top_logprobs":0,"top_p":1.0,"truncation":"disabled","usage":null,"user":null,"metadata":{}}}
+
+event: response.in_progress
+data: {"type":"response.in_progress","sequence_number":1,"response":{"id":"resp_6887c094e938819d8f9adfcd675c428a0659f4a524c23cd5","object":"response","created_at":1753727124,"status":"in_progress","background":false,"error":null,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-4o-mini-2024-07-18","output":[],"parallel_tool_calls":true,"previous_response_id":null,"prompt_cache_key":null,"reasoning":{"effort":null,"summary":null},"safety_identifier":null,"service_tier":"auto","store":true,"temperature":1.0,"text":{"format":{"type":"text"}},"tool_choice":"auto","tools":[{"type":"web_search_preview","search_context_size":"medium","user_location":{"type":"approximate","city":null,"country":"US","region":null,"timezone":null}}],"top_logprobs":0,"top_p":1.0,"truncation":"disabled","usage":null,"user":null,"metadata":{}}}
+
+event: response.output_item.added
+data: {"type":"response.output_item.added","sequence_number":2,"output_index":0,"item":{"id":"ws_6887c095ad1c819d8107860c1dd8bce40659f4a524c23cd5","type":"web_search_call","status":"in_progress","action":{"type":"search"}}}
+
+event: response.web_search_call.in_progress
+data: {"type":"response.web_search_call.in_progress","sequence_number":3,"output_index":0,"item_id":"ws_6887c095ad1c819d8107860c1dd8bce40659f4a524c23cd5"}
+
+event: response.web_search_call.searching
+data: {"type":"response.web_search_call.searching","sequence_number":4,"output_index":0,"item_id":"ws_6887c095ad1c819d8107860c1dd8bce40659f4a524c23cd5"}
+
+event: response.web_search_call.completed
+data: {"type":"response.web_search_call.completed","sequence_number":5,"output_index":0,"item_id":"ws_6887c095ad1c819d8107860c1dd8bce40659f4a524c23cd5"}
+
+event: response.output_item.done
+data: {"type":"response.output_item.done","sequence_number":6,"output_index":0,"item":{"id":"ws_6887c095ad1c819d8107860c1dd8bce40659f4a524c23cd5","type":"web_search_call","status":"completed","action":{"type":"search","query":"positive news stories October 11 2023"}}}
+
+event: response.output_item.added
+data: {"type":"response.output_item.added","sequence_number":7,"output_index":1,"item":{"id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","type":"message","status":"in_progress","content":[],"role":"assistant"}}
+
+event: response.content_part.added
+data: {"type":"response.content_part.added","sequence_number":8,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"part":{"type":"output_text","annotations":[],"logprobs":[],"text":""}}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":9,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"Here","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":10,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" are","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":11,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" some","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":12,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" positive","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":13,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" news","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":14,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" stories","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":15,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" from","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":16,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" the","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":17,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" past","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":18,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" week","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":19,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":":","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":20,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"\n\n**","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":21,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"1","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":22,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":".","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":23,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Greece","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":24,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Establish","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":25,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"es","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":26,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Two","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":27,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" New","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":28,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Marine","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":29,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" National","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":30,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Parks","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":31,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"**","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":32,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"\n\nG","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":33,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"reece","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":34,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" has","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":35,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" announced","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":36,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" the","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":37,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" creation","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":38,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" of","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":39,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" two","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":40,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" vast","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":41,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" marine","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":42,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" national","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":43,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" parks","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":44,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" in","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":45,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" the","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":46,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Ion","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":47,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"ian","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":48,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" and","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":49,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" South","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":50,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" A","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":51,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"ege","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":52,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"an","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":53,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Seas","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":54,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":",","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":55,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" covering","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":56,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":57,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"27","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":58,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":",","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":59,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"500","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":60,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" square","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":61,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" kilometers","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":62,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"—","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":63,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"approximately","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":64,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":65,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"30","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":66,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"%","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":67,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" of","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":68,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" its","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":69,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" territorial","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":70,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" waters","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":71,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":".","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":72,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":73,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"This","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":74,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" strategic","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":75,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" move","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":76,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" aims","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":77,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" to","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":78,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" protect","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":79,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" marine","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":80,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" biodiversity","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":81,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" and","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":82,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" enhance","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":83,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" conservation","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":84,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" efforts","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":85,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" in","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":86,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" the","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":87,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Mediterranean","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":88,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":".","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":89,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":90,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))","logprobs":[]}
+
+event: response.output_text.annotation.added
+data: {"type":"response.output_text.annotation.added","sequence_number":91,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"annotation_index":0,"annotation":{"type":"url_citation","end_index":540,"start_index":409,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"}}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":92,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"\n\n**","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":93,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"2","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":94,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":".","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":95,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Record","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":96,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Number","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":97,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" of","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":98,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Butterfly","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":99,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Sight","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":100,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"ings","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":101,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" in","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":102,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" the","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":103,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" UK","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":104,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"**","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":105,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"\n\nAfter","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":106,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" a","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":107,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" record","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":108,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" low","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":109,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" in","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":110,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":111,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"202","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":112,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"4","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":113,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":",","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":114,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" butterfly","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":115,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" populations","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":116,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" in","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":117,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" the","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":118,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" UK","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":119,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" are","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":120,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" reb","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":121,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"ounding","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":122,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":".","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":123,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":124,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"The","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":125,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Kne","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":126,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"pp","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":127,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" estate","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":128,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" in","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":129,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" West","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":130,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Sussex","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":131,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" reports","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":132,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" record","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":133,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" numbers","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":134,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" of","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":135,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" butterflies","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":136,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":",","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":137,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" including","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":138,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" the","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":139,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" elusive","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":140,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" purple","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":141,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" emperor","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":142,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":",","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":143,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" thanks","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":144,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" to","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":145,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" re","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":146,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"wild","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":147,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"ing","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":148,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" efforts","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":149,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" and","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":150,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" favorable","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":151,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" weather","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":152,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" conditions","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":153,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":".","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":154,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":155,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))","logprobs":[]}
+
+event: response.output_text.annotation.added
+data: {"type":"response.output_text.annotation.added","sequence_number":156,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"annotation_index":1,"annotation":{"type":"url_citation","end_index":975,"start_index":844,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"}}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":157,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"\n\n**","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":158,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"3","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":159,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":".","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":160,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Discovery","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":161,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" of","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":162,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Vi","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":163,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"able","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":164,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Hu","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":165,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"em","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":166,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"ul","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":167,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Deer","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":168,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Population","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":169,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" in","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":170,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Chile","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":171,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"an","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":172,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Patagonia","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":173,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"**","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":174,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"\n\nA","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":175,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" helicopter","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":176,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" expedition","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":177,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" in","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":178,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Chile","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":179,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"an","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":180,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Patagonia","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":181,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" has","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":182,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" uncovered","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":183,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" a","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":184,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" viable","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":185,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" population","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":186,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" of","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":187,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" the","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":188,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" elusive","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":189,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" hu","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":190,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"em","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":191,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"ul","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":192,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" deer","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":193,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":",","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":194,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" a","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":195,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" species","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":196,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" with","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":197,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" fewer","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":198,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" than","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":199,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":200,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"1","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":201,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":",","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":202,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"500","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":203,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" individuals","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":204,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" remaining","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":205,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":".","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":206,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":207,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"This","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":208,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" finding","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":209,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" offers","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":210,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" hope","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":211,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" for","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":212,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" large","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":213,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"-scale","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":214,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" conservation","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":215,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" and","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":216,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" the","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":217,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" species","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":218,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"'","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":219,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" survival","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":220,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":".","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":221,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":222,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))","logprobs":[]}
+
+event: response.output_text.annotation.added
+data: {"type":"response.output_text.annotation.added","sequence_number":223,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"annotation_index":2,"annotation":{"type":"url_citation","end_index":1423,"start_index":1292,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"}}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":224,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"\n\n**","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":225,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"4","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":226,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":".","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":227,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Saudi","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":228,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Arabia","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":229,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Launch","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":230,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"es","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":231,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Mission","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":232,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" to","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":233,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Save","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":234,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" the","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":235,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Crit","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":236,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"ically","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":237,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" End","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":238,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"angered","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":239,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Arabian","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":240,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Leopard","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":241,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"**","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":242,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"\n\nSaudi","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":243,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Arabia","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":244,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" has","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":245,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" initiated","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":246,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" a","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":247,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" mission","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":248,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" to","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":249,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" rescue","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":250,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" the","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":251,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Arabian","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":252,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" leopard","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":253,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":",","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":254,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" with","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":255,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" fewer","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":256,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" than","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":257,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":258,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"120","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":259,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" individuals","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":260,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" remaining","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":261,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" in","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":262,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" the","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":263,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" wild","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":264,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":".","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":265,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":266,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"The","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":267,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" plan","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":268,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" includes","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":269,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" habitat","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":270,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" restoration","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":271,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":",","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":272,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" re","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":273,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"wild","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":274,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"ing","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":275,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" efforts","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":276,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":",","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":277,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" and","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":278,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" captive","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":279,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" breeding","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":280,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" to","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":281,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" re","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":282,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"introdu","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":283,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"ce","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":284,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" the","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":285,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" species","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":286,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" into","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":287,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" natural","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":288,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" reserves","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":289,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":".","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":290,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":291,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))","logprobs":[]}
+
+event: response.output_text.annotation.added
+data: {"type":"response.output_text.annotation.added","sequence_number":292,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"annotation_index":3,"annotation":{"type":"url_citation","end_index":1896,"start_index":1765,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"}}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":293,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"\n\n**","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":294,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"5","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":295,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":".","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":296,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Baltic","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":297,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Ring","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":298,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"ed","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":299,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Seal","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":300,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Numbers","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":301,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Increase","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":302,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Five","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":303,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"fold","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":304,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Since","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":305,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" the","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":306,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":307,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"197","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":308,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"0","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":309,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"s","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":310,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"**","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":311,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"\n\nA","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":312,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" new","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":313,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" statistical","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":314,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" model","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":315,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" developed","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":316,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" by","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":317,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" experts","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":318,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" at","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":319,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" the","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":320,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" University","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":321,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" of","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":322,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Helsinki","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":323,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" suggests","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":324,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" that","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":325,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" the","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":326,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" Baltic","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":327,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ring","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":328,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"ed","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":329,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" seal","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":330,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" population","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":331,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" has","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":332,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" grown","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":333,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" from","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":334,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":335,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"5","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":336,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":",","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":337,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"000","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":338,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" individuals","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":339,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" in","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":340,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" the","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":341,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":342,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"197","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":343,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"0","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":344,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"s","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":345,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" to","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":346,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" approximately","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":347,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":348,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"25","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":349,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":",","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":350,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"000","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":351,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" today","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":352,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":",","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":353,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" marking","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":354,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" a","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":355,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" significant","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":356,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" recovery","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":357,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" from","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":358,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" the","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":359,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" brink","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":360,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" of","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":361,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" extinction","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":362,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":".","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":363,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":364,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))","logprobs":[]}
+
+event: response.output_text.annotation.added
+data: {"type":"response.output_text.annotation.added","sequence_number":365,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"annotation_index":4,"annotation":{"type":"url_citation","end_index":2359,"start_index":2228,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"}}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":366,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":"\n\nThese","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":367,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" stories","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":368,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" highlight","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":369,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" positive","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":370,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" developments","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":371,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" in","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":372,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" environmental","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":373,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" conservation","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":374,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" and","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":375,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" wildlife","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":376,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" protection","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":377,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" efforts","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":378,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" worldwide","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":379,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":".","logprobs":[]}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":380,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"delta":" ","logprobs":[]}
+
+event: response.output_text.done
+data: {"type":"response.output_text.done","sequence_number":381,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"text":"Here are some positive news stories from the past week:\n\n**1. Greece Establishes Two New Marine National Parks**\n\nGreece has announced the creation of two vast marine national parks in the Ionian and South Aegean Seas, covering 27,500 square kilometers—approximately 30% of its territorial waters. This strategic move aims to protect marine biodiversity and enhance conservation efforts in the Mediterranean. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\n**2. Record Number of Butterfly Sightings in the UK**\n\nAfter a record low in 2024, butterfly populations in the UK are rebounding. The Knepp estate in West Sussex reports record numbers of butterflies, including the elusive purple emperor, thanks to rewilding efforts and favorable weather conditions. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\n**3. Discovery of Viable Huemul Deer Population in Chilean Patagonia**\n\nA helicopter expedition in Chilean Patagonia has uncovered a viable population of the elusive huemul deer, a species with fewer than 1,500 individuals remaining. This finding offers hope for large-scale conservation and the species' survival. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\n**4. Saudi Arabia Launches Mission to Save the Critically Endangered Arabian Leopard**\n\nSaudi Arabia has initiated a mission to rescue the Arabian leopard, with fewer than 120 individuals remaining in the wild. The plan includes habitat restoration, rewilding efforts, and captive breeding to reintroduce the species into natural reserves. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\n**5. Baltic Ringed Seal Numbers Increase Fivefold Since the 1970s**\n\nA new statistical model developed by experts at the University of Helsinki suggests that the Baltic ringed seal population has grown from 5,000 individuals in the 1970s to approximately 25,000 today, marking a significant recovery from the brink of extinction. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\nThese stories highlight positive developments in environmental conservation and wildlife protection efforts worldwide. ","logprobs":[]}
+
+event: response.content_part.done
+data: {"type":"response.content_part.done","sequence_number":382,"item_id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","output_index":1,"content_index":0,"part":{"type":"output_text","annotations":[{"type":"url_citation","end_index":540,"start_index":409,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"},{"type":"url_citation","end_index":975,"start_index":844,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"},{"type":"url_citation","end_index":1423,"start_index":1292,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"},{"type":"url_citation","end_index":1896,"start_index":1765,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"},{"type":"url_citation","end_index":2359,"start_index":2228,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"}],"logprobs":[],"text":"Here are some positive news stories from the past week:\n\n**1. Greece Establishes Two New Marine National Parks**\n\nGreece has announced the creation of two vast marine national parks in the Ionian and South Aegean Seas, covering 27,500 square kilometers—approximately 30% of its territorial waters. This strategic move aims to protect marine biodiversity and enhance conservation efforts in the Mediterranean. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\n**2. Record Number of Butterfly Sightings in the UK**\n\nAfter a record low in 2024, butterfly populations in the UK are rebounding. The Knepp estate in West Sussex reports record numbers of butterflies, including the elusive purple emperor, thanks to rewilding efforts and favorable weather conditions. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\n**3. Discovery of Viable Huemul Deer Population in Chilean Patagonia**\n\nA helicopter expedition in Chilean Patagonia has uncovered a viable population of the elusive huemul deer, a species with fewer than 1,500 individuals remaining. This finding offers hope for large-scale conservation and the species' survival. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\n**4. Saudi Arabia Launches Mission to Save the Critically Endangered Arabian Leopard**\n\nSaudi Arabia has initiated a mission to rescue the Arabian leopard, with fewer than 120 individuals remaining in the wild. The plan includes habitat restoration, rewilding efforts, and captive breeding to reintroduce the species into natural reserves. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\n**5. Baltic Ringed Seal Numbers Increase Fivefold Since the 1970s**\n\nA new statistical model developed by experts at the University of Helsinki suggests that the Baltic ringed seal population has grown from 5,000 individuals in the 1970s to approximately 25,000 today, marking a significant recovery from the brink of extinction. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\nThese stories highlight positive developments in environmental conservation and wildlife protection efforts worldwide. "}}
+
+event: response.output_item.done
+data: {"type":"response.output_item.done","sequence_number":383,"output_index":1,"item":{"id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","type":"message","status":"completed","content":[{"type":"output_text","annotations":[{"type":"url_citation","end_index":540,"start_index":409,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"},{"type":"url_citation","end_index":975,"start_index":844,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"},{"type":"url_citation","end_index":1423,"start_index":1292,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"},{"type":"url_citation","end_index":1896,"start_index":1765,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"},{"type":"url_citation","end_index":2359,"start_index":2228,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"}],"logprobs":[],"text":"Here are some positive news stories from the past week:\n\n**1. Greece Establishes Two New Marine National Parks**\n\nGreece has announced the creation of two vast marine national parks in the Ionian and South Aegean Seas, covering 27,500 square kilometers—approximately 30% of its territorial waters. This strategic move aims to protect marine biodiversity and enhance conservation efforts in the Mediterranean. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\n**2. Record Number of Butterfly Sightings in the UK**\n\nAfter a record low in 2024, butterfly populations in the UK are rebounding. The Knepp estate in West Sussex reports record numbers of butterflies, including the elusive purple emperor, thanks to rewilding efforts and favorable weather conditions. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\n**3. Discovery of Viable Huemul Deer Population in Chilean Patagonia**\n\nA helicopter expedition in Chilean Patagonia has uncovered a viable population of the elusive huemul deer, a species with fewer than 1,500 individuals remaining. This finding offers hope for large-scale conservation and the species' survival. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\n**4. Saudi Arabia Launches Mission to Save the Critically Endangered Arabian Leopard**\n\nSaudi Arabia has initiated a mission to rescue the Arabian leopard, with fewer than 120 individuals remaining in the wild. The plan includes habitat restoration, rewilding efforts, and captive breeding to reintroduce the species into natural reserves. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\n**5. Baltic Ringed Seal Numbers Increase Fivefold Since the 1970s**\n\nA new statistical model developed by experts at the University of Helsinki suggests that the Baltic ringed seal population has grown from 5,000 individuals in the 1970s to approximately 25,000 today, marking a significant recovery from the brink of extinction. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\nThese stories highlight positive developments in environmental conservation and wildlife protection efforts worldwide. "}],"role":"assistant"}}
+
+event: response.completed
+data: {"type":"response.completed","sequence_number":384,"response":{"id":"resp_6887c094e938819d8f9adfcd675c428a0659f4a524c23cd5","object":"response","created_at":1753727124,"status":"completed","background":false,"error":null,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-4o-mini-2024-07-18","output":[{"id":"ws_6887c095ad1c819d8107860c1dd8bce40659f4a524c23cd5","type":"web_search_call","status":"completed","action":{"type":"search","query":"positive news stories October 11 2023"}},{"id":"msg_6887c097ddd0819dbab2cd8eb18b2ec50659f4a524c23cd5","type":"message","status":"completed","content":[{"type":"output_text","annotations":[{"type":"url_citation","end_index":540,"start_index":409,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"},{"type":"url_citation","end_index":975,"start_index":844,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"},{"type":"url_citation","end_index":1423,"start_index":1292,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"},{"type":"url_citation","end_index":1896,"start_index":1765,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"},{"type":"url_citation","end_index":2359,"start_index":2228,"title":"7 stories of optimism this week (14.07.25-21.07.25) - Conservation Optimism","url":"https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai"}],"logprobs":[],"text":"Here are some positive news stories from the past week:\n\n**1. Greece Establishes Two New Marine National Parks**\n\nGreece has announced the creation of two vast marine national parks in the Ionian and South Aegean Seas, covering 27,500 square kilometers—approximately 30% of its territorial waters. This strategic move aims to protect marine biodiversity and enhance conservation efforts in the Mediterranean. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\n**2. Record Number of Butterfly Sightings in the UK**\n\nAfter a record low in 2024, butterfly populations in the UK are rebounding. The Knepp estate in West Sussex reports record numbers of butterflies, including the elusive purple emperor, thanks to rewilding efforts and favorable weather conditions. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\n**3. Discovery of Viable Huemul Deer Population in Chilean Patagonia**\n\nA helicopter expedition in Chilean Patagonia has uncovered a viable population of the elusive huemul deer, a species with fewer than 1,500 individuals remaining. This finding offers hope for large-scale conservation and the species' survival. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\n**4. Saudi Arabia Launches Mission to Save the Critically Endangered Arabian Leopard**\n\nSaudi Arabia has initiated a mission to rescue the Arabian leopard, with fewer than 120 individuals remaining in the wild. The plan includes habitat restoration, rewilding efforts, and captive breeding to reintroduce the species into natural reserves. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\n**5. Baltic Ringed Seal Numbers Increase Fivefold Since the 1970s**\n\nA new statistical model developed by experts at the University of Helsinki suggests that the Baltic ringed seal population has grown from 5,000 individuals in the 1970s to approximately 25,000 today, marking a significant recovery from the brink of extinction. ([conservationoptimism.org](https://conservationoptimism.org/7-stories-of-optimism-this-week-14-07-25-21-07-25/?utm_source=openai))\n\nThese stories highlight positive developments in environmental conservation and wildlife protection efforts worldwide. "}],"role":"assistant"}],"parallel_tool_calls":true,"previous_response_id":null,"prompt_cache_key":null,"reasoning":{"effort":null,"summary":null},"safety_identifier":null,"service_tier":"default","store":true,"temperature":1.0,"text":{"format":{"type":"text"}},"tool_choice":"auto","tools":[{"type":"web_search_preview","search_context_size":"medium","user_location":{"type":"approximate","city":null,"country":"US","region":null,"timezone":null}}],"top_logprobs":0,"top_p":1.0,"truncation":"disabled","usage":{"input_tokens":310,"input_tokens_details":{"cached_tokens":0},"output_tokens":583,"output_tokens_details":{"reasoning_tokens":0},"total_tokens":893},"user":null,"metadata":{}}}
+

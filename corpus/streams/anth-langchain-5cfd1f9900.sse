@@ -1,0 +1,117 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-3-7-sonnet-20250219","id":"msg_01VVryzvCVXz4rAGZto2YACC","type":"message","role":"assistant","content":[],"stop_reason":null,"stop_sequence":null,"usage":{"input_tokens":92,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"output_tokens":48,"service_tier":"standard"}}  }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"redacted_thinking","data":"EtECCkYICRgCKkAqdgVIADHRDj8vb6F5palzC5n7rPNuzJm7kPVZgs/lS3dI0/CApMV/rncI4E5gRVccwEEbvBUivHwaPBON346mEgyk+ehSi+0q5fmoocIaDPKiyWX2t8iOHlAlaSIwnwhpNFtZIRRjofB+wBC+g8dtrwBZBA349Qsv4Fj+VXvUSiQGgxWUz0Cqo2ETkm2+KrgB2o9qQfr9+XWG8gzNfOGxP3ad++0coJw6dd3Y6+4R8USPbcoRNgtKwxk07K3hEjWKtvZO/hginMaRhuM5Ya8fTWM/UFELIkW+ak6Rk96AehkUIyBhAh/pQJEEz8Sf5U0I7hb5QtKy5/lofYU5e6zg6bdhunDGUsJ1FzNS9fZAtq1ao/Q5UyTsRPRZmfjY8/Uuchkfr+MxPoyaZy7GH/p1FTlwcp9b05bJdidFNTcgH40CNizfwOfYchgB"}      }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0       }
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"redacted_thinking","data":"EqcCCkYICRgCKkBi9u2Axp8m5dHyh3nBm4VtKzKWUXDoR6ICBar9x9tNf9cH2snAUI2mTP+cj9NFbudCeeq8WwrsZ6wjO/EPG9KlEgwVQui3mYnsmdZVlRIaDDYdRi63vxI+P0amaiIwFAKHZ/4NFNmdKRXXDmfsz23Q5GvjDKIp9t6nBmGceBzB1wgKvtI+2jXKUTSwDcw+Ko4BtWVfWlCh0Lxo9LCjxfUoFA5XWapmXJ3500vGJ/FJeX/i3F9E3SxaW+Wr30Q1yJ6zjjoeWdN1y64zQlmfMsZjv+9saw0VMvXi9DpfLIQJRpPMpKxVcIzk4/ZIR58+0+IKejXjFn9YYAZwQUZ8HHt9s+bU78KkY6TJ2SPFsz+1lPwE45XZB5bewDfdkUx9GRgB"}  }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1             }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_start
+data: {"type":"content_block_start","index":2,"content_block":{"type":"redacted_thinking","data":"EtMECkYICRgCKkCWS1crAdh3sdRAiH8+s5fBp9eaUCTXCScTpHcRqvUSWW3EstwjIU1Xjj0TjGEQnnwX2QEpgZauk8Q3l+TOc0rvEgyPmD5VeHWgBd8f6EQaDDAJziDXyBcTt7547CIwEQS9rizjxE3rkqcjlz4TmwSaOdxHf3BLf/+ssgefy1mCoLA62hsxmapyoxHdY1pZKroD801J32Pwtt423yu56ZIXYc6wZvKWT0vHZ33ebnLfxoHMhRI4nbVGweW67vFgb01aGCskIzsP7pceJqm44WTcvk9jzCBPM6+G/yw6tKJReBE73ks1fWIYgW2itkHZ9+gXxuF2aJPZBqfT2QO9tlbjSi9JZ/eFzB0qUG4iAx+7uJQl5qAGiIerr9UAjQlX9qk4lHTUKVdHQiOzQkjssyTRbZAAz0qmJub43NgOFeheFaj3freLmr/jTHzYO7pCUWi4lKV/+rQKWz9YZ8k6/v1MMMpXZBgizmLuE3gkWaT4YQdsfgnWisovYwdZSPwUNUHPunT2Vo/C9Y9UfNVrDM/Ozcw3CyG4tsxnLoGb9eLdlyCqzs+k+ViozSCgWptehJOdbCv6jnptYHriZpWUp4DWv0UwTVGblDqWTsC9L9drkAkCf0DCEqpyO6OWbNCse8ZXK5+50e0nfMQxlumXRVnAjQv2krXu8h6Oj/WRjexUghR2tkNwBjOn23EndwBjSQJaIkhMv+gNfuiCU4BENdSDar2n7RPURiM82t2D2Wj3ZJ1mxlVz9/0oBcU5oVDbR0QTHUwIroB//GXnIRgB"}      }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":2   }
+
+event: content_block_start
+data: {"type":"content_block_start","index":3,"content_block":{"type":"text","text":""}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":"I notice you've sent what appears to"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":" be some"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":" kind of comman"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":"d or"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":" trigger string,"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":" but I don't operate"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":" base"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":"d on such triggers. There"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":"'s no special mechanism"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":" to"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":" activate"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":" hidden"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":" modes"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":" or change how I function"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":" through"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":" code"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":" phrases"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":".\n\nIs"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":" there something specific you"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":"'d like help with today"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":"? I'm happy to"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":" assist with questions, provide"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":" information, or have"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":" a conversation about"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":" topics"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":3,"delta":{"type":"text_delta","text":" you're interested in."}     }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":3    }
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"end_turn","stop_sequence":null},"usage":{"input_tokens":92,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":255}}
+
+event: message_stop
+data: {"type":"message_stop"             }
+

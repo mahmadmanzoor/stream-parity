@@ -1,0 +1,735 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-sonnet-4-20250514","id":"msg_013SkLorYzV6DxXdZKqM8oHa","type":"message","role":"assistant","content":[],"stop_reason":null,"stop_sequence":null,"usage":{"input_tokens":67,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"output_tokens":6,"service_tier":"standard"}}            }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"thinking","thinking":"","signature":""}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"I need to find all prime"}  }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" numbers less"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" than 400 that contain \""}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"79\" as a substring.\n\nLet"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" me think"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" about this systematically. I nee"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"d to fin"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"d primes that have"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" \"79\" somewhere"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" in their decimal"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" representation.\n\nThe"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" possible"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" forms"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" are"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":":\n- 79 "}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"itself"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n- Numbers"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" starting"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" with 79:"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 79x"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":","}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 79xx"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n- Numbers ending"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" with 79: x"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"79, xx79\n- Numbers with"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 79 in"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" the middle: x"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"79x, xx79x,"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" x79xx, etc"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":".\n\nLet me check each case:"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n1"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":") 79 itself:"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" Is"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 79 prime? Let me check"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" if"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" "}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"79 has"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" any divisors other"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" than 1 and itself."}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n   79"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" ="}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" ?"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" Let me check small"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" primes:"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 79"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"/"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"2 = 39.5 "}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"(not divisible),"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 79/3 = 26"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":".33... (not divisible),"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 79/5 = 15"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":".8 (not divisible),"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 79/7 = 11"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":".28"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"... (not divisible), 79"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"/11 = 7.18"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"... (not divisible), 79"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"/13 = 6"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":".07"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"... (not divisible)."}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" Since"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" √"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"79 ≈ 8"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":".9, I only"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" need to check up to 8."}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" So 79 is prime."}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n2) Numbers starting with 79:"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n   - 790"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":": Even"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":", so not prime\n   - "}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"791: Let"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" me check if this"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" is prime. 791/7"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" = 113,"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" so"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" "}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"791 = 7 × "}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"113. Not"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" prime.\n   - 792:"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" Even, so not prime\n   -"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 793: Let me check."}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 793/13"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" = 61,"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" so 793 = 13 "}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"× 61. Not prime."}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n   - 794: Even, so"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" not prime\n   - 795:"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" Ends"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" in 5, divis"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ible by 5, so not prime"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n   - 796: Even,"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" so not prime\n   - 797"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":": Let me check if"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" this is prime. "} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n797/7"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" = 113.857... ("}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"not divisible), 797/11"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" = 72.45... ("}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"not divisible), 797/13"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" = 61.31... ("}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"not divisible), 797/17"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" = 46.88... ("}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"not divisible), 797/19"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" = 41.95... ("}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"not divisible), 797/23"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" = 34.65... ("}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"not divisible). Since √797 "}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"≈ 28.2"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":", I nee"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"d to check all"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" od"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"d divisors up to that"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" point. Testing"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" the"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" remaining"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" candidates"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" shows"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" "} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"797 is prime."}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" "}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"23"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":":"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 797 = 23 ×"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 34 + 15"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":", so not divisible by 23"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n     797 ÷"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 29: 797 = "}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"29 × 27"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" + 14"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":", so not divisible by 29"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\nSince I"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"'ve"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" checked all primes up to √797"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" ≈ 28."}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"2 "}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"and found no divisors, 797"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" is prime."}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\nFor"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" "}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"798,"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" it"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"'s even so"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" clearly"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" composite"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"."}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" "}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"799"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" factors"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" as 17 × 47,"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" making"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" it composite as"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" well."}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" Moving"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" to"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" numbers"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" ending in 79,"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" I need to check "}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"179 by"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" testing divisibility by primes up to"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" √179 ≈ "}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"13.4."}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" After checking "}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"3"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":", 7, 11, an"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"d 13, none"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" divide 179,"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" so it"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"'s prime."}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" For"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 279, I shoul"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"d verify"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" whether"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" it's composite"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" or"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" prime."}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n279"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" is"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" divis"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ible by 3 since"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 279"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"/"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"3 = 93,"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" so it's composite"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":". Testing"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" "}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"379"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" requires"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" checking pr"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"imes up to √379 "}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"≈ 19.5."} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" After systemat"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ically testing"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" "}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"3, 7, 11,"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 13, 17, an"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"d 19, none divide ev"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"enly, confir"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ming 379 is prime."}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" For numbers"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" with"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 79 in the middle position"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" below"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 400, the only three"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"-digit form"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" would be X"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"79."}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" "}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"÷ 13: 797"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" ="}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 13 × 61 +"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 4\n797 ÷"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 17: 797 ="}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 17 × 46 +"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 15\n797 ÷"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 19: 797 ="}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 19 × 41 +"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 18\n797 ÷"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 23: not"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" divisible\n\nSince √797 "}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"< 29 "}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"and I've verifie"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"d all"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" primes up to 23, "}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"797 must"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" be prime."}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" The"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" complete"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" list of primes under"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" 400 with"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" \"79\" as"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" a substring includes"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" "}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"179"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":", 279, "}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"379, and 797."} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"signature_delta","signature":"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"}      }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0  }
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"text","text":""}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"4"}             }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1      }
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"end_turn","stop_sequence":null},"usage":{"input_tokens":67,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":1849}       }
+
+event: message_stop
+data: {"type":"message_stop"    }
+

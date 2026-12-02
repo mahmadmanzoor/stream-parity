@@ -1,0 +1,681 @@
+[
+ {
+  "id": "LL-1",
+  "title": "Gemini streams: a ': keep-alive' SSE comment line before each event makes LiteLLM drop every event and return an empty answer without raising.",
+  "relation": "comment",
+  "apis": [
+   "gem"
+  ],
+  "class": "sdk",
+  "kind": "lost-in-stream",
+  "recordings": [
+   "gem-ai-11267af0b0",
+   "gem-ai-436557b859",
+   "gem-ai-5908b22e42",
+   "gem-ai-c976d88d20",
+   "gem-ai-cfa90c75ee",
+   "gem-mirascope-01a2527dd3",
+   "gem-mirascope-070c9ad684",
+   "gem-mirascope-0b78ad5132",
+   "gem-mirascope-160ad87e9a",
+   "gem-mirascope-171ec4f217",
+   "gem-mirascope-1d9aa4212f",
+   "gem-mirascope-1e1b893837",
+   "gem-mirascope-2143b9bb17",
+   "gem-mirascope-2651659632",
+   "gem-mirascope-2fed87cce2",
+   "gem-mirascope-30dfc00b31",
+   "gem-mirascope-35c2d761a5",
+   "gem-mirascope-43cb95a832",
+   "gem-mirascope-4adec09c2f",
+   "gem-mirascope-4f406489ed",
+   "gem-mirascope-5376dc7d9b",
+   "gem-mirascope-569674f470",
+   "gem-mirascope-57f81faafc",
+   "gem-mirascope-5c47d572b9",
+   "gem-mirascope-5dcba37377",
+   "gem-mirascope-682f0db96b",
+   "gem-mirascope-6cd7ab8d60",
+   "gem-mirascope-6d1e3620c9",
+   "gem-mirascope-74596c1fa0",
+   "gem-mirascope-756681cb7b",
+   "gem-mirascope-787f72e8bf",
+   "gem-mirascope-79cc192c6a",
+   "gem-mirascope-800762e90b",
+   "gem-mirascope-81354b74b7",
+   "gem-mirascope-877e1e9cf9",
+   "gem-mirascope-8e6749e2d9",
+   "gem-mirascope-8ffe733d6d",
+   "gem-mirascope-a242039520",
+   "gem-mirascope-a84f26c2bc",
+   "gem-mirascope-a8a64a827c",
+   "gem-mirascope-adbe7d862d",
+   "gem-mirascope-b2fe5af137",
+   "gem-mirascope-b4023a4e60",
+   "gem-mirascope-bc6ca6f2a9",
+   "gem-mirascope-be96b64337",
+   "gem-mirascope-c0974780f9",
+   "gem-mirascope-c5eb959bd2",
+   "gem-mirascope-c8267f198f",
+   "gem-mirascope-cbab36888e",
+   "gem-mirascope-cdbb28799b",
+   "gem-mirascope-d4d060a469",
+   "gem-mirascope-d564231465",
+   "gem-mirascope-d6371a7d43",
+   "gem-mirascope-d76902db99",
+   "gem-mirascope-d9c5361493",
+   "gem-mirascope-f1dd151bd6",
+   "gem-mirascope-f4ed0f08f8",
+   "gem-mirascope-f528d17c74",
+   "gem-mirascope-f9f856e06e",
+   "gem-mirascope-fa8b7a7a50",
+   "gem-pydantic-05d0fcdaa0",
+   "gem-pydantic-1009c1eeb9",
+   "gem-pydantic-17de5684af",
+   "gem-pydantic-226b4d7340",
+   "gem-pydantic-3bae910190",
+   "gem-pydantic-3f70400368",
+   "gem-pydantic-41c000b42a",
+   "gem-pydantic-517a2a82ac",
+   "gem-pydantic-528c4013cf",
+   "gem-pydantic-5ca17a0d72",
+   "gem-pydantic-63d0464aea",
+   "gem-pydantic-6a5e5372b0",
+   "gem-pydantic-771cba1222",
+   "gem-pydantic-90ec4ef0bf",
+   "gem-pydantic-9fd5b37fda",
+   "gem-pydantic-a80b32bae7",
+   "gem-pydantic-af53eec772",
+   "gem-pydantic-af823159d5",
+   "gem-pydantic-b7cd69e887",
+   "gem-pydantic-e14778638e",
+   "gem-pydantic-e714e387d6",
+   "gem-pydantic-eae83095f8",
+   "gem-pydantic-ff6bf3e969"
+  ],
+  "n": 83,
+  "fields": [
+   "text",
+   "usage",
+   "finish",
+   "tool_calls",
+   "tool_ids",
+   "reasoning",
+   "citations"
+  ],
+  "non_streamed": "(baseline stream) full text / tool calls / provider usage, e.g. gem-mirascope-79cc192c6a text '3', usage 30/2815/2845",
+  "streamed": "(comment variant) text '', no tool calls, finish 'stop', usage input 9 / output 0 (estimated locally by stream_chunk_builder from the 'replay' prompt; no provider usage survives)",
+  "trigger": "Valid SSE comment line before every event: ': keep-alive\\n' followed by 'data: {\"candidates\":[...]}'. SSE parsers must ignore lines starting with ':'.",
+  "mechanism": "1) The Gemini stream is split into lines by iter_sse_lines, which yields the comment line ': keep-alive' as a line. 2) ModelResponseIterator._common_chunk_parsing_logic calls CustomStreamWrapper.strip_sse_data_from_chunk, which only strips a 'data:' prefix and returns ': keep-alive' unchanged. 3) handle_valid_json_chunk fails json.loads on it and permanently switches the iterator to chunk_type='accumulated_json', appending ': keep-alive' to the JSON fragment buffer. 4) Every later 'data:' payload is appended behind that garbage; JSONFragmentAccumulator.pop_next_value uses raw_decode from the buffer start, which fails forever, so no chunk is ever parsed (also not at end of stream). 5) The stream ends with no content chunks; stream_chunk_builder then estimates usage locally (prompt via token_counter, completion 0). No error is raised.",
+  "evidence": [
+   {
+    "file": "litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py",
+    "lines": "4565-4575",
+    "quote": "json_chunk: Final = json.loads(chunk)\nexcept json.JSONDecodeError:\n    self.chunk_type = \"accumulated_json\"\n    return self.handle_accumulated_json_chunk(chunk=chunk)"
+   },
+   {
+    "file": "litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py",
+    "lines": "4582-4584",
+    "quote": "message: Final = (litellm.CustomStreamWrapper.strip_sse_data_from_chunk(chunk) or \"\").replace(\"\\n\\n\", \"\")\nself._json_buffer.append(message)"
+   },
+   {
+    "file": "litellm/litellm_core_utils/streaming_handler.py",
+    "lines": "3056-3067",
+    "quote": "if chunk.startswith(\"data: \"): ...\nelif chunk.startswith(\"data:\"): ...\nreturn chunk"
+   },
+   {
+    "file": "litellm/litellm_core_utils/json_fragment_accumulator.py",
+    "lines": "74-76",
+    "quote": "raw_value: Final = decoder.raw_decode(self._buffer, start)\nexcept json.JSONDecodeError:\n    return False, None"
+   }
+  ],
+  "repro": {
+   "command": "/tmp/triage_litellm/gem_comment.py (feeds split_sse_lines(text) of one Gemini event, with and without a leading ': keep-alive' line, to ModelResponseIterator); also .venv/bin/python -W ignore harness/run_litellm.py corpus /tmp/triage_litellm/rerun --only gem-mirascope-79cc192c6a --modes stream --variants event,comment",
+   "observed": "baseline chunks=[('Hello', 1)] chunk_type=valid_json; comment chunks=[] chunk_type=accumulated_json buffer=': keep-alive{\"candidates\":...'. Harness: event text '3' usage 30/2815/2845; comment text '' finish 'stop' usage 9/0/9, no error."
+  },
+  "upstream_issues": [],
+  "confidence": "high",
+  "notes": "Affects every Gemini recording (83/83). gh searches 'keep-alive gemini stream', 'gemini comment line stream', 'gemini streaming accumulated_json', 'SSE comment gemini': none found. The accumulate mode was added for issue #16562 (partial JSON); comment lines were not considered. Only Gemini routes are affected in this run (other APIs have 0 comment differences)."
+ },
+ {
+  "id": "LL-2",
+  "title": "OpenAI Chat recordings without usage: non-streamed result reports 0/0/0 tokens while the streamed result reports token counts LiteLLM estimated locally.",
+  "relation": "mode",
+  "apis": [
+   "oai-chat"
+  ],
+  "class": "sdk",
+  "kind": "different-value",
+  "recordings": [
+   "oai-chat-openllmetry-01be178c64",
+   "oai-chat-openllmetry-04916d6940",
+   "oai-chat-openllmetry-05968a45ad",
+   "oai-chat-openllmetry-0734133a07",
+   "oai-chat-openllmetry-12b24a2250",
+   "oai-chat-openllmetry-159e039f19",
+   "oai-chat-openllmetry-198d02820e",
+   "oai-chat-openllmetry-1aeab39a63",
+   "oai-chat-openllmetry-2cf550995c",
+   "oai-chat-openllmetry-3f42e4a73c",
+   "oai-chat-openllmetry-4e1fc4a544",
+   "oai-chat-openllmetry-5dcabbe6e4",
+   "oai-chat-openllmetry-5e871d809f",
+   "oai-chat-openllmetry-6132658b5d",
+   "oai-chat-openllmetry-695d324b3c",
+   "oai-chat-openllmetry-6b61fdc1f9",
+   "oai-chat-openllmetry-6c0a42b999",
+   "oai-chat-openllmetry-6cc83f0851",
+   "oai-chat-openllmetry-76d1058fde",
+   "oai-chat-openllmetry-78c51c6ac6",
+   "oai-chat-openllmetry-8149549905",
+   "oai-chat-openllmetry-81b747ac0a",
+   "oai-chat-openllmetry-84494a1f34",
+   "oai-chat-openllmetry-8534350bc6",
+   "oai-chat-openllmetry-8573cb14f1",
+   "oai-chat-openllmetry-87418e04fe",
+   "oai-chat-openllmetry-8890f9adb8",
+   "oai-chat-openllmetry-8c9a860bc7",
+   "oai-chat-openllmetry-a585671553",
+   "oai-chat-openllmetry-a9458bb1e8",
+   "oai-chat-openllmetry-bd81a59ef2",
+   "oai-chat-openllmetry-c65a4d698c",
+   "oai-chat-openllmetry-cf8b1a37b2",
+   "oai-chat-openllmetry-ddaa4ca0e4",
+   "oai-chat-openllmetry-e95661f7ad",
+   "oai-chat-openllmetry-ea9b56d860",
+   "oai-chat-openllmetry-ec970e4aed",
+   "oai-chat-openllmetry-fe97f00849",
+   "oai-chat-otel-05419ae65e",
+   "oai-chat-otel-68fee6257f"
+  ],
+  "n": 40,
+  "fields": [
+   "usage"
+  ],
+  "non_streamed": "usage prompt 0 / completion 0 / total 0 (placeholder Usage(), reasoning_tokens null)",
+  "streamed": "usage prompt 9 / completion N / total 9+N (tiktoken estimate of the harness prompt 'replay' and of the output text), reasoning_tokens 0 or null",
+  "trigger": "The provider sent NO usage on either path: body has \"usage\": null, and the stream (recorded without stream_options.include_usage) has no usage chunk. e.g. oai-chat-otel-05419ae65e body {..., \"usage\": null}",
+  "mechanism": "Non-streamed: completion() pre-sets model_response.usage = litellm.Usage() (all zeros); convert_to_model_response_object only replaces it when the body carries usage, so the zeros stay. Streamed: stream_chunk_builder -> ChunkProcessor.calculate_usage finds no usage in any chunk and falls back to token_counter on the request messages (prompt) and on the assembled text (completion), sets total = prompt + completion. So one path reports zeros and the other a local estimate; neither value came from the provider.",
+  "evidence": [
+   {
+    "file": "litellm/main.py",
+    "lines": "5939-5940",
+    "quote": "model_response: Final = ModelResponse()\nsetattr(model_response, \"usage\", litellm.Usage())"
+   },
+   {
+    "file": "litellm/litellm_core_utils/llm_response_utils/convert_dict_to_response.py",
+    "lines": "924-926",
+    "quote": "if \"usage\" in response_object and response_object[\"usage\"] is not None:\n    usage_object: Final = litellm.Usage(**response_object[\"usage\"])\n    setattr(model_response_object, \"usage\", usage_object)"
+   },
+   {
+    "file": "litellm/litellm_core_utils/streaming_chunk_builder_utils.py",
+    "lines": "1206-1226",
+    "quote": "prompt_tokens if prompt_tokens is not None\nelse (count_prompt_tokens() if count_prompt_tokens else token_counter(model=model, messages=messages))\n...token_counter(model=model, text=completion_output, count_response_tokens=True)\nreturned_usage.total_tokens = returned_usage.prompt_tokens + returned_usage.completion_tokens"
+   }
+  ],
+  "repro": {
+   "command": ".venv/bin/python -W ignore harness/run_litellm.py corpus /tmp/triage_litellm/rerun --only oai-chat-otel-05419ae65e --modes json,stream --variants event; plus /tmp/triage_litellm/usage_trace.py (traces the usage assignment)",
+   "observed": "json usage 0/0/0 (set at main.py:5940, never replaced); stream usage prompt 9 / completion 5 / total 14 for text 'This is a test.'"
+  },
+  "upstream_issues": [],
+  "confidence": "high",
+  "notes": "The provider sent no usage at all (all 40 bodies have usage null and no stream has a usage chunk; these are all the oai-chat recordings without usage). The streamed numbers are LiteLLM's local estimate (prompt counted on the harness prompt 'replay', not the original prompt). Arguably intended on each side individually, but the two modes disagree and the non-streamed zeros are indistinguishable from a real zero. gh search 'stream_chunk_builder usage no usage stream', 'stream_chunk_builder prompt_tokens token_counter': none found; further searches hit the GitHub rate limit."
+ },
+ {
+  "id": "LL-3",
+  "title": "Responses bridge: url_citation annotations are kept in the non-streamed result but dropped from the streamed result.",
+  "relation": "mode",
+  "apis": [
+   "oai-resp"
+  ],
+  "class": "sdk",
+  "kind": "lost-in-stream",
+  "recordings": [
+   "oai-resp-ai-7be360d492",
+   "oai-resp-langchain-ad09158768",
+   "oai-resp-mirascope-337d2702ad",
+   "oai-resp-mirascope-602aeb0670",
+   "oai-resp-pydantic-555a83374e",
+   "oai-resp-pydantic-828e032768",
+   "oai-resp-pydantic-a6fbe2d47e"
+  ],
+  "n": 7,
+  "fields": [
+   "citations"
+  ],
+  "non_streamed": "message.annotations holds the url_citation entries (1 to 12 per recording)",
+  "streamed": "message.annotations empty (0 citations); text otherwise identical",
+  "trigger": "Stream carries 'response.output_text.annotation.added' events (and annotations in output_item.done / response.completed), e.g. {\"type\":\"response.output_text.annotation.added\",\"annotation\":{\"type\":\"url_citation\",...}}; the body has the same url_citation annotations in output[].content[].annotations.",
+  "mechanism": "Non-streamed: _convert_response_output_to_choices reads content.annotations of each ResponseOutputMessage and passes them (as dicts) into Message(annotations=...). Streamed: OpenAiResponsesToChatCompletionStreamIterator handles only response.created, output_item.added/done for function/custom tool calls, text deltas, reasoning summary deltas and response.completed; 'response.output_text.annotation.added' falls into the unhandled branch that emits an empty chunk, the message output_item.done emits only content '', and the response.completed chunk does not carry annotations. Nothing ever sets annotations on a delta, so stream_chunk_builder has none to assemble.",
+  "evidence": [
+   {
+    "file": "litellm/completion_extras/litellm_responses_transformation/transformation.py",
+    "lines": "1503-1512",
+    "quote": "raw_annotations = getattr(content, \"annotations\", None)\nannotations = LiteLLMResponsesTransformationHandler._convert_annotations_to_chat_format(raw_annotations)\nmsg = Message(..., annotations=annotations, ...)"
+   },
+   {
+    "file": "litellm/completion_extras/litellm_responses_transformation/transformation.py",
+    "lines": "2421-2431",
+    "quote": "elif output_item.get(\"type\") == \"message\":\n    # Message completion should NOT emit finish_reason\n    return ModelResponseStream(choices=[StreamingChoices(index=0, delta=Delta(content=\"\"), finish_reason=None)])"
+   },
+   {
+    "file": "litellm/completion_extras/litellm_responses_transformation/transformation.py",
+    "lines": "2521-2534",
+    "quote": "else:\n    pass\n# For any unhandled event types, create a minimal valid chunk or skip\nverbose_logger.debug(\"Chat provider: Unhandled event type '%s', creating empty chunk\", event_type)"
+   }
+  ],
+  "repro": {
+   "command": ".venv/bin/python -W ignore harness/run_litellm.py corpus /tmp/triage_litellm/rerun --only oai-resp-pydantic-828e032768 --modes json,stream --variants event",
+   "observed": "json citations 1; stream citations 0; same text 'Alberta's tallest mountain ... Mount Columbia ...'"
+  },
+  "upstream_issues": [],
+  "confidence": "high",
+  "notes": "No oai-resp stream in the run yields citations > 0. The 6 file_citation / container_file_citation recordings would also lose annotations in the stream but are counted in LL finding for the non-streamed raise. gh search 'url_citation annotations streaming responses', 'annotations stream responses api': none found; 'web search citations streaming responses' hit the rate limit (not checked)."
+ },
+ {
+  "id": "LL-4",
+  "title": "Gemini text-only answers without thoughtsTokenCount: non-streamed usage has reasoning_tokens null, streamed usage has reasoning_tokens 0.",
+  "relation": "mode",
+  "apis": [
+   "gem"
+  ],
+  "class": "sdk",
+  "kind": "different-value",
+  "recordings": [
+   "gem-mirascope-4f406489ed",
+   "gem-mirascope-cdbb28799b",
+   "gem-mirascope-d9c5361493",
+   "gem-pydantic-41c000b42a",
+   "gem-pydantic-528c4013cf",
+   "gem-pydantic-af53eec772",
+   "gem-pydantic-af823159d5"
+  ],
+  "n": 7,
+  "fields": [
+   "usage"
+  ],
+  "non_streamed": "completion_tokens_details.reasoning_tokens absent (null)",
+  "streamed": "completion_tokens_details.reasoning_tokens 0; all other counts equal",
+  "trigger": "usageMetadata without thoughtsTokenCount and a stream whose deltas carry only text, e.g. {\"promptTokenCount\":79,\"candidatesTokenCount\":12,\"totalTokenCount\":91}",
+  "mechanism": "Non-streamed: VertexGeminiConfig usage mapping sets reasoning_tokens only when 'thoughtsTokenCount' is present, so it stays None. Streamed: stream_chunk_builder takes the simple-text fast path (every delta is plain text) and calls calculate_usage with reasoning_tokens=0; calculate_usage then fills completion_tokens_details.reasoning_tokens=0 when it is None. Recordings whose deltas carry more than text (e.g. thoughtSignature) take the other path (reasoning_tokens from count_reasoning_tokens = None) and do not differ.",
+  "evidence": [
+   {
+    "file": "litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py",
+    "lines": "2694-2699",
+    "quote": "if \"thoughtsTokenCount\" in usage_metadata:\n    reasoning_tokens = usage_metadata[\"thoughtsTokenCount\"]"
+   },
+   {
+    "file": "litellm/litellm_core_utils/streaming_chunk_builder_utils.py",
+    "lines": "1880-1886",
+    "quote": "usage = processor.calculate_usage(\n    chunks=chunks, model=usage_model, completion_output=completion_output,\n    messages=messages, reasoning_tokens=0,"
+   },
+   {
+    "file": "litellm/litellm_core_utils/streaming_chunk_builder_utils.py",
+    "lines": "1246-1257",
+    "quote": "if reasoning_tokens is not None:\n    ...\n    and returned_usage.completion_tokens_details.reasoning_tokens is None\n    returned_usage.completion_tokens_details.reasoning_tokens = capped_reasoning_tokens"
+   }
+  ],
+  "repro": {
+   "command": ".venv/bin/python -W ignore harness/run_litellm.py corpus /tmp/triage_litellm/rerun --only gem-pydantic-41c000b42a --modes json,stream --variants event",
+   "observed": "json completion_tokens_details {'text_tokens': 12}; stream {'reasoning_tokens': 0, 'text_tokens': 12, ...}; prompt/completion/total 79/12/91 on both"
+  },
+  "upstream_issues": [],
+  "confidence": "high",
+  "notes": "Semantic impact is small (null = not reported vs 0); the provider did not report a thought count. gh search not run for this exact symptom (rate limit); 'redacted_thinking reasoning_tokens' found nothing."
+ },
+ {
+  "id": "LL-5",
+  "title": "Responses bridge: a file_citation or container_file_citation annotation makes the non-streamed call raise, while the streamed call returns the answer.",
+  "relation": "mode",
+  "apis": [
+   "oai-resp"
+  ],
+  "class": "sdk",
+  "kind": "raises-in-json",
+  "recordings": [
+   "oai-resp-ai-3e32d3350a",
+   "oai-resp-ai-4422622111",
+   "oai-resp-ai-d4ce8c92e0",
+   "oai-resp-langchain-2d9c722158",
+   "oai-resp-pydantic-cb3468bff8",
+   "oai-resp-pydantic-e635a31325"
+  ],
+  "n": 6,
+  "fields": [
+   "error",
+   "text",
+   "reasoning",
+   "tool_calls",
+   "tool_ids",
+   "server_tools",
+   "citations",
+   "finish",
+   "usage"
+  ],
+  "non_streamed": "raises litellm.APIConnectionError: 'validation error for Message annotations.0.type Input should be 'url_citation' [input_value='file_citation']'",
+  "streamed": "normal result (text, usage, finish 'stop'); annotations dropped (see the annotation-lost finding)",
+  "trigger": "Output message with a non-URL annotation, e.g. {\"type\":\"output_text\",\"annotations\":[{\"type\":\"file_citation\",\"file_id\":\"file-...\",\"filename\":\"...\",\"index\":...}]} (file_search) or {\"type\":\"container_file_citation\",...} (code_interpreter).",
+  "mechanism": "_convert_annotations_to_chat_format model_dumps every annotation regardless of type (its docstring claims the formats are compatible) and passes them to litellm Message(annotations=...). Message.annotations is typed list[ChatCompletionAnnotation], whose 'type' is Literal['url_citation'], so pydantic validation fails; the ValueError is wrapped as APIConnectionError. The streamed path never touches annotations, so it does not raise.",
+  "evidence": [
+   {
+    "file": "litellm/completion_extras/litellm_responses_transformation/transformation.py",
+    "lines": "2146-2171",
+    "quote": "Annotations are already in compatible format between both APIs,\nso we just need to convert Pydantic models to dicts.\n...annotation_dict = annotation.model_dump()\nresult.append(annotation_dict)"
+   },
+   {
+    "file": "litellm/types/llms/openai.py",
+    "lines": "802-803",
+    "quote": "class ChatCompletionAnnotation(TypedDict, total=False):\n    type: Literal[\"url_citation\"]"
+   },
+   {
+    "file": "litellm/types/utils.py",
+    "lines": "1554",
+    "quote": "annotations: list[ChatCompletionAnnotation] | None = None"
+   }
+  ],
+  "repro": {
+   "command": ".venv/bin/python -W ignore harness/run_litellm.py corpus /tmp/triage_litellm/rerun --only oai-resp-pydantic-cb3468bff8 --modes json,stream --variants event",
+   "observed": "json: APIConnectionError (Message annotations.0.type Input should be 'url_citation', input_value='file_citation'); stream: text 'The capital of France is Paris.', finish 'stop', usage 1177/37/1214"
+  },
+  "upstream_issues": [
+   {
+    "number": 15098,
+    "title": "[Bug]: OpenRouter PDF file annotation in response fails Pydantic validation",
+    "state": "closed"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Recordings: 4 with file_citation (file_search), 2 with container_file_citation (code_interpreter). #15098 is the same Literal['url_citation'] validation failure on another route (OpenRouter), closed; the Responses-bridge path still fails in 1.111.1."
+ },
+ {
+  "id": "LL-6",
+  "title": "Responses bridge: output with only mcp_list_tools / mcp_approval_request or local_shell_call items raises 'Unknown items in responses API response' when non-streamed, but streams to an empty answer.",
+  "relation": "mode",
+  "apis": [
+   "oai-resp"
+  ],
+  "class": "sdk",
+  "kind": "raises-in-json",
+  "recordings": [
+   "oai-resp-ai-125a3c454d",
+   "oai-resp-ai-67819052ba",
+   "oai-resp-ai-ac00cc50d4",
+   "oai-resp-langchain-da79829649"
+  ],
+  "n": 4,
+  "fields": [
+   "error",
+   "text",
+   "reasoning",
+   "tool_calls",
+   "tool_ids",
+   "server_tools",
+   "citations",
+   "finish",
+   "usage"
+  ],
+  "non_streamed": "raises litellm.APIConnectionError: 'OpenAIException - Unknown items in responses API response: [McpListTools(...), ..., McpApprovalRequest(...)]' (or [ResponseReasoningItem, LocalShellCall])",
+  "streamed": "text '', no tool calls, finish 'stop', provider usage; the approval request / shell call is silently absent",
+  "trigger": "response.output = [mcp_list_tools, reasoning, mcp_approval_request] (3 recordings) or [reasoning, local_shell_call] (1 recording): no message, function_call, apply_patch_call or custom_tool_call item.",
+  "mechanism": "Non-streamed: _convert_response_output_to_choices has branches for reasoning, message, function_call, apply_patch_call and raw dict/BaseModel items of type function_call/custom_tool_call (others go to _handle_raw_dict_response_item); typed McpListTools, McpApprovalRequest and LocalShellCall hit 'else: pass', so choices is empty and transform_response raises ValueError('Unknown items ...') for a completed response. Streamed: the stream iterator ignores those item types (output_item.added/done only handle function_call/custom_tool_call/message) and response.completed yields finish 'stop', so the stream returns an empty successful result.",
+  "evidence": [
+   {
+    "file": "litellm/completion_extras/litellm_responses_transformation/transformation.py",
+    "lines": "1576-1577",
+    "quote": "else:\n    pass  # don't fail request if item in list is not supported"
+   },
+   {
+    "file": "litellm/completion_extras/litellm_responses_transformation/transformation.py",
+    "lines": "1744-1745",
+    "quote": "if len(choices) == 0 and not response_is_incomplete:\n    raise ValueError(f\"Unknown items in responses API response: {output_items}\")"
+   },
+   {
+    "file": "litellm/completion_extras/litellm_responses_transformation/transformation.py",
+    "lines": "2318-2320",
+    "quote": "elif event_type == \"response.output_item.added\":\n    output_item = parsed_chunk.get(\"item\", {})\n    if output_item.get(\"type\") in (\"function_call\", \"custom_tool_call\"):"
+   }
+  ],
+  "repro": {
+   "command": ".venv/bin/python -W ignore harness/run_litellm.py corpus /tmp/triage_litellm/rerun --only oai-resp-ai-ac00cc50d4 --modes json,stream --variants event",
+   "observed": "json: APIConnectionError 'Unknown items in responses API response: [ResponseReasoningItem(...), LocalShellCall(...)]'; stream: text '', tool_calls [], finish 'stop', usage 407/151/558"
+  },
+  "upstream_issues": [
+   {
+    "number": 37039,
+    "title": "[Bug]: chatgpt/* non-streaming chat completions fail with \"Unknown items in responses API response: []\" (streaming works)",
+    "state": "closed"
+   },
+   {
+    "number": 25429,
+    "title": "[Bug]: chatgpt/gpt-5.4 returns empty final Responses output, and completion() bridge fails with \"Unknown items in responses API response: []\"",
+    "state": "closed"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Related upstream issues are about an EMPTY output[] on the chatgpt/ provider, not about unsupported item types; none found for mcp_list_tools / mcp_approval_request / local_shell_call ('mcp_list_tools completion': none; 'local_shell_call': only #36546, unrelated bedrock_mantle input items). Which behaviour is 'right' is debatable: both paths lose the approval request / shell call; only the non-streamed path says so."
+ },
+ {
+  "id": "LL-7",
+  "title": "Responses bridge: an apply_patch_call output item becomes a tool call when non-streamed but is dropped when streamed (finish 'stop' instead of 'tool_calls').",
+  "relation": "mode",
+  "apis": [
+   "oai-resp"
+  ],
+  "class": "sdk",
+  "kind": "lost-in-stream",
+  "recordings": [
+   "oai-resp-ai-59c000c5f5",
+   "oai-resp-ai-75925b6695",
+   "oai-resp-langchain-5ee5468f5e"
+  ],
+  "n": 3,
+  "fields": [
+   "tool_calls",
+   "tool_ids",
+   "finish"
+  ],
+  "non_streamed": "tool_calls [['apply_patch', {operation...}]], finish 'tool_calls'",
+  "streamed": "tool_calls [], finish 'stop'",
+  "trigger": "output item {\"type\":\"apply_patch_call\",\"call_id\":...,\"operation\":{\"type\":\"create_file\"|\"update_file\"|\"delete_file\",...}}; stream has response.output_item.added/done for it (+ response.apply_patch_call_operation_diff.delta events).",
+  "mechanism": "Non-streamed: _convert_response_output_to_choices has an explicit ResponseApplyPatchToolCall branch that converts the item with convert_apply_patch_tool_call_to_chat_completion_tool_call. Streamed: output_item.added / output_item.done only convert items of type function_call or custom_tool_call; apply_patch_call_operation_diff.* events are unhandled (empty chunk); response.completed computes finish from function_call/custom_tool_call only, so finish is 'stop'.",
+  "evidence": [
+   {
+    "file": "litellm/completion_extras/litellm_responses_transformation/transformation.py",
+    "lines": "1545-1554",
+    "quote": "elif ResponseApplyPatchToolCall is not None and isinstance(item, ResponseApplyPatchToolCall):\n    ...convert_apply_patch_tool_call_to_chat_completion_tool_call(tool_call_item=item, index=tool_call_index)"
+   },
+   {
+    "file": "litellm/completion_extras/litellm_responses_transformation/transformation.py",
+    "lines": "2318-2320",
+    "quote": "if output_item.get(\"type\") in (\"function_call\", \"custom_tool_call\"):"
+   },
+   {
+    "file": "litellm/completion_extras/litellm_responses_transformation/transformation.py",
+    "lines": "2465-2475",
+    "quote": "has_function_calls: Final = any(\n    item.get(\"type\") in (\"function_call\", \"custom_tool_call\") ...\n... else (\"tool_calls\" if has_function_calls else \"stop\")"
+   }
+  ],
+  "repro": {
+   "command": ".venv/bin/python -W ignore harness/run_litellm.py corpus /tmp/triage_litellm/rerun --only oai-resp-ai-59c000c5f5 --modes json,stream --variants event",
+   "observed": "json tool_calls [['apply_patch', {'path': 'obsolete.txt', 'type': 'delete_file'}]] finish 'tool_calls'; stream tool_calls [] finish 'stop'"
+  },
+  "upstream_issues": [],
+  "confidence": "high",
+  "notes": "An application loop that executes tool calls would stop after the streamed call. gh search 'apply_patch streaming responses bridge': none found; broader 'apply_patch' search hit the rate limit."
+ },
+ {
+  "id": "LL-8",
+  "title": "Anthropic responses whose thinking is only redacted_thinking: non-streamed reasoning_tokens is null, streamed reasoning_tokens is 0.",
+  "relation": "mode",
+  "apis": [
+   "anth"
+  ],
+  "class": "sdk",
+  "kind": "different-value",
+  "recordings": [
+   "anth-langchain-5cfd1f9900",
+   "anth-pydantic-9cea1fd58a"
+  ],
+  "n": 2,
+  "fields": [
+   "usage"
+  ],
+  "non_streamed": "completion_tokens_details {reasoning_tokens: null, text_tokens: null} (deliberately unknown)",
+  "streamed": "completion_tokens_details {reasoning_tokens: 0, text_tokens: <all output tokens>}",
+  "trigger": "content = [redacted_thinking, ..., text] with thinking enabled and no thinking-token count in usage, e.g. {\"type\":\"redacted_thinking\",\"data\":\"...\"}",
+  "mechanism": "AnthropicConfig._build_completion_token_details returns reasoning_tokens=None when the response has a thinking/redacted_thinking block but no reported count and no visible reasoning text (it inspects completion_response['content']). The non-streamed transform passes completion_response; the streaming handler's _handle_usage calls calculate_usage without completion_response, so _response_has_thinking_block(None) is False and the method falls through to reasoning_tokens=0, text_tokens=completion_tokens.",
+  "evidence": [
+   {
+    "file": "litellm/llms/anthropic/chat/transformation.py",
+    "lines": "3017-3019",
+    "quote": "if self._response_has_thinking_block(completion_response):\n    return CompletionTokensDetailsWrapper(reasoning_tokens=None, text_tokens=None)\nreturn CompletionTokensDetailsWrapper(reasoning_tokens=0, text_tokens=completion_tokens)"
+   },
+   {
+    "file": "litellm/llms/anthropic/chat/handler.py",
+    "lines": "806-814",
+    "quote": "usage: Final = AnthropicConfig().calculate_usage(\n    usage_object=self._cumulative_usage,\n    reasoning_content=reasoning_content,\n    speed=self.speed,\n)"
+   },
+   {
+    "file": "litellm/llms/anthropic/chat/transformation.py",
+    "lines": "3405-3408",
+    "quote": "usage: Final = self.calculate_usage(\n    usage_object=completion_response[\"usage\"],\n    reasoning_content=reasoning_content,\n    completion_response=completion_response,"
+   }
+  ],
+  "repro": {
+   "command": ".venv/bin/python -c \"...AnthropicConfig().calculate_usage(usage_object={'input_tokens':92,'output_tokens':189,...}, reasoning_content=None, completion_response={'content':[{'type':'redacted_thinking'},...]}) vs without completion_response\"; and .venv/bin/python -W ignore harness/run_litellm.py corpus /tmp/triage_litellm/rerun --only anth-pydantic-9cea1fd58a --modes json,stream --variants event",
+   "observed": "with completion_response: reasoning_tokens=None text_tokens=None; without: reasoning_tokens=0 text_tokens=189"
+  },
+  "upstream_issues": [],
+  "confidence": "high",
+  "notes": "The streamed 0 is wrong in substance: thinking happened (redacted) and is part of output_tokens. gh search 'redacted_thinking reasoning_tokens': none found."
+ },
+ {
+  "id": "LL-9",
+  "title": "Anthropic programmatic tool calls: a tool_use block whose input arrives complete in content_block_start (no input_json_delta) streams with empty arguments.",
+  "relation": "mode",
+  "apis": [
+   "anth"
+  ],
+  "class": "sdk",
+  "kind": "lost-in-stream",
+  "recordings": [
+   "anth-langchain-794052999e"
+  ],
+  "n": 1,
+  "fields": [
+   "tool_calls"
+  ],
+  "non_streamed": "tool_calls [['get_weather', {'location': 'Boston'}]]",
+  "streamed": "tool_calls [['get_weather', {}]] (arguments '')",
+  "trigger": "content_block_start {\"type\":\"tool_use\",\"name\":\"get_weather\",\"input\":{\"location\":\"Boston\"},\"caller\":{\"type\":\"code_execution_20250825\",...}} followed directly by content_block_stop, no input_json_delta.",
+  "mechanism": "In the stream handler's content_block_start branch, a tool_use block always becomes a tool-call chunk with arguments=\"\" (the comment assumes arguments arrive in later input_json_delta events). For a tool called from code execution (allowed_callers), Anthropic sends the full input in content_block_start and no deltas, so nothing is ever appended and the assembled arguments stay empty. The non-streamed path reads tool_use.input from the body.",
+  "evidence": [
+   {
+    "file": "litellm/llms/anthropic/chat/handler.py",
+    "lines": "1055-1066",
+    "quote": "# Use empty string for arguments in content_block_start - actual arguments\n# come in subsequent content_block_delta chunks and get accumulated.\n...function=ChatCompletionToolCallFunctionChunk(name=_stream_tool_name, arguments=\"\"),"
+   }
+  ],
+  "repro": {
+   "command": ".venv/bin/python -W ignore harness/run_litellm.py corpus /tmp/triage_litellm/rerun --only anth-langchain-794052999e --modes json,stream --variants event",
+   "observed": "json tool_calls [['get_weather', {'location': 'Boston'}]]; stream tool_calls [['get_weather', {}]]"
+  },
+  "upstream_issues": [],
+  "confidence": "high",
+  "notes": "Single recording (langchain test_programmatic_tool_use_streaming cassette). gh search 'programmatic tool calling streaming input empty', 'allowed_callers tool_use input stream': none found."
+ },
+ {
+  "id": "LL-10",
+  "title": "Gemini responses with toolUsePromptTokenCount: non-streamed total_tokens is the provider's totalTokenCount, streamed total_tokens is recomputed as prompt + completion and drops the tool-use prompt tokens.",
+  "relation": "mode",
+  "apis": [
+   "gem"
+  ],
+  "class": "sdk",
+  "kind": "different-value",
+  "recordings": [
+   "gem-mirascope-800762e90b"
+  ],
+  "n": 1,
+  "fields": [
+   "usage"
+  ],
+  "non_streamed": "total_tokens 764 (= provider totalTokenCount)",
+  "streamed": "total_tokens 511 (= prompt 32 + completion 479)",
+  "trigger": "usageMetadata {\"promptTokenCount\":32,\"candidatesTokenCount\":49,\"totalTokenCount\":764,\"toolUsePromptTokenCount\":253,\"thoughtsTokenCount\":430} with Google Search grounding.",
+  "mechanism": "Non-streamed: the Gemini usage mapping keeps total_tokens = totalTokenCount, but excludes toolUsePromptTokenCount from prompt_tokens when the response has search grounding (billable_tool_use_prompt_tokens = 0). Streamed: stream_chunk_builder's calculate_usage takes prompt and completion from the chunks and always sets total_tokens = prompt_tokens + completion_tokens, discarding the provider total.",
+  "evidence": [
+   {
+    "file": "litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py",
+    "lines": "2703-2707",
+    "quote": "billable_tool_use_prompt_tokens: Final = (\n    0\n    if VertexGeminiConfig._response_has_search_grounding(completion_response)\n    else (tool_use_prompt_tokens or 0)"
+   },
+   {
+    "file": "litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py",
+    "lines": "2745",
+    "quote": "total_tokens=usage_metadata.get(\"totalTokenCount\", 0) + cache_creation_tokens,"
+   },
+   {
+    "file": "litellm/litellm_core_utils/streaming_chunk_builder_utils.py",
+    "lines": "1226",
+    "quote": "returned_usage.total_tokens = returned_usage.prompt_tokens + returned_usage.completion_tokens"
+   }
+  ],
+  "repro": {
+   "command": ".venv/bin/python -W ignore harness/run_litellm.py corpus /tmp/triage_litellm/rerun --only gem-mirascope-800762e90b --modes json,stream --variants event",
+   "observed": "json usage 32/479/764; stream usage 32/479/511; same text"
+  },
+  "upstream_issues": [],
+  "confidence": "high",
+  "notes": "Neither path is internally consistent with the provider breakdown (non-streamed prompt+completion != total). gh search 'gemini total_tokens tool use prompt': none found; 'toolUsePromptTokenCount' hit the rate limit."
+ },
+ {
+  "id": "LL-11",
+  "title": "An OpenAI Chat Completions refusal is kept in message.refusal when non-streamed and is lost entirely when streamed.",
+  "relation": "mode",
+  "apis": [
+   "oai-chat"
+  ],
+  "class": "sdk",
+  "kind": "lost-in-stream",
+  "recordings": [
+   "oai-chat-ai-7932491ea7",
+   "oai-chat-ai-b0b4601dbd",
+   "oai-chat-mirascope-5f7fc3dffa",
+   "oai-chat-mirascope-d936e1ad5c"
+  ],
+  "n": 4,
+  "fields": [
+   "refusal"
+  ],
+  "non_streamed": "choices[0].message.refusal holds the refusal text; content is null",
+  "streamed": "the rebuilt message has no refusal and empty content; the stream yields no chunk that carries the refusal",
+  "trigger": "chunks whose delta carries only refusal text, e.g. {\"delta\":{\"refusal\":\"I'm\"}}",
+  "mechanism": "CustomStreamWrapper decides whether a chunk is worth emitting with is_chunk_non_empty (called from return_processed_chunk_logic). That function looks at content, tool_calls, function_call, reasoning_content, provider_specific_fields, annotations, role, reasoning_items and thinking_blocks, but not at refusal. A chunk whose delta carries only refusal text is therefore not emitted, so stream_chunk_builder, which does join refusal fragments, never sees them. Passing the original response_format does not change this (repro/litellm_refusal_with_schema.py).",
+  "evidence": [
+   {
+    "file": "litellm/litellm_core_utils/streaming_handler.py",
+    "lines": "1156-1204",
+    "quote": "def is_chunk_non_empty(...)  # no check for delta.refusal; the word 'refusal' does not occur in this file"
+   },
+   {
+    "file": "litellm/litellm_core_utils/streaming_chunk_builder_utils.py",
+    "lines": "1731-1733",
+    "quote": "combined_refusal: Final = \"\".join(_chunk_refusal(chunk) ...\nif combined_refusal:\n    yield \"refusal\", combined_refusal"
+   }
+  ],
+  "repro": {
+   "command": ".venv/bin/python -W ignore repro/litellm_refusal.py",
+   "observed": "wire: deltas that carry refusal text: 11 | litellm stream: chunks 3, chunks whose delta has refusal text: 0 | rebuilt: refusal = '<no attribute>', content = '' | non-stream: refusal = \"I'm very sorry, but I can't assist with that.\""
+  },
+  "upstream_issues": [
+   {
+    "number": 45423,
+    "title": "fix(streaming): keep delta.refusal chunks instead of dropping them",
+    "state": "open (pull request)"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Found after refusal was added to the core view. Evidence corrected after verification."
+ }
+]

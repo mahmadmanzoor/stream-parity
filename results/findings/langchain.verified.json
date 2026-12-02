@@ -1,0 +1,165 @@
+[
+ {
+  "id": "LC-1",
+  "verdict": "confirmed",
+  "class": "upstream",
+  "kind": "raises-in-stream",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "all-recordings-share-trigger",
+   "direct-call",
+   "upstream-search"
+  ],
+  "corrections": "Minor: the 'fields' list should also include 'media' (all 83 differ on media in the core view); 'tool_ids' differs in 63 of 83, not all. Evidence line 663 is a comment; the startswith check is at line 665.",
+  "paper_sentence": "With LangChain's Gemini integration, streaming failed on all 83 Gemini recordings when each SSE event was preceded by a ': keep-alive' comment line, or when 'data:' had no following space; both forms are valid SSE. The cause is in google-genai 3.6.1, whose stream reader only accepts lines that start with exactly 'data: ' and passes any other line to json.loads, which raises UnknownApiResponseError.",
+  "when_it_matters": "Only when something between the user and Google (a proxy, gateway or mock server) rewrites the SSE stream with comments or without the space; Google's own endpoint is not known to do this (unknown).",
+  "upstream_issues": [],
+  "notes": "Re-derived: google/genai/_api_client.py 665-674 (sync) and 711/749 (async) only strip 'data: '; _RawJsonLineBuffer.add_line (415-433) returns a brace-balanced line at once, so ': keep-alive' and 'data:{...}' are each yielded as a chunk; _load_json_from_response (771-778) raises. Baseline 'event' stream parses on all 83 (raw results and rerun of gem-mirascope-79cc192c6a). gh search of googleapis/python-genai for 'SSE comment' and 'keep-alive stream' found nothing."
+ },
+ {
+  "id": "LC-2",
+  "verdict": "confirmed-with-corrections",
+  "class": "sdk",
+  "kind": "different-value",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "all-recordings-share-trigger",
+   "oracle",
+   "upstream-search"
+  ],
+  "corrections": "Say plainly that the cache-write total is the same in both modes and only the key that holds it differs: invoke puts it in ephemeral_5m_input_tokens/ephemeral_1h_input_tokens and sets cache_creation to 0 on purpose ('avoid double counting'); stream puts it in cache_creation. 'core cache_write = 0' is how the core view reads that dict (it reads only cache_creation), not a lost count. The trigger snippet (8021) is an example from one recording; the smallest recording has 8180. All 28 come from pydantic-ai cassettes of Claude 5-era models.",
+  "paper_sentence": "In 28 Anthropic recordings that wrote to the prompt cache, LangChain's invoke reported the cache writes under the per-TTL keys (ephemeral_5m/1h_input_tokens) with cache_creation set to 0, while streaming reported the same number under cache_creation and no per-TTL keys. Streaming drops the TTL breakdown because it ignores message_start usage, and message_delta carries no nested cache_creation object.",
+  "when_it_matters": "Anyone streaming Anthropic requests that write to the prompt cache and reading input_token_details by key; every anth recording in the corpus, including the newest models, has message_delta without the nested cache_creation object, so today's API still produces the trigger.",
+  "upstream_issues": [],
+  "notes": "Oracle check: the body's nested usage.cache_creation is copied from message_start by the accumulator, but the real non-streaming Messages response has the same field (anthropic 2.16.0 types/usage.py:13 'cache_creation: Optional[CacheCreation]', which MessageDeltaUsage lacks), and in all 28 the nested sum equals cache_creation_input_tokens, so the body is faithful; confidence high but not checked against a live non-streamed call. Predicate (message_start ephemeral sum > 0 and no nested object in message_delta) holds for 33 recordings: these 28 plus 5 flagged stale_usage_breakdown or explained elsewhere (2 are LC-4 crashes). Searched langchain-ai/langchain for 'ephemeral_5m_input_tokens stream', 'message_start usage stream anthropic': nothing."
+ },
+ {
+  "id": "LC-3",
+  "verdict": "confirmed-with-corrections",
+  "class": "sdk",
+  "kind": "lost-in-stream",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "all-recordings-share-trigger",
+   "provider-currency",
+   "upstream-search"
+  ],
+  "corrections": "Drop 'and some proxies' (no evidence). State that all 18 are traceloop/openllmetry cassettes of claude-3-haiku-20240307, claude-3-5-sonnet-20240620, claude-3-5-haiku-20241022 and claude-3-7-sonnet-20250219. One (anth-openllmetry-ac31db248b, the smallest) has the message id 'msg_01BetaStreamTest1234567', so that cassette was at least partly hand-edited; its usage shape matches the others. In 4 of the 18, message_start also carried 1165-1167 cache tokens, which the streamed result loses too.",
+  "paper_sentence": "In 18 Anthropic recordings from Claude 3.x-era cassettes, message_start carried input_tokens (and cache counts) but message_delta carried only output_tokens; LangChain's streamed usage then reported input_tokens 0 and total = output, while invoke reported the real input count. The stream path skips message_start usage and trusts message_delta to repeat all counts.",
+  "when_it_matters": "Users replaying or proxying older Anthropic traffic; in this corpus every recording from Claude 4 or later (and newer recordings of 3.5 Haiku and 3.7 Sonnet) repeats input_tokens in message_delta, so today's API does not appear to produce the trigger (the only modern exception is a hand-written vercel/ai fallback fixture, anth-ai-d92670e556).",
+  "upstream_issues": [],
+  "notes": "Wire checked for all 18: message_start input_tokens > 0 (4 to 514), message_delta usage is only {output_tokens}. Corpus survey: 19 anth recordings lack input_tokens in message_delta (18 openllmetry + anth-ai-d92670e556, which fails in both modes with LangChain's own ValueError about thinking budget for claude-opus-5-5). The exact date Anthropic began repeating input counts in message_delta is unknown. Searched 'anthropic stream input_tokens 0', 'message_start usage stream anthropic': nothing."
+ },
+ {
+  "id": "LC-4",
+  "verdict": "confirmed-with-corrections",
+  "class": "harness",
+  "kind": "raises-in-stream",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "all-recordings-share-trigger",
+   "option-test",
+   "upstream-search"
+  ],
+  "corrections": "Reclassify from sdk to harness. The crash needs a request sent through the non-beta client whose response still carries context_management. In LangChain, requesting context management without betas fails before sending (anthropic TypeError: Messages.create() got an unexpected keyword argument 'context_management'); with betas (e.g. betas=['compact-2026-01-12']) the beta client parses a typed object and the same stream succeeds. 14 of 17 recordings asked for context management (10 recorded in the request body, plus the 4 anth-ai vercel/ai fixtures, whose names are compaction, clear-tool-uses, clear-thinking and combined-context-editing), so the note 'anth-ai-* requested no context_management at all' is wrong: their requests were not recorded. The harness drops context_management and betas, which is what routes these through the non-beta client. The other 3 (pydantic-ai, web_search only) were sent by pydantic-ai through client.beta.messages; whether the non-beta endpoint would send context_management is unknown. Also add 'media' to fields.",
+  "paper_sentence": "LangChain's Anthropic stream raised AttributeError on 17 recordings whose message_delta carried context_management, but only because our harness sent the request without the beta flag that LangChain needs to request context management at all; with betas set, the same streams parse. The code calls .model_dump() on a field that is a plain dict when the non-beta client is used, so it would crash if the non-beta endpoint ever returned that field.",
+  "when_it_matters": "A typical user does not hit this: asking for context management in LangChain requires betas, which selects the beta client; it would only matter if the API sent context_management on a request without the beta header, which the corpus cannot show (unknown).",
+  "upstream_issues": [
+   {
+    "number": 41983,
+    "title": "langchain-anthropic: streaming crashes when message_delta carries context_management",
+    "state": "closed (not planned, closed 15 s after opening, 2026-11-20, by a third party)"
+   }
+  ],
+  "notes": "Code confirmed: chat_models.py 2379-2381 routes on 'betas' in payload (None values are filtered at 2361); 2707-2710 calls context_management.model_dump(). Repro /tmp/verify_langchain/lc4.py on anth-langchain-8043cec3c1: plain -> AttributeError; betas only -> OK; context_management + betas -> OK {'applied_edits': []}; context_management without betas -> TypeError before the request. The 2 controls (memory_20250818 adds a beta) do not raise. Robustness fix is still worthwhile (getattr may return a dict)."
+ },
+ {
+  "id": "LC-5",
+  "verdict": "confirmed-with-corrections",
+  "class": "sdk",
+  "kind": "lost-in-json",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "all-recordings-share-trigger",
+   "oracle",
+   "upstream-search"
+  ],
+  "corrections": "Drop 'In the stream the newline usually arrives in a chunk of its own or at the end of a chunk': the streaming path never strips, wherever the newline falls. Note that the asymmetry is deliberate in code (the strip is guarded by 'if not streaming' and the comment calls the newline 'erroneous'), though no user-facing documentation says invoke and stream differ; a reader could call it design. Only newline characters are removed (gem-pydantic-e714e387d6 keeps a trailing space).",
+  "paper_sentence": "In 4 Gemini recordings whose text ends with a newline (3 counted here, 1 under LC-6), LangChain's invoke returned the text without the trailing newline(s) while streaming kept them, because langchain-google-genai strips trailing '\\n' from each text part only on the non-streaming path.",
+  "when_it_matters": "Any Gemini response whose text part ends in a newline, which current Gemini models still produce (recordings include gemini-2.0-flash-exp, gemini-2.5-flash and gemini-2.5-flash-image); harmless for most uses, visible to code that compares or concatenates output.",
+  "upstream_issues": [],
+  "notes": "Oracle: merge_gemini (harness/derive.py 246-294) joins adjacent text parts, so the body text is the streamed text concatenated; a real non-streaming reply plausibly ends in the same newline (LangChain strips it precisely because the API sends it), but this was not checked against a live call. Predicate exact: the 4 bodies with a non-thought text part ending in '\\n' are the 4 with a text difference. Searched langchain-ai/langchain-google 'trailing newline rstrip': nothing."
+ },
+ {
+  "id": "LC-6",
+  "verdict": "confirmed-with-corrections",
+  "class": "sdk",
+  "kind": "different-value",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "all-recordings-share-trigger",
+   "oracle",
+   "upstream-search"
+  ],
+  "corrections": "'cumulative count' is literally true only for gem-pydantic-41c000b42a; in gem-pydantic-5ca17a0d72 (gemini-3-flash-preview with server-side google_search) the counts reset between server passes and are not cumulative, so say 'a lower count than an earlier chunk'. For 41c000b42a only total_tokens differs (169 vs 91); input and output agree. For 5ca17a0d72 the body's usage (last chunk, no candidatesTokenCount) may not be what the non-streaming API reports, so the 'right' value is unknown; only the mechanism is certain there.",
+  "paper_sentence": "In 2 Gemini recordings where a later chunk reported lower token counts than an earlier one, LangChain's streamed usage kept the earlier, larger number (total 169 instead of 91; output 93 instead of 78), because it adds per-chunk differences floored at zero and corrects only input_tokens.",
+  "when_it_matters": "Streaming Gemini calls whose usageMetadata decreases across chunks, seen here with gemini-2.0-flash and with gemini-3-flash-preview plus server-side search; whether current models still do this is unknown.",
+  "upstream_issues": [],
+  "notes": "Code confirmed: chat_models.py 2237-2248 (subtract_usage then input-only fix, with the comment that Gemini 2.0 returns a lower final prompt count, taken as ground truth) and langchain_core messages/ai.py 798/850 (max(left - right, 0)). Wire: 41c000b42a chunk1 {prompt 169, total 169}, final {prompt 79, candidates 12, total 91}; 5ca17a0d72 chunks report {cand 15, thoughts 78, total 102}, then {9}, {thoughts 35 ...}, final {prompt 87, thoughts 78, total 165}. Searched langchain-ai/langchain-google 'total_tokens stream usage': nothing."
+ },
+ {
+  "id": "LC-7",
+  "verdict": "confirmed",
+  "class": "sdk",
+  "kind": "different-value",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "oracle",
+   "upstream-search"
+  ],
+  "corrections": "None of substance. 'ignores the incomplete status' is fair: the status is reported in metadata but does not affect tool-call parsing in either mode.",
+  "paper_sentence": "In 1 OpenAI Responses recording where max_output_tokens cut off a function call's arguments, LangChain's invoke reported an invalid tool call, while streaming reported a valid tool call whose arguments were completed by the partial-JSON parser, including an invented empty object for the cut-off list element.",
+  "when_it_matters": "Any streamed tool call truncated by the output token limit, on any provider whose LangChain integration emits tool_call_chunks (the parse is in langchain_core); the API still truncates this way today.",
+  "upstream_issues": [],
+  "notes": "Body and stream carry the identical truncated argument string (response.function_call_arguments.done and body output), status incomplete, reason max_output_tokens, so the oracle is faithful. langchain_openai base.py 5360-5365 uses json.loads; langchain_core ai.py 555-560 uses parse_partial_json; the later chunk_position == 'last' branch (573+) applies only to output_version v1 and does not re-validate. Searched 'parse_partial_json truncated': nothing."
+ },
+ {
+  "id": "LC-8",
+  "verdict": "confirmed-with-corrections",
+  "class": "harness",
+  "kind": "lost-in-stream",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "all-recordings-share-trigger",
+   "option-test",
+   "upstream-search"
+  ],
+  "corrections": "Reclassify from sdk to harness. The original requests used structured outputs (response_format json_schema is recorded for both mirascope recordings; the two vercel/ai fixtures are named openai-refusal*, requests not recorded), and the harness drops response_format. With response_format set, ChatOpenAI streams through beta.chat.completions.stream and adds the final completion's refusal: the refusal is kept in both modes, and with_structured_output(method='json_schema') raises OpenAIRefusalError in both invoke and stream. The plain streaming converter does ignore refusal deltas, so the loss is real only when a refusal is streamed without response_format, which OpenAI documents mainly for structured outputs (unknown how often). The upstream search was not done; there is an open issue (#39747).",
+  "paper_sentence": "In 4 OpenAI Chat Completions recordings with a refusal, LangChain's plain stream dropped the refusal that invoke kept in additional_kwargs, but this happened only because our harness did not send the original response_format; with response_format (or with_structured_output) set, the streamed result keeps the refusal.",
+  "when_it_matters": "Only users who stream a Chat Completions request without response_format and still get a refusal field back; with structured output, the usual source of refusals, LangChain 1.8.5 keeps it.",
+  "upstream_issues": [
+   {
+    "number": 39747,
+    "title": "Streamed refusals are dropped, so structured output raises a generic `ValueError` instead of `OpenAIRefusalError`",
+    "state": "open"
+   }
+  ],
+  "notes": "Code confirmed: base.py 257-258 (non-streaming copies refusal) and 562-615 (_convert_delta_to_message_chunk has no refusal branch); 1938-1995 show the response_format branch using beta.chat.completions.stream and get_final_completion, and 2231-2232 copy message.refusal. Repro /tmp/verify_langchain/lc8.py and lc8b.py on oai-chat-mirascope-5f7fc3dffa and oai-chat-ai-b0b4601dbd: plain stream refusal None; bound response_format stream refusal kept; with_structured_output raises OpenAIRefusalError in both modes. #39747 reports dropped streamed refusals for structured output; I could not reproduce that with method='json_schema' on 1.8.5, so it may describe another path or an older version. #25510 (2024) was closed as stale."
+ }
+]

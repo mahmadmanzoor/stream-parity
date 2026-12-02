@@ -1,0 +1,1 @@
+{"max_tokens": 64000, "model": "claude-haiku-4-5", "stream": true, "tools": [{"name": "web_search", "type": "web_search_20250305", "max_uses": null, "allowed_domains": null, "blocked_domains": null, "user_location": null}]}

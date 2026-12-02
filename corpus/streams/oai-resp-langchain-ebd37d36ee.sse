@@ -1,0 +1,69 @@
+event: response.created
+data: {"type":"response.created","response":{"id":"resp_029d9e2b7350eaff0069ad6b7d556c8191ae5651cfed963a80","object":"response","created_at":1772972925,"status":"in_progress","background":false,"completed_at":null,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-5.2-2025-12-11","output":[],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":"medium","summary":"detailed"},"safety_identifier":null,"service_tier":"auto","store":true,"temperature":1.0,"text":{"format":{"type":"text"},"verbosity":"medium"},"tool_choice":"auto","tools":[{"type":"function","description":"Get the weather for a location.","name":"get_weather","parameters":{"properties":{"location":{"type":"string"}},"required":["location"],"type":"object","additionalProperties":false},"strict":true}],"top_logprobs":0,"top_p":0.98,"truncation":"disabled","usage":null,"user":null,"metadata":{}},"sequence_number":0}
+
+event: response.in_progress
+data: {"type":"response.in_progress","response":{"id":"resp_029d9e2b7350eaff0069ad6b7d556c8191ae5651cfed963a80","object":"response","created_at":1772972925,"status":"in_progress","background":false,"completed_at":null,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-5.2-2025-12-11","output":[],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":"medium","summary":"detailed"},"safety_identifier":null,"service_tier":"auto","store":true,"temperature":1.0,"text":{"format":{"type":"text"},"verbosity":"medium"},"tool_choice":"auto","tools":[{"type":"function","description":"Get the weather for a location.","name":"get_weather","parameters":{"properties":{"location":{"type":"string"}},"required":["location"],"type":"object","additionalProperties":false},"strict":true}],"top_logprobs":0,"top_p":0.98,"truncation":"disabled","usage":null,"user":null,"metadata":{}},"sequence_number":1}
+
+event: response.output_item.added
+data: {"type":"response.output_item.added","item":{"id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","type":"message","status":"in_progress","content":[],"role":"assistant"},"output_index":0,"sequence_number":2}
+
+event: response.content_part.added
+data: {"type":"response.content_part.added","content_index":0,"item_id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","output_index":0,"part":{"type":"output_text","annotations":[],"logprobs":[],"text":""},"sequence_number":3}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"It","item_id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","logprobs":[],"obfuscation":"L2cE60oAyhSj6E","output_index":0,"sequence_number":4}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"’s","item_id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","logprobs":[],"obfuscation":"tXfCTJLHKsUKm3","output_index":0,"sequence_number":5}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" currently","item_id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","logprobs":[],"obfuscation":"T5CalE","output_index":0,"sequence_number":6}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" **","item_id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","logprobs":[],"obfuscation":"agtRoQP2IzazN","output_index":0,"sequence_number":7}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"sun","item_id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","logprobs":[],"obfuscation":"PBU3y9hBYemLr","output_index":0,"sequence_number":8}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"ny","item_id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","logprobs":[],"obfuscation":"5cm98QXfAD4Bfw","output_index":0,"sequence_number":9}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"**","item_id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","logprobs":[],"obfuscation":"fLPSmMmgkfelf3","output_index":0,"sequence_number":10}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" in","item_id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","logprobs":[],"obfuscation":"P12SLqqeamQI1","output_index":0,"sequence_number":11}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" **","item_id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","logprobs":[],"obfuscation":"HsOGR6YS9xhAk","output_index":0,"sequence_number":12}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"San","item_id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","logprobs":[],"obfuscation":"N19AaTRrStzur","output_index":0,"sequence_number":13}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" Francisco","item_id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","logprobs":[],"obfuscation":"wBNVfA","output_index":0,"sequence_number":14}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":",","item_id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","logprobs":[],"obfuscation":"1jLm4j31o3zFTxa","output_index":0,"sequence_number":15}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":" CA","item_id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","logprobs":[],"obfuscation":"Qr7prgxQmEbSB","output_index":0,"sequence_number":16}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":"**","item_id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","logprobs":[],"obfuscation":"EdfAvtfuOMQ5ou","output_index":0,"sequence_number":17}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","content_index":0,"delta":".","item_id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","logprobs":[],"obfuscation":"aFlQ0SX39Hx584c","output_index":0,"sequence_number":18}
+
+event: response.output_text.done
+data: {"type":"response.output_text.done","content_index":0,"item_id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","logprobs":[],"output_index":0,"sequence_number":19,"text":"It’s currently **sunny** in **San Francisco, CA**."}
+
+event: response.content_part.done
+data: {"type":"response.content_part.done","content_index":0,"item_id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","output_index":0,"part":{"type":"output_text","annotations":[],"logprobs":[],"text":"It’s currently **sunny** in **San Francisco, CA**."},"sequence_number":20}
+
+event: response.output_item.done
+data: {"type":"response.output_item.done","item":{"id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","type":"message","status":"completed","content":[{"type":"output_text","annotations":[],"logprobs":[],"text":"It’s currently **sunny** in **San Francisco, CA**."}],"role":"assistant"},"output_index":0,"sequence_number":21}
+
+event: response.completed
+data: {"type":"response.completed","response":{"id":"resp_029d9e2b7350eaff0069ad6b7d556c8191ae5651cfed963a80","object":"response","created_at":1772972925,"status":"completed","background":false,"completed_at":1772972926,"error":null,"frequency_penalty":0.0,"incomplete_details":null,"instructions":null,"max_output_tokens":null,"max_tool_calls":null,"model":"gpt-5.2-2025-12-11","output":[{"id":"msg_029d9e2b7350eaff0069ad6b7dc8908191addcf04f80237c32","type":"message","status":"completed","content":[{"type":"output_text","annotations":[],"logprobs":[],"text":"It’s currently **sunny** in **San Francisco, CA**."}],"role":"assistant"}],"parallel_tool_calls":true,"presence_penalty":0.0,"previous_response_id":null,"prompt_cache_key":null,"prompt_cache_retention":null,"reasoning":{"effort":"medium","summary":"detailed"},"safety_identifier":null,"service_tier":"default","store":true,"temperature":1.0,"text":{"format":{"type":"text"},"verbosity":"medium"},"tool_choice":"auto","tools":[{"type":"function","description":"Get the weather for a location.","name":"get_weather","parameters":{"properties":{"location":{"type":"string"}},"required":["location"],"type":"object","additionalProperties":false},"strict":true}],"top_logprobs":0,"top_p":0.98,"truncation":"disabled","usage":{"input_tokens":100,"input_tokens_details":{"cached_tokens":0},"output_tokens":19,"output_tokens_details":{"reasoning_tokens":0},"total_tokens":119},"user":null,"metadata":{}},"sequence_number":22}
+

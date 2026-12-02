@@ -1,0 +1,180 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-sonnet-5-5","id":"msg_011CgRBPBU1g3zpLW2D9qtGk","type":"message","role":"assistant","content":[],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":5993,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"output_tokens":16,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null}      }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"server_tool_use","id":"srvtoolu_01PWm8WM4K3rytTP31T92bF6","name":"code_execution","input":{}}           }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":""}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"{\"code\": \"r ="}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":" await web_search({\\\"query\\\":"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":" \\\"Pydantic AI"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":" documentation\\\"})\\nfor x"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":" in r[:5]:"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"\\n    print(x."}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"get(\\\""}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"title\\\"), x.get(\\\"url"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"\\\"))"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"\\n"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"input_json_delta","partial_json":"\"}"}    }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0}
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"server_tool_use","id":"srvtoolu_013uZBHE2cKeUAqCKxiM66yT","name":"web_search","input":{"query":"Pydantic AI documentation"},"caller":{"type":"code_execution_20260120","tool_id":"srvtoolu_01PWm8WM4K3rytTP31T92bF6"}}}
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1          }
+
+event: content_block_start
+data: {"type":"content_block_start","index":2,"content_block":{"type":"web_search_tool_result","tool_use_id":"srvtoolu_013uZBHE2cKeUAqCKxiM66yT","content":[{"type":"web_search_result","title":"Pydantic AI","url":"https://pydantic.dev/docs/ai/overview/","encrypted_content":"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","page_age":"202 days ago"},{"type":"web_search_result","title":"pydantic-ai/AGENTS.md at main · pydantic/pydantic-ai · GitHub","url":"https://github.com/pydantic/pydantic-ai/blob/main/AGENTS.md","encrypted_content":"EtYFCioIFRgCIiRmMDIyNDhmOC1jZWJhLTRlNmMtYmU3MC0yMGZkNzI5ZWM4YTESDCdQUOB5WiYsQ6z8ChoMDYgv+3eqHI3Ly4rMIjAQJC8/s+rOtSLU5s0WZZ+vziOe19qq4jn2C3G8/HjIbhKOzUU47Fp9wFJDoPUsa64q2QRb1lC0XiRnWFJ46VFo2An1x/OFyUufZDTz7s3W/XfvTFGri9J49yXw0csxnyjI+LorJTNPme14tZm9w4GswXQzL2pRI4DYaMbaAAn2ca9z8IvYrBw7vhlpfwoqh1MeFAwmKk0SQk3TSsM4fbFi4QoxdiE4YnRMugSaU1p4c1ayHgZoYkjSq6BV09/nNsE1Dvv5nafEgh2afUoWj3dexRlxpR9QAq48Yt15zUBBLmI6hmQZGqZOshTVuwsbCCKFrrcEJfKjVyeVlF0kwO0zcdRsoFRbw/MmW+VIPqhstkWuG+8HUfD49xy1aYy29up7zRBGk1VBbL2vqKeyKyTx5ESehChD5MQybeY6DGlLXR1+PLQDCsHaCON4XzmR1+7NkuBqxkd8QSTO63+JMDlku0CSwOCFJU7hKeO1LRZnMMz0hSjUD2gAi4LQMWfaprnvUeu/9fGHfVVW8lzY/QkC65at8RzLUwmfB7iOL/6zhzZgFMZEHej8rWmZBcPFlXr2A8FTQVhtTpdl7RjGGHXtzK5rj3AHinaWi4/f0/pzlHg+/QoQEVDUG9TSGmSh+oERMMQG5U0bqgXoKmQi/pqDihgt37dUn0Fdlaea6HI7sUd01LaX+cSJczYRa5qpUEsZU+1EwFZ0fgSA4BBGOj4qTG/xmJjM+DM00QULPllm2gEoE4bk0PxpkEAATop85ou6/glB+o/FjLJvLOhfpzmQUsGRtExkJmX1eQV9GIuDZYPA9RlO1DCXCv/TIW8XyFlmxezp8ICtfZQH1D04Lt6i8gSspaalPDR5dHlSGAM=","page_age":"263 days ago"},{"type":"web_search_result","title":"Documentation for pydantic-ai · GitHub","url":"https://gist.github.com/szeyu/e7c92f16ea721ba9ffbe472a127006f1","encrypted_content":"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","page_age":null},{"type":"web_search_result","title":"Pydantic Docs - Validation, AI Agents, Logfire Observability","url":"https://pydantic.dev/docs/","encrypted_content":"EpEGCioIFRgCIiRmMDIyNDhmOC1jZWJhLTRlNmMtYmU3MC0yMGZkNzI5ZWM4YTESDLpMy5NvA5qaAvsEWBoM/tAxvAS1EaHyfFtgIjB+COYcT8g3SiDDUNfYRtXTw++5mtlM50OUb/7VImiaaTGBCRmOcQHxWC+CsROxfSsqlAWMIDg0dMbkoDQPEMzMonwHAqE93c1iVhmGEW5iIoOxy7dLJrRDfCKhUVzI3GPxzgPWtkvsVDiEEHPVs4F8uyrgnu2Dl5O4VS3f+/+lEj1xtv+ujj2o6cNsF33bXmI7Kcjj7D1TSuNrAoVjZgUAbHKDEiGqNGxcycwSi0YOLHNwzs9PZwFjPfl8H7IpmM52aaHSLoktqsLNqEFQAenL1+X7rNm9bQ4G28AFe8TalFC8xptgsY7IVx7HSgSVwktbs7yFExAwkA9yelXyuJUzoiX/5cVIH++7zrScPeFwUIl/GVUaqr2ZioMtmvPsM5MyOcWX8rhmHwX3pxxZm9357ay+nH2q2LZhdF7CmbwkZaw4YhnBfWZx0SDVEq1hClv2zwNPUY45XjRfMLujtfButZZw01xbuTu2oE98ax64Ze7WIyolR82wcB+jzJhu3ll1pmqVLhCf23iPhfIbER6Cb96sF9axsw+0rtGVAsorFH/mD9C6n6Nj6a1+9X8qcT7r+4qGpzgDmEAYmgdFRXcJ83AX9aQz3lLE10zy3S0SWj32RSkHMjXbKGtjeHRrvH0WYiQXQrUdA3T45LJeJXGNXFHy3QWMZdr7Ao514RAK2oPIWr0QfiKMCotyAM3CxXYoTsBR+bVOh/oa2/DzhFWv/CJw/Zqm3bjlFW/gKPEdoZW8uiTVkE50IPONxzfB0EBTE55FfDYMH3XtnWFPbkCUYWnV9ZB/NwWK2o2S5Y4R03LQSKxEprhilDfZfSziUvPIONMzzAe39m+eihUvsZ/o0ETODXrFZIJJmNBw24IAIYGTHQiglvRIHc2CzvVwfoer1S0p7Rc9BbsbstgXhrWpmYPOHOugZOQRwcopbVV5pmnANnZI32YYAw==","page_age":null},{"type":"web_search_result","title":"Pydantic AI v1: A Predictable & Robust GenAI Framework","url":"https://pydantic.dev/articles/pydantic-ai-v1","encrypted_content":"EssGCioIFRgCIiRmMDIyNDhmOC1jZWJhLTRlNmMtYmU3MC0yMGZkNzI5ZWM4YTESDFUxmhXdaf6mmFZycBoMTcGXFWYN9PjRiyWNIjBico+/KS2YwuekX7xH+Li/foSITAmmbIivAPTZCjg/fBNMA08csRAVSf1HQIVVclAqzgWl9X7NmP02ubWpKXZ6NuuzNyzms1lR4HKYxsWTayhyWWfsIC4mh24ZluqJv44QpnrfPneLbDkp6D8xzKP4fPu+Z3sZann7JhZ2r8xJ9bzYJk/6wwCfyWjhav0F490KgH08y0op0yIa5mNXCIu5rmZXK9kmSs47NMSTbfaqoqphqTc+tLTch8b5yiTStZ9dm7g/g8is+8d8oszZRcotRpi1JO2N8NIyv6oOJv5eLWtv9KescWfPQ6gBhSdYjJaHDhlvbadh/zR8QHYU4Ks1oCFywSVmABuzBO/hMXuFyO4dOjVWUYFe70mbe3tMBJ+JADVl68QZLeZdSC0KkxURZ069eGlI0bRh/BVL/BrdISRPH1BMM94La6lzsGYARjl20CGrylNOPFt17u6Wy8/vBSwEa+L2hdbQlim3Vo5UbYLh7OR6sXZaOL+SfGylKJ59+KB3Wm98ZxPpxcu+qiAP+j06x44Ca+lqFX0g5YXXgsVlwAPAamEX4yGkzAKXGj+eicHd6vdpaDU5n2VItUadTwkxU3boBfeH1LkI5n1nXWv7HDYiLiW1stdU6fQ4tR7HAQrkyKLc0Lhltr8aF6+CdiejjUsBzI0tJL9YS3I1+dKL42i94DA5uP7T8YDOMfjADzXomis1V/h9ZwwsjZCo2ga7k96EyEoHOzdiifKru3DJ3Scs79PoY8322r9CQ6vMhwP33uViBwDm+w9pQwucnuEh1RuCv27v7EMIrJS5hp3aktaFFxWafkBtaIgYkpBeZXCHe67B/nc+zrfIq2KY/UbAXnf8ZrXqZICAOclgkCVLQceSFgaoYVM7W7zSZptQcLgvk31GCxu/gXqii+boBXYJHoxZpmGaRpIohzxLW5OKn8TAs2pkPjkLRJGPWq2/355uE+uMboALpHIbzwk5W/qQH2SMvLKhdPceE550nuUQixAzKfN7AJcw2PcnQ+vBGAM=","page_age":"417 days ago"},{"type":"web_search_result","title":"Capabilities","url":"https://pydantic.dev/docs/ai/capabilities/overview/","encrypted_content":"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","page_age":null},{"type":"web_search_result","title":"GitHub - pydantic/pydantic-ai: How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end. · GitHub","url":"https://github.com/pydantic/pydantic-ai","encrypted_content":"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","page_age":"79 days ago"},{"type":"web_search_result","title":"Agents","url":"https://pydantic.dev/docs/ai/core-concepts/agent/","encrypted_content":"EuAICioIFRgCIiRmMDIyNDhmOC1jZWJhLTRlNmMtYmU3MC0yMGZkNzI5ZWM4YTESDNIiFEOJZauKYcy88BoMSwqirAGgeM66cmwuIjBd4QlaeWr39l1baH781gmiiCZ04Nt2/C+AHw9C5xhWVyOUUYyDBc1IaIYg3jPEjqUq4wdJpl1zM92Mj4qEEj2VacCw1YeY5kRdP8VTpz8Qlh0X8NGaN3wNk0Btyx60CpKfnLzUypugxUrljVKX7M9NQA9tIxKoM5yyNuJlFkT4dtxz2bM31GQ5lRkAfe7ezypbvuAwdoYdVolA+mr0dDxvqpUhGULPF8+NI6n2qvDpmZZq5+z8hNpzraM1uFIWcJALtmhHZ0uSfr6vcTgYThCWUWAevcynKHFhyINjTXNxx0x5ntsj4f/zIw6gebiGX0cTWO3+yoUHlRhh2LLkuVYcH2Ym3O1Qe1kT9KRDHUyN6W0qNRWNwpYxECrFcV2mnU080/uwynOLbw5MD1SOmYtsU0Qeax22Ns2dFZKlLdJXmnQTUOHtgi4fgTmzzgkCkrYQLBU2soXrGxDsvY/eosSlBGW4u8tIT2ke8GLzlmT+K3lre93YhHYkyI7WofhZVcY35YIL/LGxxttqSO9TVBC13yL0ovHukuVF1C/BJKyL4HOke0hSjkSLRsUWMOZydiaRy7Xdjpd0KMmt439OgkoRA8NcGkM8PdaMQTdk0HlMXzF5JYFKEOpzRqGopkXDyIbpUF2ijdU/lHobQfmWdaLxo/tk9pkz3dAEPjGyyxRe+cxd0hkXV+s1pQqUasinzLS0I8VAOUwIXyDNqqAH3NRghsCiMemOOwQY2Mxw30hgZAAiKI3tIlb3E9NitAAfk9xkjSncfYdZoVRXjEuYNfnnohOzrLEGJcTUCLMHspBQgDHbSu0nJAifmLcD7zGOH8z1jU31Rp/UvJf0JgIfibkwgoxSUZ6+JLiT3AwhWxYdJATgQV8WMZFizXYAno/MmF5f1bTC09YTfIZdfnG0R15Dzxv05kQ8HPc98mamMwPqu30Ta/KBW9q0CmDBRivDdcVyrI47ZLQyMlFPw24Vh1vt2q151anm6xYSaQ1wsBdd8uplV9IbJlRfA1YRVw6eoCYw/8sOX2SUIJ90IUvtbuacQeSev7H2CIA6xOUKHyhtQs0lpt+oFnij/5qaXc5qHkJvrpvZ1xI2fK6ES3plHq/AnWWNLXLnyPJfMQSMVEPLuucN5jdXP+p42HVxQQkQeuYf3EKDquQwnfovQCTeu2gZiV/B9cab6J9gw0c7s6WU756jBIHT5Bxx6wo3ADJ1g7l423oUFdGWu6BeZ+XM+8lUHj0cVQNZ6rX+QoJrL4AKgGcwiZoQvoh6ufMIZ5RoIbXfbRTqGCb9O8fsPeaWTKLM6nCT7TfZZR45oB9Do/qcnR3xaJH6e10gey0ZRuUVwyypMML2300x56GFB5vAs9mzYrXsbijY7/BShJf1Q05NBQBpoXfkExgD","page_age":"189 days ago"},{"type":"web_search_result","title":"pydantic_ai.agent","url":"https://pydantic.dev/docs/ai/api/pydantic-ai/agent/","encrypted_content":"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","page_age":null}],"caller":{"type":"code_execution_20260120","tool_id":"srvtoolu_01PWm8WM4K3rytTP31T92bF6"}}        }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":2   }
+
+event: content_block_start
+data: {"type":"content_block_start","index":3,"content_block":{"type":"code_execution_tool_result","tool_use_id":"srvtoolu_01PWm8WM4K3rytTP31T92bF6","content":{"type":"encrypted_code_execution_result","encrypted_stdout":"Eo4BCioIFRgCIiRmMDIyNDhmOC1jZWJhLTRlNmMtYmU3MC0yMGZkNzI5ZWM4YTESDPdoLN9gJxi9/nsIYhoMTR1hfh9dn1bwQ91XIjAOkvjfWkOPX13UdOYAvhwCHQ1PboWi4ZGutCSQZnI2Z6KtczfljDR1alyCvCTQ+XgqEvlkWZ63Bbspwr/96TvYGT8rCxgD","stderr":"Traceback (most recent call last):\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 190, in run\n    return runner.run(main)\n           ^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/base_events.py\", line 654, in run_until_complete\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/tmp/srvtoolu_01PWm8WM4K3rytTP31T92bF6/cell.py\", line 10, in <module>\n    print(x.get(\"title\"), x.get(\"url\"))\n          ^^^^^\nAttributeError: 'str' object has no attribute 'get'\n","return_code":1,"content":[]}}    }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":3}
+
+event: content_block_start
+data: {"type":"content_block_start","index":4,"content_block":{"type":"server_tool_use","id":"srvtoolu_01K3CiomdZRBrYxPB9aiG4D2","name":"code_execution","input":{}}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":4,"delta":{"type":"input_json_delta","partial_json":""}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":4,"delta":{"type":"input_json_delta","partial_json":"{\"code\": \"print(type("} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":4,"delta":{"type":"input_json_delta","partial_json":"r), str"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":4,"delta":{"type":"input_json_delta","partial_json":"(r)[:1"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":4,"delta":{"type":"input_json_delta","partial_json":"500])\\n"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":4,"delta":{"type":"input_json_delta","partial_json":"\"}"}              }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":4          }
+
+event: content_block_start
+data: {"type":"content_block_start","index":5,"content_block":{"type":"code_execution_tool_result","tool_use_id":"srvtoolu_01K3CiomdZRBrYxPB9aiG4D2","content":{"type":"code_execution_result","stdout":"<class 'str'> [{\"type\": \"web_search_result\", \"title\": \"Pydantic AI\", \"url\": \"https://pydantic.dev/docs/ai/overview/\", \"content\": \"The Pydantic AI documentation is available in the llms.txt format. This format is defined in Markdown and suited for LLMs and AI coding assistants and agents. Two formats are available: llms.txt: a file containing a brief description of the ...\\n\\n# Pydantic AI\\n**Pydantic AI** is the Python AI SDK: a typed, extensible agent loop with every model a string swap away. The same agent runs everywhere you need it: behind a web frontend, in the terminal, on a voice call, on a durable background queue, in GitHub Actions, or as a plain object you call run() on. Image generation and embeddings come in the same box.\\n\\n## What are you building?\\n**Run it on GitHub \\u2192** GitHub Agentic Workflows, on issues, pull requests or a schedule\\n\\nGive the agent an output type and tools, and every run comes back validated and typed:\\n\\n- pip\\n- uv\\n\\nTerminal\\n\\n```bash\\npip install pydantic-ai\\n```\\n\\nTerminal\\n\\n```bash\\nuv add pydantic-ai\\n```\\n\\nreview_sentiment.py\\n\\n\\n\\nThe model calls your tools mid-conversation while it keeps talking, and every session is instrumented; voice is just another frontend, on OpenAI Realtime, Gemini Live, Azure, and xAI Grok Voice.\\n\\n**Build this \\u2192** Realtime Voice, starting from the voice assistant example\\n\\nGenerate an image with a dedicated image model, no agent run required:\\n\\n- pip\\n- uv\\n\\nTerminal\\n\\n```bash\\npip install pydantic\n","stderr":"","return_code":0,"content":[],"abort_reason":null}}  }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":5              }
+
+event: content_block_start
+data: {"type":"content_block_start","index":6,"content_block":{"type":"server_tool_use","id":"srvtoolu_01AQXfA2Zn2kbyVi95mgzdSn","name":"code_execution","input":{}}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":6,"delta":{"type":"input_json_delta","partial_json":""}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":6,"delta":{"type":"input_json_delta","partial_json":"{\"code\": \"import json\\nfor"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":6,"delta":{"type":"input_json_delta","partial_json":" x in json.loads(r"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":6,"delta":{"type":"input_json_delta","partial_json":")[:6]: print("}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":6,"delta":{"type":"input_json_delta","partial_json":"x[\\\"title\\\"], x[\\\"url"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":6,"delta":{"type":"input_json_delta","partial_json":"\\\"])\\n"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":6,"delta":{"type":"input_json_delta","partial_json":"\"}"}      }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":6             }
+
+event: content_block_start
+data: {"type":"content_block_start","index":7,"content_block":{"type":"code_execution_tool_result","tool_use_id":"srvtoolu_01AQXfA2Zn2kbyVi95mgzdSn","content":{"type":"code_execution_result","stdout":"Pydantic AI https://pydantic.dev/docs/ai/overview/\npydantic-ai/AGENTS.md at main · pydantic/pydantic-ai · GitHub https://github.com/pydantic/pydantic-ai/blob/main/AGENTS.md\nDocumentation for pydantic-ai · GitHub https://gist.github.com/szeyu/e7c92f16ea721ba9ffbe472a127006f1\nPydantic Docs - Validation, AI Agents, Logfire Observability https://pydantic.dev/docs/\nPydantic AI v1: A Predictable & Robust GenAI Framework https://pydantic.dev/articles/pydantic-ai-v1\nCapabilities https://pydantic.dev/docs/ai/capabilities/overview/\n","stderr":"","return_code":0,"content":[],"abort_reason":null}}}
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":7 }
+
+event: content_block_start
+data: {"type":"content_block_start","index":8,"content_block":{"type":"text","text":""}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":8,"delta":{"type":"text_delta","text":"Pydantic AI's"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":8,"delta":{"type":"text_delta","text":" documentation is at"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":8,"delta":{"type":"text_delta","text":" "}        }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":8             }
+
+event: content_block_start
+data: {"type":"content_block_start","index":9,"content_block":{"citations":[],"type":"text","text":""}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":9,"delta":{"type":"text_delta","text":"https://pydantic."} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":9,"delta":{"type":"text_delta","text":"dev/docs/ai"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":9,"delta":{"type":"text_delta","text":"/overview/"}         }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":9        }
+
+event: content_block_start
+data: {"type":"content_block_start","index":10,"content_block":{"type":"text","text":""}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":10,"delta":{"type":"text_delta","text":", on"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":10,"delta":{"type":"text_delta","text":" the Pydantic site"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":10,"delta":{"type":"text_delta","text":"."}          }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":10   }
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"end_turn","stop_sequence":null,"stop_details":null,"container":{"id":"container_014mgjrAvb1Tur1kHRqKBMaN","expires_at":"2026-10-26T17:40:26.970353Z"}},"usage":{"input_tokens":27045,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":303,"output_tokens_details":{"thinking_tokens":0},"server_tool_use":{"web_search_requests":1,"web_fetch_requests":0}}             }
+
+event: message_stop
+data: {"type":"message_stop"         }
+

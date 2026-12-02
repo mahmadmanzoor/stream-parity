@@ -1,0 +1,1 @@
+{"include": ["reasoning.encrypted_content"], "model": "gpt-5.6-luna", "reasoning": {"context": "all_turns"}, "stream": true, "tool_choice": "auto", "tools": [{"type": "image_generation", "action": "auto", "background": "auto", "moderation": "auto", "output_compression": 50, "output_format": "jpeg", "partial_images": 0, "quality": "low", "size": "1024x1024"}]}

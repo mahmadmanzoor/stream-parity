@@ -1,0 +1,18 @@
+data: {"id":"chatcmpl-9Xtj54qiB0Aqik6QzkaOFbRaxskC1","object":"chat.completion.chunk","created":1717866063,"model":"gpt-3.5-turbo-0125","system_fingerprint":null,"choices":[{"index":0,"delta":{"role":"assistant","content":null,"tool_calls":[{"index":0,"id":"call_Z22A2KgxWHH4160txiDlsuCd","type":"function","function":{"name":"get_current_weather","arguments":""}}]},"logprobs":null,"finish_reason":null}]}
+
+data: {"id":"chatcmpl-9Xtj54qiB0Aqik6QzkaOFbRaxskC1","object":"chat.completion.chunk","created":1717866063,"model":"gpt-3.5-turbo-0125","system_fingerprint":null,"choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"arguments":"{\""}}]},"logprobs":null,"finish_reason":null}]}
+
+data: {"id":"chatcmpl-9Xtj54qiB0Aqik6QzkaOFbRaxskC1","object":"chat.completion.chunk","created":1717866063,"model":"gpt-3.5-turbo-0125","system_fingerprint":null,"choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"arguments":"location"}}]},"logprobs":null,"finish_reason":null}]}
+
+data: {"id":"chatcmpl-9Xtj54qiB0Aqik6QzkaOFbRaxskC1","object":"chat.completion.chunk","created":1717866063,"model":"gpt-3.5-turbo-0125","system_fingerprint":null,"choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"arguments":"\":\""}}]},"logprobs":null,"finish_reason":null}]}
+
+data: {"id":"chatcmpl-9Xtj54qiB0Aqik6QzkaOFbRaxskC1","object":"chat.completion.chunk","created":1717866063,"model":"gpt-3.5-turbo-0125","system_fingerprint":null,"choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"arguments":"San"}}]},"logprobs":null,"finish_reason":null}]}
+
+data: {"id":"chatcmpl-9Xtj54qiB0Aqik6QzkaOFbRaxskC1","object":"chat.completion.chunk","created":1717866063,"model":"gpt-3.5-turbo-0125","system_fingerprint":null,"choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"arguments":" Francisco"}}]},"logprobs":null,"finish_reason":null}]}
+
+data: {"id":"chatcmpl-9Xtj54qiB0Aqik6QzkaOFbRaxskC1","object":"chat.completion.chunk","created":1717866063,"model":"gpt-3.5-turbo-0125","system_fingerprint":null,"choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"arguments":"\"}"}}]},"logprobs":null,"finish_reason":null}]}
+
+data: {"id":"chatcmpl-9Xtj54qiB0Aqik6QzkaOFbRaxskC1","object":"chat.completion.chunk","created":1717866063,"model":"gpt-3.5-turbo-0125","system_fingerprint":null,"choices":[{"index":0,"delta":{},"logprobs":null,"finish_reason":"tool_calls"}]}
+
+data: [DONE]
+

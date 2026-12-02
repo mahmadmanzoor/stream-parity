@@ -1,0 +1,90 @@
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-haiku-5-5","id":"msg_011CgiSTzTRARapSht8FpRQt","type":"message","role":"assistant","content":[],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":36,"cache_creation_input_tokens":7042,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":7042,"ephemeral_1h_input_tokens":0},"output_tokens":7,"service_tier":"standard","inference_geo":"global","speed":"standard"},"input_transformations":[],"diagnostics":null}               }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"thinking","thinking":"","signature":""}  }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"I'm hand"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ling"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" Paris first"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" and then Oslo, in"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" that"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" order. The"}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" system message is"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" confirmed as genuine"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":", so I'll foll"}  }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ow it, keep"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" my repl"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ies br"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"ief, and start"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" by"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" calling get_weather for"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":" Paris."}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"\n\n"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"signature_delta","signature":"CAQS5gYKEAgTGAI4AUIIdGhpbmtpbmcSDHvcBlEf6V2rNmsiQxoMtRTmYhuPqC7/PEAaIjBKrTPMk1i/NEaofgK0tQ6rTe3elTm8XdGSKapMYNlvZQhvY986lSzasKq9p/StUksqgwY3bBrL23S8WLpegueQ3BrAs+Z2s58Ijn31w8x3L/elc2VlJgYvhiYCp5oDHKyecRIhlsZqHfiqErtU7E4AEukH2nweNOnUgP6z/UkDtY86vLD+zHKQp1bEg3s8H0m6YTlIY3mwhQPVFYvNLnMjxWNZTFXejL1FH/jPiEHlrGYKPVLnkcm1I4N+PW/LepwFN/aMjHxU3VQXqzTJApI1k5ftEWHowmWd9NzHLANNtLQ86s+IkQh+wKTWxX+vw10hGZ792YLh6ZA85cPPOEzcNEFSH6VO9+Yq9BtDwngbA2S1lFRWNL69OVB7RQsAi1+sl9v4QBsT0ue5TKfi/ICt3g+BzAhzY1VMCEZ0YkH4hEo17I66gUENWi5AE6ewKJHwdbKiXO1Gr7IAwYF/Mt5YKrkEZ7XvcRxUGixPXME1lMSYRMHckr/ttnHb3EzomoWbFP527viG28DFe0cQC4ZZIOdDqzny4aX67c3ZZKi65U7gb3PagNGWAuDjX5UP20CYw6OYnDwmTPChJJ77o6Fq2kDlQP6AY+QSBYdJGfWNG1gBrR2+ClHFHDZwj3hR40OfBOilSc0/wXg5tIeZnwFfpuzWVgMGimj5eUh1aC6oX5ORubNzdnG44YxbBBUlumj4LfM8xqrWHXgqjcbWvjzAQ+s884BfyTIZtTTcsaBIBZLMZwqz6Obn/bSeD1owV8KDASTr/vzF3UqcN+5hPbdM+PkzEgmJG/lxI2q7jzx8waiQeACLngm3M27vo3OHNtqmSPo3k1Q8kO7x2ZYoxCe4BAl6tb9BMXOJQKnw2XCZQ+4tzSDZb9rpS4IQnWgT6GOPX7OgKvbExZEIDdSd3nrUhMkAqOG7oHBQbu8ytJBHMt+arcfnDMstMpZ5g6YeNvrSv6He9zfWBSv6L8iBRrNO64rm3FRe8kdpW3x5wcWShdYRbTQuOy5EEewgTxvKARmIwx+Gne2jQJn2B1gLQlqQGAdGQ799sdzEEiDgsLzvSXI65RiGXwm/Sh6bwbnTz1pIOuXX7wAYAQ=="}            }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0      }
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"tool_use","id":"toolu_01FqvhZ123RMs3gVwp9jwTTg","name":"get_weather","input":{},"caller":{"type":"direct"}}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":""}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":"{\"city\""}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":": \"Pari"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"input_json_delta","partial_json":"s\"}"}               }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1               }
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"tool_use","stop_sequence":null,"stop_details":null,"container":null},"usage":{"input_tokens":36,"cache_creation_input_tokens":7042,"cache_read_input_tokens":0,"output_tokens":132,"output_tokens_details":{"thinking_tokens":81}}  }
+
+event: message_stop
+data: {"type":"message_stop"        }
+

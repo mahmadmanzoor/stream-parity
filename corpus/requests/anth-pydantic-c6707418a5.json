@@ -1,0 +1,1 @@
+{"max_tokens": 128000, "model": "claude-sonnet-5-5", "stream": true, "tool_choice": {"type": "auto"}, "tools": [{"name": "calculate_distance", "description": "", "input_schema": {"additionalProperties": false, "properties": {"city_a": {"type": "string"}, "city_b": {"type": "string"}}, "required": ["city_a", "city_b"], "type": "object"}}]}

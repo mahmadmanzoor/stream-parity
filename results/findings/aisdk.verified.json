@@ -1,0 +1,59 @@
+[
+ {
+  "id": "AI-1",
+  "verdict": "confirmed-with-corrections",
+  "class": "sdk",
+  "kind": "raises-in-json",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "all-recordings-share-trigger",
+   "docs",
+   "upstream-search",
+   "alternative-explanations"
+  ],
+  "corrections": "State the exact condition in the title or trigger: the failure needs (1) a tool_search_tool_result whose server_tool_use is not in the same response and (2) the BM25 tool declared under the key 'tool_search_tool_bm25' (its wire name) with no regex tool-search tool declared. If a regex tool is also declared under another key, neither path throws but both label the result with that key. Say that the AI SDK's own documentation keys the tool as 'toolSearch', and that with that key both paths agree. The mislabel to 'tool_search_tool_regex' in the stream happens in both paths (the provider fallback is shared); only the throw is path-specific.",
+  "paper_sentence": "On 3 Anthropic recordings where a tool_search_tool_result arrives in a later response than its server_tool_use, and the BM25 tool-search tool is declared under its wire name 'tool_search_tool_bm25', generateText throws 'Tool call ... not found.' while streamText returns the client tool call and labels the search result 'tool_search_tool_regex'. With the key used in the AI SDK documentation ('toolSearch') both calls agree.",
+  "when_it_matters": "Anthropic Messages users of the BM25 tool-search tool who key it 'tool_search_tool_bm25' and get a search result answered in the next response (a real API behaviour: all 3 inputs are real recordings with recorded requests); still present on vercel/ai main as of 2026-12-01 per the local clone.",
+  "upstream_issues": [],
+  "notes": "Verified: the fallback code is at @ai-sdk/anthropic/src/anthropic-language-model.ts 2040-2058 (generate) and 2895-2913 (stream); serverToolCalls is filled only from the current response (lines 1619/1844, 2326/2685), so in real multi-turn use the earlier server_tool_use does not help. createToolNameMapping maps the declared key to the provider name, so key == wire name makes toCustomToolName('tool_search_tool_bm25') return its input and the BM25 branch is skipped. convert-language-model-content.ts 100-107 throws when tools['tool_search_tool_regex'] is missing; stream-language-model-call.ts 840-851 never consults tools. Docs: @ai-sdk/anthropic/docs/05-anthropic.mdx 2062 and 2092 key both tool-search tools as 'toolSearch'; the same file keys code_execution and web_fetch by their wire names (2518, 2648, 1971), so keying a provider tool by its wire name is a pattern the docs themselves use, which is why this stays 'sdk' rather than 'harness'. A reader could still call it a harness choice; the sentence should name the key. All 3 recordings: request declares {type: tool_search_tool_bm25_20251119, name: tool_search_tool_bm25}, no regex tool, and the body's first block is a tool_search_tool_result with no server_tool_use. Rerun of anth-pydantic-966e12cadc in /tmp/verify_aisdk: json Error 'Tool call srvtoolu_01DK8xmuaWufByq8bCJ8Kfti not found.'; stream toolCalls [pay_rent], toolResults ['tool_search_tool_regex'], finish tool-calls. SSE parser check for the paper (Gemini): @ai-sdk/google 4.0.130 streams from ':streamGenerateContent?alt=sse' with createEventSourceResponseHandler (src/google-language-model.ts 880-889), defined in @ai-sdk/provider-utils 5.0.87 src/response-handler.ts 183-205, which calls parseJsonEventStream (src/parse-json-event-stream.ts 39): TextDecoderStream piped into EventSourceParserStream from the npm package eventsource-parser 3.1.1 ('eventsource-parser/stream'). So the AI SDK does not use Google's client library; it uses a general SSE parser shared by all its providers. Wording for the paper: 'its own SSE parser' should read 'a general-purpose SSE parser (eventsource-parser) shared by all its providers'. Also 'every recording' is not literal: 1,157 of 1,158 recordings were compared on each transport relation with zero differences (Gemini 83 of 83); anth-pydantic-0128f11520 failed in every mode with TypeError \"Cannot read properties of undefined (reading 'toolName')\" and was excluded as both_failed (not root-caused here)."
+ },
+ {
+  "id": "AI-2",
+  "verdict": "confirmed-with-corrections",
+  "class": "sdk",
+  "kind": "raises-in-json",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "wire",
+   "api-reference",
+   "upstream-search"
+  ],
+  "corrections": "Add that Anthropic's current API types declare file_id as a required, nullable field on content_block_location (and char_location), so the AI SDK schema matches the current API and today's API should send file_id: null. The trigger is a response without the key, as in this older langchain cassette. The 'one error per citation chunk' count (2) comes from the triage script; the harness records only the last stream error.",
+  "paper_sentence": "On 1 Anthropic recording whose content_block_location citations have no file_id key, generateText fails with 'Invalid JSON response' and returns nothing, while streamText returns the text and drops the two citations with a validation error each. The AI SDK requires the key for this citation type only (it is optional for page_location and char_location).",
+  "when_it_matters": "Only responses that omit file_id on content_block_location citations (older API responses, proxies or stored replays); Anthropic's current API reference declares the field required and nullable, so today's API most likely sends file_id: null and does not trigger it (not observed directly).",
+  "upstream_issues": [],
+  "notes": "Verified: anthropic-api.ts 785-793 has file_id: z.string().nullable() for content_block_location and .nullish() at 774 and 783 for page_location and char_location; the same anthropicCitationSchema is used in the response schema (842) and in citations_delta (1479-1480). response-handler.ts 274-277 throws APICallError on schema failure; anthropic-language-model.ts 2403-2406 enqueues an error part and returns for a bad chunk. Upstream vercel/ai main (local clone, 2026-12-01) has the same three lines (774, 783, 792). Wire: body and both citations_delta events have content_block_location with no file_id key. Rerun: json AI_APICallError 'Invalid JSON response'; stream text 'The grass is green and the sky is blue.', finish stop, 0 sources, streamError AI_TypeValidationError. API reference: anthropic-sdk-typescript main src/resources/messages/messages.ts declares 'file_id: string | null;' (no '?') on CitationContentBlockLocation and CitationCharLocation. The Python SDK 2.16.0 type ('Optional[str] = None') cannot tell required from optional. Recording date of the cassette: unknown. gh search vercel/ai ('content_block_location', 'content_block_location file_id', 'citations file_id Invalid JSON response'): none."
+ },
+ {
+  "id": "AI-3",
+  "verdict": "confirmed",
+  "class": "sdk",
+  "kind": "lost-in-stream",
+  "checked": [
+   "evidence",
+   "data",
+   "repro",
+   "sibling-recording",
+   "upstream-search"
+  ],
+  "corrections": "",
+  "paper_sentence": "On 1 Anthropic recording where max_tokens ends the response inside a tool_use block, so the stream has no content_block_stop for it, generateText returns the tool call with empty input {} and streamText returns no tool call; both report finish reason length. Anthropic's own non-streamed answer to the same request also contains the truncated tool_use block.",
+  "when_it_matters": "Anthropic Messages users whose max_tokens runs out while the model is writing a tool call; the real API produces this today (recorded with claude-haiku-5-5).",
+  "upstream_issues": [],
+  "notes": "Verified: doGenerate pushes a tool-call for every tool_use (anthropic-language-model.ts 1773-1779); the stream only stores the block on content_block_start (2587-2594) and emits the tool-call in content_block_stop (3030-3033); nothing else reads open contentBlocks (all uses at 2457-2711, 3032-3033, 3150, 3223, 3278), and flush (3646-3670) only emits an 'interrupted' finish. Wire: stream has content_block_start(tool_use, input {}), one input_json_delta '', message_delta stop_reason max_tokens, message_stop, no content_block_stop (real stream, framing not rebuilt). Sibling confirmed in the source clone at commit a654dd2: tests/models/cassettes/test_anthropic/test_anthropic_tool_output_cut_off_by_max_tokens[False].yaml has stream: false, model claude-haiku-5-5, content [{type: tool_use, name: final_result, input: {}, caller: {type: direct}}], stop_reason max_tokens, usage 579 in / 40 out. That [False] interaction is not in the corpus (only the [True] stream is, as anth-pydantic-a9aa1fbe74). Rerun: json toolCalls [final_result {}] finish length; stream toolCalls [] finish length. Dropping an unfinished call is defensible; the point is the inconsistency."
+ }
+]

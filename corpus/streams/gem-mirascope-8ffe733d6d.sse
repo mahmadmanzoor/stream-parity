@@ -1,0 +1,2 @@
+data: {"candidates": [{"content": {"parts": [{"text": "{\n  \"value\": 731\n}"}],"role": "model"},"finishReason": "STOP","index": 0}],"usageMetadata": {"promptTokenCount": 109,"candidatesTokenCount": 12,"totalTokenCount": 178,"promptTokensDetails": [{"modality": "TEXT","tokenCount": 109}],"thoughtsTokenCount": 57},"modelVersion": "gemini-2.5-flash","responseId": "ZRaBaYivLqyGz7IPpurs0Qc"}
+

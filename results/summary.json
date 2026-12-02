@@ -1,0 +1,2156 @@
+{
+ "corpus": {
+  "total": 1158,
+  "by_api": {
+   "oai-chat": {
+    "streams": 149,
+    "by_repo": {
+     "Mirascope/mirascope": 88,
+     "traceloop/openllmetry": 38,
+     "open-telemetry/opentelemetry-python-contrib": 10,
+     "pydantic/pydantic-ai": 7,
+     "vercel/ai": 3,
+     "langchain-ai/langchain": 3
+    },
+    "models": 9,
+    "request_recorded": 142,
+    "ambiguous_body": 0,
+    "events": 4861,
+    "bytes": 1550190,
+    "features": {
+     "text": 83,
+     "reasoning": 0,
+     "tool_call": 60,
+     "parallel_tool_calls": 14,
+     "server_tool": 0,
+     "citations": 1,
+     "refusal": 4,
+     "non_ascii": 3,
+     "cache_tokens": 0,
+     "reasoning_tokens": 2
+    }
+   },
+   "oai-resp": {
+    "streams": 286,
+    "by_repo": {
+     "Mirascope/mirascope": 153,
+     "langchain-ai/langchain": 47,
+     "pydantic/pydantic-ai": 33,
+     "vercel/ai": 30,
+     "traceloop/openllmetry": 14,
+     "open-telemetry/opentelemetry-python-contrib": 9
+    },
+    "models": 21,
+    "request_recorded": 228,
+    "ambiguous_body": 6,
+    "events": 17352,
+    "bytes": 21681754,
+    "features": {
+     "text": 206,
+     "reasoning": 39,
+     "tool_call": 69,
+     "parallel_tool_calls": 8,
+     "server_tool": 47,
+     "citations": 13,
+     "refusal": 3,
+     "non_ascii": 50,
+     "cache_tokens": 15,
+     "reasoning_tokens": 38
+    }
+   },
+   "anth": {
+    "streams": 640,
+    "by_repo": {
+     "pydantic/pydantic-ai": 405,
+     "Mirascope/mirascope": 136,
+     "simonw/llm-anthropic": 32,
+     "vercel/ai": 25,
+     "langchain-ai/langchain": 21,
+     "traceloop/openllmetry": 21
+    },
+    "models": 21,
+    "request_recorded": 610,
+    "ambiguous_body": 0,
+    "events": 24875,
+    "bytes": 6304671,
+    "features": {
+     "text": 465,
+     "reasoning": 148,
+     "tool_call": 191,
+     "parallel_tool_calls": 14,
+     "server_tool": 90,
+     "citations": 21,
+     "refusal": 0,
+     "non_ascii": 98,
+     "cache_tokens": 46,
+     "reasoning_tokens": 0
+    }
+   },
+   "gem": {
+    "streams": 83,
+    "by_repo": {
+     "Mirascope/mirascope": 55,
+     "pydantic/pydantic-ai": 23,
+     "vercel/ai": 5
+    },
+    "models": 9,
+    "request_recorded": 59,
+    "ambiguous_body": 3,
+    "events": 226,
+    "bytes": 4829527,
+    "features": {
+     "text": 62,
+     "reasoning": 4,
+     "tool_call": 21,
+     "parallel_tool_calls": 2,
+     "server_tool": 0,
+     "citations": 7,
+     "refusal": 0,
+     "non_ascii": 4,
+     "cache_tokens": 0,
+     "reasoning_tokens": 71
+    }
+   }
+  },
+  "repos": {
+   "pydantic/pydantic-ai": 468,
+   "Mirascope/mirascope": 432,
+   "traceloop/openllmetry": 73,
+   "langchain-ai/langchain": 71,
+   "vercel/ai": 63,
+   "simonw/llm-anthropic": 32,
+   "open-telemetry/opentelemetry-python-contrib": 19
+  },
+  "candidates": 1304,
+  "excluded": {
+   "ChatGPT Codex backend, not the public API": 83,
+   "duplicate": 33,
+   "not one of the four wire APIs": 15,
+   "more than one message": 7,
+   "streamed function-call arguments": 4,
+   "more than one choice": 2,
+   "error event": 1,
+   "asks for a follow-up request": 1
+  },
+  "ambiguous": {
+   "gem-mirascope-2143b9bb17": "groundingMetadata in 7 chunks; last one kept",
+   "gem-pydantic-63d0464aea": "groundingMetadata in 10 chunks; last one kept",
+   "gem-pydantic-771cba1222": "groundingMetadata in 2 chunks; last one kept",
+   "oai-resp-ai-15903e3a06": "stream disagrees with its own terminal response: 5 output_item.done events, 1 items in the terminal response; argument deltas of output[0] do not add up to the terminal arguments; argument deltas of output[1] do not add up to the terminal arguments",
+   "oai-resp-ai-1b416ff7dc": "stream disagrees with its own terminal response: item event differs from terminal response at output[0].id; item event differs from terminal response at output[1].id",
+   "oai-resp-ai-49e49d35da": "stream disagrees with its own terminal response: text deltas of output[0].content[0] do not add up to the terminal text; text deltas of output[2].content[0] do not add up to the terminal text",
+   "oai-resp-ai-95be49cdd3": "stream disagrees with its own terminal response: text deltas of output[2].content[0] do not add up to the terminal text",
+   "oai-resp-ai-cb01366d8d": "stream disagrees with its own terminal response: 2 output_item.done events, 1 items in the terminal response; item event differs from terminal response at output[0].action; item event differs from terminal response at output[0].call_id",
+   "oai-resp-pydantic-51d6484a30": "stream disagrees with its own terminal response: 2 output_item.done events, 4 items in the terminal response"
+  }
+ },
+ "runs": {
+  "aisdk": {
+   "runs": {
+    "stream_variant": 6948,
+    "json": 2316,
+    "stream": 2316
+   },
+   "total": 11580,
+   "errors_baseline": {
+    "anth json Error": 3,
+    "anth json AI_APICallError": 1,
+    "anth stream TypeError": 1,
+    "anth json TypeError": 1
+   },
+   "undeclared": {
+    "anth code_execution_20260521": 1
+   }
+  },
+  "litellm": {
+   "runs": {
+    "stream_variant": 6948,
+    "json": 2316,
+    "stream": 2316
+   },
+   "total": 11580,
+   "errors_baseline": {
+    "oai-resp json APIConnectionError": 10
+   },
+   "undeclared": {
+    "anth mcp_toolset": 2
+   }
+  },
+  "langchain": {
+   "runs": {
+    "stream_variant": 6948,
+    "json": 2316,
+    "stream": 2316
+   },
+   "total": 11580,
+   "errors_baseline": {
+    "anth stream AttributeError": 17,
+    "oai-resp stream TypeError": 2,
+    "anth stream ValueError": 1,
+    "anth json ValueError": 1
+   },
+   "undeclared": {
+    "oai-resp shell": 2,
+    "oai-resp programmatic_tool_calling": 2,
+    "oai-resp local_shell": 1
+   }
+  },
+  "pydanticai": {
+   "runs": {
+    "stream_variant": 6948,
+    "json": 2316,
+    "stream": 2316
+   },
+   "total": 11580,
+   "errors_baseline": {
+    "anth json AssertionError": 2,
+    "oai-resp stream UnexpectedModelBehavior": 1,
+    "oai-resp json UnexpectedModelBehavior": 1,
+    "anth stream TypeError": 1
+   },
+   "undeclared": {
+    "oai-resp custom": 4,
+    "oai-resp apply_patch": 3,
+    "anth mcp_toolset": 2,
+    "oai-resp shell": 2,
+    "oai-resp programmatic_tool_calling": 2,
+    "oai-resp web_search_preview": 2,
+    "oai-resp local_shell": 1
+   }
+  }
+ },
+ "request_audit": {
+  "aisdk": {
+   "oai-chat": {
+    "as_asked": 298
+   },
+   "oai-resp": {
+    "as_asked": 572
+   },
+   "anth": {
+    "as_asked": 1290
+   },
+   "gem": {
+    "as_asked": 166
+   }
+  },
+  "litellm": {
+   "oai-chat": {
+    "as_asked": 304
+   },
+   "oai-resp": {
+    "as_asked": 588
+   },
+   "anth": {
+    "as_asked": 1288
+   },
+   "gem": {
+    "as_asked": 176
+   }
+  },
+  "langchain": {
+   "oai-chat": {
+    "as_asked": 300
+   },
+   "oai-resp": {
+    "as_asked": 576
+   },
+   "anth": {
+    "as_asked": 1290
+   },
+   "gem": {
+    "as_asked": 177
+   }
+  },
+  "pydanticai": {
+   "oai-chat": {
+    "as_asked": 298
+   },
+   "oai-resp": {
+    "as_asked": 572
+   },
+   "anth": {
+    "as_asked": 1286
+   },
+   "gem": {
+    "as_asked": 168
+   }
+  }
+ },
+ "relations": {
+  "aisdk": {
+   "mode": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 280,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 639,
+     "differ": 5,
+     "fields": {
+      "text": 4,
+      "reasoning": 4,
+      "tool_calls": 5,
+      "tool_ids": 5,
+      "server_tools": 4,
+      "citations": 4,
+      "media": 4,
+      "finish": 4,
+      "usage": 4,
+      "error": 4
+     },
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 80,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    }
+   },
+   "whole": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 286,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 639,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    }
+   },
+   "bytes": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 286,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 639,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    }
+   },
+   "utf8": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 286,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 639,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    }
+   },
+   "crlf": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 286,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 639,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    }
+   },
+   "comment": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 286,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 639,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    }
+   },
+   "nospace": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 286,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 639,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    }
+   }
+  },
+  "litellm": {
+   "mode": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 44,
+     "fields": {
+      "refusal": 4,
+      "usage": 40
+     },
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 280,
+     "differ": 20,
+     "fields": {
+      "text": 10,
+      "reasoning": 10,
+      "tool_calls": 13,
+      "tool_ids": 13,
+      "server_tools": 10,
+      "citations": 17,
+      "media": 10,
+      "finish": 13,
+      "usage": 10,
+      "error": 10
+     },
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 640,
+     "differ": 3,
+     "fields": {
+      "tool_calls": 1,
+      "usage": 2
+     },
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 80,
+     "differ": 8,
+     "fields": {
+      "usage": 8
+     },
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   },
+   "whole": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 286,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 640,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 0,
+     "fields": {},
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   },
+   "bytes": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 286,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 640,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 0,
+     "fields": {},
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   },
+   "utf8": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 286,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 640,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 0,
+     "fields": {},
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   },
+   "crlf": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 286,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 640,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 0,
+     "fields": {},
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   },
+   "comment": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 286,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 640,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 83,
+     "fields": {
+      "text": 61,
+      "reasoning": 4,
+      "tool_calls": 21,
+      "tool_ids": 1,
+      "citations": 2,
+      "media": 3,
+      "finish": 24,
+      "usage": 83
+     },
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   },
+   "nospace": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 286,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 640,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 0,
+     "fields": {},
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   }
+  },
+  "langchain": {
+   "mode": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 4,
+     "fields": {
+      "refusal": 4
+     },
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 280,
+     "differ": 1,
+     "fields": {
+      "tool_calls": 1,
+      "tool_ids": 1
+     },
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 639,
+     "differ": 63,
+     "fields": {
+      "text": 17,
+      "reasoning": 17,
+      "tool_calls": 17,
+      "tool_ids": 17,
+      "server_tools": 17,
+      "citations": 17,
+      "media": 17,
+      "finish": 17,
+      "usage": 63,
+      "error": 17
+     },
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 80,
+     "differ": 5,
+     "fields": {
+      "text": 4,
+      "usage": 2
+     },
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   },
+   "whole": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 284,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 622,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 0,
+     "fields": {},
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   },
+   "bytes": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 284,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 622,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 0,
+     "fields": {},
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   },
+   "utf8": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 284,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 622,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 0,
+     "fields": {},
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   },
+   "crlf": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 284,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 622,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 0,
+     "fields": {},
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   },
+   "comment": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 284,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 622,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 83,
+     "fields": {
+      "text": 83,
+      "reasoning": 83,
+      "tool_calls": 83,
+      "tool_ids": 63,
+      "server_tools": 83,
+      "citations": 83,
+      "media": 83,
+      "finish": 83,
+      "usage": 83,
+      "error": 83
+     },
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   },
+   "nospace": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 284,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 622,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 83,
+     "fields": {
+      "text": 83,
+      "reasoning": 83,
+      "tool_calls": 83,
+      "tool_ids": 63,
+      "server_tools": 83,
+      "citations": 83,
+      "media": 83,
+      "finish": 83,
+      "usage": 83,
+      "error": 83
+     },
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   }
+  },
+  "pydanticai": {
+   "mode": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 279,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 639,
+     "differ": 3,
+     "fields": {
+      "text": 1,
+      "reasoning": 1,
+      "tool_calls": 1,
+      "tool_ids": 1,
+      "server_tools": 3,
+      "citations": 1,
+      "media": 1,
+      "finish": 1,
+      "usage": 1,
+      "error": 1
+     },
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 80,
+     "differ": 0,
+     "fields": {},
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   },
+   "whole": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 285,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 639,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 0,
+     "fields": {},
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   },
+   "bytes": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 285,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 639,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 0,
+     "fields": {},
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   },
+   "utf8": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 285,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 639,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 0,
+     "fields": {},
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   },
+   "crlf": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 285,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 639,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 0,
+     "fields": {},
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   },
+   "comment": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 285,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 639,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 83,
+     "fields": {
+      "text": 83,
+      "reasoning": 83,
+      "tool_calls": 83,
+      "tool_ids": 63,
+      "server_tools": 83,
+      "citations": 83,
+      "media": 83,
+      "finish": 83,
+      "usage": 83,
+      "error": 83
+     },
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   },
+   "nospace": {
+    "oai-chat": {
+     "compared": 149,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "oai-resp": {
+     "compared": 285,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "anth": {
+     "compared": 639,
+     "differ": 0,
+     "fields": {},
+     "random_both": {}
+    },
+    "gem": {
+     "compared": 83,
+     "differ": 83,
+     "fields": {
+      "text": 83,
+      "reasoning": 83,
+      "tool_calls": 83,
+      "tool_ids": 63,
+      "server_tools": 83,
+      "citations": 83,
+      "media": 83,
+      "finish": 83,
+      "usage": 83,
+      "error": 83
+     },
+     "random_both": {
+      "tool_ids": 20
+     }
+    }
+   }
+  }
+ },
+ "cross_sdk": {
+  "oai-chat": {
+   "text": {
+    "all_agree": 145,
+    "disagree": 4
+   },
+   "tool_calls": {
+    "all_agree": 149
+   },
+   "reasoning": {
+    "all_agree": 149
+   },
+   "odd_one_out": {
+    "text:aisdk": 4
+   }
+  },
+  "oai-resp": {
+   "text": {
+    "all_agree": 272,
+    "disagree": 3,
+    "not_all_returned": 11
+   },
+   "tool_calls": {
+    "all_agree": 266,
+    "disagree": 9
+   },
+   "reasoning": {
+    "all_agree": 271,
+    "disagree": 4
+   },
+   "odd_one_out": {
+    "text:aisdk": 3,
+    "tool_calls:aisdk": 2,
+    "tool_calls:langchain": 1
+   }
+  },
+  "anth": {
+   "text": {
+    "not_all_returned": 7,
+    "all_agree": 622,
+    "disagree": 11
+   },
+   "tool_calls": {
+    "all_agree": 633
+   },
+   "reasoning": {
+    "all_agree": 633
+   },
+   "odd_one_out": {
+    "text:aisdk": 11
+   }
+  },
+  "gem": {
+   "text": {
+    "all_agree": 79,
+    "disagree": 4
+   },
+   "tool_calls": {
+    "all_agree": 83
+   },
+   "reasoning": {
+    "all_agree": 83
+   },
+   "odd_one_out": {
+    "text:langchain": 4
+   }
+  },
+  "text_disagreement_causes": {
+   "compaction": 11,
+   "trailing_newline": 4,
+   "refusal": 7
+  }
+ },
+ "refusals": {
+  "oai-chat": {
+   "aisdk": {
+    "json": {
+     "text": 4
+    },
+    "stream": {
+     "text": 4
+    }
+   },
+   "litellm": {
+    "json": {
+     "field": 4
+    },
+    "stream": {
+     "lost": 4
+    }
+   },
+   "langchain": {
+    "json": {
+     "field": 4
+    },
+    "stream": {
+     "lost": 4
+    }
+   },
+   "pydanticai": {
+    "json": {
+     "field": 4
+    },
+    "stream": {
+     "field": 4
+    }
+   }
+  },
+  "oai-resp": {
+   "aisdk": {
+    "json": {
+     "text": 3
+    },
+    "stream": {
+     "text": 3
+    }
+   },
+   "litellm": {
+    "json": {
+     "lost": 3
+    },
+    "stream": {
+     "lost": 3
+    }
+   },
+   "langchain": {
+    "json": {
+     "field": 3
+    },
+    "stream": {
+     "field": 3
+    }
+   },
+   "pydanticai": {
+    "json": {
+     "field": 3
+    },
+    "stream": {
+     "field": 3
+    }
+   }
+  }
+ },
+ "findings": {
+  "mode_recordings_by_class": {
+   "sdk": 93,
+   "oracle": 40,
+   "harness": 23
+  },
+  "mode_causes": [
+   "AI-1",
+   "AI-2",
+   "AI-3",
+   "LC-2",
+   "LC-3",
+   "LC-5",
+   "LC-6",
+   "LC-7",
+   "LL-10",
+   "LL-11",
+   "LL-3",
+   "LL-4",
+   "LL-5",
+   "LL-6",
+   "LL-7",
+   "LL-8",
+   "LL-9",
+   "PA-3"
+  ],
+  "per_finding": {
+   "AI-1": {
+    "sdk": "aisdk",
+    "n": 3,
+    "class": "sdk",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed-with-corrections"
+   },
+   "AI-2": {
+    "sdk": "aisdk",
+    "n": 1,
+    "class": "sdk",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed-with-corrections"
+   },
+   "AI-3": {
+    "sdk": "aisdk",
+    "n": 1,
+    "class": "sdk",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed"
+   },
+   "LL-1": {
+    "sdk": "litellm",
+    "n": 83,
+    "class": "sdk",
+    "relation": [
+     "comment"
+    ],
+    "verdict": "confirmed-with-corrections"
+   },
+   "LL-2": {
+    "sdk": "litellm",
+    "n": 40,
+    "class": "oracle",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed-with-corrections"
+   },
+   "LL-3": {
+    "sdk": "litellm",
+    "n": 7,
+    "class": "sdk",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed-with-corrections"
+   },
+   "LL-4": {
+    "sdk": "litellm",
+    "n": 7,
+    "class": "sdk",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed"
+   },
+   "LL-5": {
+    "sdk": "litellm",
+    "n": 6,
+    "class": "sdk",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed"
+   },
+   "LL-6": {
+    "sdk": "litellm",
+    "n": 4,
+    "class": "sdk",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed-with-corrections"
+   },
+   "LL-7": {
+    "sdk": "litellm",
+    "n": 3,
+    "class": "sdk",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed-with-corrections"
+   },
+   "LL-8": {
+    "sdk": "litellm",
+    "n": 2,
+    "class": "sdk",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed"
+   },
+   "LL-9": {
+    "sdk": "litellm",
+    "n": 1,
+    "class": "sdk",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed-with-corrections"
+   },
+   "LL-10": {
+    "sdk": "litellm",
+    "n": 1,
+    "class": "sdk",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed-with-corrections"
+   },
+   "LL-11": {
+    "sdk": "litellm",
+    "n": 4,
+    "class": "sdk",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed-with-corrections"
+   },
+   "LC-1": {
+    "sdk": "langchain",
+    "n": 83,
+    "class": "upstream",
+    "relation": [
+     "comment",
+     "nospace"
+    ],
+    "verdict": "confirmed"
+   },
+   "LC-2": {
+    "sdk": "langchain",
+    "n": 28,
+    "class": "sdk",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed-with-corrections"
+   },
+   "LC-3": {
+    "sdk": "langchain",
+    "n": 18,
+    "class": "sdk",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed-with-corrections"
+   },
+   "LC-4": {
+    "sdk": "langchain",
+    "n": 17,
+    "class": "harness",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed-with-corrections"
+   },
+   "LC-5": {
+    "sdk": "langchain",
+    "n": 3,
+    "class": "sdk",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed-with-corrections"
+   },
+   "LC-6": {
+    "sdk": "langchain",
+    "n": 2,
+    "class": "sdk",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed-with-corrections"
+   },
+   "LC-7": {
+    "sdk": "langchain",
+    "n": 1,
+    "class": "sdk",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed"
+   },
+   "LC-8": {
+    "sdk": "langchain",
+    "n": 4,
+    "class": "harness",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed-with-corrections"
+   },
+   "PA-1": {
+    "sdk": "pydanticai",
+    "n": 83,
+    "class": "upstream",
+    "relation": [
+     "comment",
+     "nospace"
+    ],
+    "verdict": "confirmed"
+   },
+   "PA-2": {
+    "sdk": "pydanticai",
+    "n": 2,
+    "class": "harness",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed"
+   },
+   "PA-3": {
+    "sdk": "pydanticai",
+    "n": 1,
+    "class": "sdk",
+    "relation": [
+     "mode"
+    ],
+    "verdict": "confirmed-with-corrections"
+   },
+   "PA-4": {
+    "sdk": "pydanticai",
+    "n": 0,
+    "class": "unknown",
+    "relation": [
+     "note"
+    ],
+    "verdict": "confirmed"
+   },
+   "PA-5": {
+    "sdk": "pydanticai",
+    "n": 0,
+    "class": "design",
+    "relation": [
+     "note"
+    ],
+    "verdict": "confirmed"
+   }
+  },
+  "mode_attributed": {
+   "aisdk": {
+    "oai-chat": {
+     "sdk": 0,
+     "harness": 0,
+     "oracle": 0
+    },
+    "oai-resp": {
+     "sdk": 0,
+     "harness": 0,
+     "oracle": 0
+    },
+    "anth": {
+     "sdk": 5,
+     "harness": 0,
+     "oracle": 0
+    },
+    "gem": {
+     "sdk": 0,
+     "harness": 0,
+     "oracle": 0
+    }
+   },
+   "litellm": {
+    "oai-chat": {
+     "sdk": 4,
+     "harness": 0,
+     "oracle": 40
+    },
+    "oai-resp": {
+     "sdk": 20,
+     "harness": 0,
+     "oracle": 0
+    },
+    "anth": {
+     "sdk": 3,
+     "harness": 0,
+     "oracle": 0
+    },
+    "gem": {
+     "sdk": 8,
+     "harness": 0,
+     "oracle": 0
+    }
+   },
+   "langchain": {
+    "oai-chat": {
+     "sdk": 0,
+     "harness": 4,
+     "oracle": 0
+    },
+    "oai-resp": {
+     "sdk": 1,
+     "harness": 0,
+     "oracle": 0
+    },
+    "anth": {
+     "sdk": 46,
+     "harness": 17,
+     "oracle": 0
+    },
+    "gem": {
+     "sdk": 5,
+     "harness": 0,
+     "oracle": 0
+    }
+   },
+   "pydanticai": {
+    "oai-chat": {
+     "sdk": 0,
+     "harness": 0,
+     "oracle": 0
+    },
+    "oai-resp": {
+     "sdk": 0,
+     "harness": 0,
+     "oracle": 0
+    },
+    "anth": {
+     "sdk": 1,
+     "harness": 2,
+     "oracle": 0
+    },
+    "gem": {
+     "sdk": 0,
+     "harness": 0,
+     "oracle": 0
+    }
+   }
+  }
+ },
+ "both_failed": {
+  "aisdk": {
+   "mode": {
+    "oai-chat": 0,
+    "oai-resp": 0,
+    "anth": 1,
+    "gem": 0
+   },
+   "whole": {
+    "oai-chat": 0,
+    "oai-resp": 0,
+    "anth": 1,
+    "gem": 0
+   },
+   "bytes": {
+    "oai-chat": 0,
+    "oai-resp": 0,
+    "anth": 1,
+    "gem": 0
+   },
+   "utf8": {
+    "oai-chat": 0,
+    "oai-resp": 0,
+    "anth": 1,
+    "gem": 0
+   },
+   "crlf": {
+    "oai-chat": 0,
+    "oai-resp": 0,
+    "anth": 1,
+    "gem": 0
+   },
+   "comment": {
+    "oai-chat": 0,
+    "oai-resp": 0,
+    "anth": 1,
+    "gem": 0
+   },
+   "nospace": {
+    "oai-chat": 0,
+    "oai-resp": 0,
+    "anth": 1,
+    "gem": 0
+   }
+  },
+  "litellm": {
+   "mode": {
+    "oai-chat": 0,
+    "oai-resp": 0,
+    "anth": 0,
+    "gem": 0
+   },
+   "whole": {
+    "oai-chat": 0,
+    "oai-resp": 0,
+    "anth": 0,
+    "gem": 0
+   },
+   "bytes": {
+    "oai-chat": 0,
+    "oai-resp": 0,
+    "anth": 0,
+    "gem": 0
+   },
+   "utf8": {
+    "oai-chat": 0,
+    "oai-resp": 0,
+    "anth": 0,
+    "gem": 0
+   },
+   "crlf": {
+    "oai-chat": 0,
+    "oai-resp": 0,
+    "anth": 0,
+    "gem": 0
+   },
+   "comment": {
+    "oai-chat": 0,
+    "oai-resp": 0,
+    "anth": 0,
+    "gem": 0
+   },
+   "nospace": {
+    "oai-chat": 0,
+    "oai-resp": 0,
+    "anth": 0,
+    "gem": 0
+   }
+  },
+  "langchain": {
+   "mode": {
+    "oai-chat": 0,
+    "oai-resp": 0,
+    "anth": 1,
+    "gem": 0
+   },
+   "whole": {
+    "oai-chat": 0,
+    "oai-resp": 2,
+    "anth": 18,
+    "gem": 0
+   },
+   "bytes": {
+    "oai-chat": 0,
+    "oai-resp": 2,
+    "anth": 18,
+    "gem": 0
+   },
+   "utf8": {
+    "oai-chat": 0,
+    "oai-resp": 2,
+    "anth": 18,
+    "gem": 0
+   },
+   "crlf": {
+    "oai-chat": 0,
+    "oai-resp": 2,
+    "anth": 18,
+    "gem": 0
+   },
+   "comment": {
+    "oai-chat": 0,
+    "oai-resp": 2,
+    "anth": 18,
+    "gem": 0
+   },
+   "nospace": {
+    "oai-chat": 0,
+    "oai-resp": 2,
+    "anth": 18,
+    "gem": 0
+   }
+  },
+  "pydanticai": {
+   "mode": {
+    "oai-chat": 0,
+    "oai-resp": 1,
+    "anth": 1,
+    "gem": 0
+   },
+   "whole": {
+    "oai-chat": 0,
+    "oai-resp": 1,
+    "anth": 1,
+    "gem": 0
+   },
+   "bytes": {
+    "oai-chat": 0,
+    "oai-resp": 1,
+    "anth": 1,
+    "gem": 0
+   },
+   "utf8": {
+    "oai-chat": 0,
+    "oai-resp": 1,
+    "anth": 1,
+    "gem": 0
+   },
+   "crlf": {
+    "oai-chat": 0,
+    "oai-resp": 1,
+    "anth": 1,
+    "gem": 0
+   },
+   "comment": {
+    "oai-chat": 0,
+    "oai-resp": 1,
+    "anth": 1,
+    "gem": 0
+   },
+   "nospace": {
+    "oai-chat": 0,
+    "oai-resp": 1,
+    "anth": 1,
+    "gem": 0
+   }
+  }
+ },
+ "usage_conventions": {
+  "aisdk oai-chat": {
+   "input": {},
+   "output": {
+    "completion_tokens": 2
+   }
+  },
+  "aisdk oai-resp": {
+   "input": {
+    "input_tokens": 15
+   },
+   "output": {
+    "output_tokens": 38
+   }
+  },
+  "aisdk anth": {
+   "input": {
+    "input + cache_read + cache_write": 35,
+    "input + cache_read | input + cache_read + cache_write": 11
+   },
+   "output": {}
+  },
+  "aisdk gem": {
+   "input": {
+    "prompt + tool_use_prompt": 8
+   },
+   "output": {
+    "candidates + thoughts": 71
+   }
+  },
+  "litellm oai-chat": {
+   "input": {},
+   "output": {
+    "completion_tokens": 2
+   }
+  },
+  "litellm oai-resp": {
+   "input": {
+    "input_tokens": 12
+   },
+   "output": {
+    "output_tokens": 32
+   }
+  },
+  "litellm anth": {
+   "input": {
+    "input + cache_read + cache_write": 35,
+    "input + cache_read | input + cache_read + cache_write": 11
+   },
+   "output": {}
+  },
+  "litellm gem": {
+   "input": {
+    "prompt | prompt - cached": 3,
+    "prompt + tool_use_prompt": 5
+   },
+   "output": {
+    "candidates + thoughts": 71
+   }
+  },
+  "langchain oai-chat": {
+   "input": {},
+   "output": {
+    "completion_tokens": 2
+   }
+  },
+  "langchain oai-resp": {
+   "input": {
+    "input_tokens": 15
+   },
+   "output": {
+    "output_tokens": 38
+   }
+  },
+  "langchain anth": {
+   "input": {
+    "input + cache_read + cache_write": 35,
+    "input + cache_read | input + cache_read + cache_write": 11
+   },
+   "output": {}
+  },
+  "langchain gem": {
+   "input": {
+    "prompt + tool_use_prompt": 8
+   },
+   "output": {
+    "candidates + thoughts": 71
+   }
+  },
+  "pydanticai oai-chat": {
+   "input": {},
+   "output": {
+    "completion_tokens": 2
+   }
+  },
+  "pydanticai oai-resp": {
+   "input": {
+    "input_tokens": 15
+   },
+   "output": {
+    "output_tokens": 38
+   }
+  },
+  "pydanticai anth": {
+   "input": {
+    "input + cache_read + cache_write": 35,
+    "input + cache_read | input + cache_read + cache_write": 11
+   },
+   "output": {}
+  },
+  "pydanticai gem": {
+   "input": {
+    "prompt + tool_use_prompt": 8
+   },
+   "output": {
+    "candidates + thoughts": 71
+   }
+  }
+ },
+ "derive_report": {
+  "agree": {
+   "anth": 640,
+   "oai-chat": 149
+  },
+  "disagree": 0,
+  "failed": 0,
+  "gemini_notes": 3,
+  "anthropic_stale_cache_breakdown": 7,
+  "official_chat_usage_reset": 2,
+  "responses_opaque_only": 18,
+  "responses_self_inconsistent": 6
+ },
+ "numbers": {
+  "Repos": "7",
+  "Candidates": "1{,}304",
+  "Streams": "1{,}158",
+  "ReqRecorded": "1{,}039",
+  "ReqInferred": "119",
+  "Models": "55",
+  "Anth": "640",
+  "Chat": "149",
+  "Resp": "286",
+  "Gem": "83",
+  "ChatReset": "2",
+  "ChatAgree": "147",
+  "AnthAgree": "640",
+  "RespInconsistent": "6",
+  "RespOpaque": "18",
+  "GemAmbiguous": "3",
+  "AnthStale": "7",
+  "ModeEligible": "1{,}149",
+  "Events": "47{,}314",
+  "Sdks": "4",
+  "Variants": "6",
+  "RunsTotal": "46{,}320",
+  "ModeAiDiffer": "5",
+  "ModeAiCompared": "1{,}148",
+  "ModeAiChat": "0",
+  "ModeAiResp": "0",
+  "ModeAiAnth": "5",
+  "ModeAiGem": "0",
+  "RunsAi": "11{,}580",
+  "TAiWhole": "0",
+  "TAiWholeGem": "0",
+  "TAiBytes": "0",
+  "TAiBytesGem": "0",
+  "TAiUtf": "0",
+  "TAiUtfGem": "0",
+  "TAiCrlf": "0",
+  "TAiCrlfGem": "0",
+  "TAiComment": "0",
+  "TAiCommentGem": "0",
+  "TAiNospace": "0",
+  "TAiNospaceGem": "0",
+  "TransportRunsAi": "6{,}948",
+  "ModeLiteDiffer": "75",
+  "ModeLiteCompared": "1{,}149",
+  "ModeLiteChat": "44",
+  "ModeLiteResp": "20",
+  "ModeLiteAnth": "3",
+  "ModeLiteGem": "8",
+  "RunsLite": "11{,}580",
+  "TLiteWhole": "0",
+  "TLiteWholeGem": "0",
+  "TLiteBytes": "0",
+  "TLiteBytesGem": "0",
+  "TLiteUtf": "0",
+  "TLiteUtfGem": "0",
+  "TLiteCrlf": "0",
+  "TLiteCrlfGem": "0",
+  "TLiteComment": "83",
+  "TLiteCommentGem": "83",
+  "TLiteNospace": "0",
+  "TLiteNospaceGem": "0",
+  "TransportRunsLite": "6{,}948",
+  "ModeLangDiffer": "73",
+  "ModeLangCompared": "1{,}148",
+  "ModeLangChat": "4",
+  "ModeLangResp": "1",
+  "ModeLangAnth": "63",
+  "ModeLangGem": "5",
+  "RunsLang": "11{,}580",
+  "TLangWhole": "0",
+  "TLangWholeGem": "0",
+  "TLangBytes": "0",
+  "TLangBytesGem": "0",
+  "TLangUtf": "0",
+  "TLangUtfGem": "0",
+  "TLangCrlf": "0",
+  "TLangCrlfGem": "0",
+  "TLangComment": "83",
+  "TLangCommentGem": "83",
+  "TLangNospace": "83",
+  "TLangNospaceGem": "83",
+  "TransportRunsLang": "6{,}948",
+  "ModePydDiffer": "3",
+  "ModePydCompared": "1{,}147",
+  "ModePydChat": "0",
+  "ModePydResp": "0",
+  "ModePydAnth": "3",
+  "ModePydGem": "0",
+  "RunsPyd": "11{,}580",
+  "TPydWhole": "0",
+  "TPydWholeGem": "0",
+  "TPydBytes": "0",
+  "TPydBytesGem": "0",
+  "TPydUtf": "0",
+  "TPydUtfGem": "0",
+  "TPydCrlf": "0",
+  "TPydCrlfGem": "0",
+  "TPydComment": "83",
+  "TPydCommentGem": "83",
+  "TPydNospace": "83",
+  "TPydNospaceGem": "83",
+  "TransportRunsPyd": "6{,}948",
+  "ModeAiPct": "0.4",
+  "ModeLitePct": "6.5",
+  "ModeLangPct": "6.4",
+  "ModePydPct": "0.3",
+  "ModeDifferAll": "156",
+  "ModeComparedAll": "4{,}592",
+  "TransportRunsAll": "27{,}792",
+  "ModePctAll": "3.4",
+  "TransportViolAll": "415",
+  "ViolSdk": "93",
+  "ViolHarness": "23",
+  "ViolOracle": "40",
+  "FindMode": "18",
+  "FindTransport": "2",
+  "FindAll": "20",
+  "LcTwo": "28",
+  "LcThree": "18",
+  "LcFour": "17",
+  "LcEight": "4",
+  "LlTwo": "40",
+  "LlEleven": "4",
+  "PaTwo": "2",
+  "ViolRig": "63",
+  "LangUsageTwo": "46",
+  "ExclCodex": "83",
+  "ExclDuplicate": "33",
+  "ExclNotApi": "15",
+  "ExclOther": "15",
+  "BothFailedAi": "1",
+  "UndeclaredAi": "1",
+  "TransportComparedAi": "1{,}157",
+  "BothFailedLite": "0",
+  "UndeclaredLite": "2",
+  "TransportComparedLite": "1{,}158",
+  "BothFailedLang": "1",
+  "UndeclaredLang": "5",
+  "TransportComparedLang": "1{,}138",
+  "BothFailedPyd": "2",
+  "UndeclaredPyd": "16",
+  "TransportComparedPyd": "1{,}156",
+  "TransportComparedAll": "27{,}654",
+  "ModeAiSdk": "5",
+  "ModeAiSdkPct": "0.4",
+  "ModeLiteSdk": "35",
+  "ModeLiteSdkPct": "3.0",
+  "ModeLangSdk": "52",
+  "ModeLangSdkPct": "4.5",
+  "ModePydSdk": "1",
+  "ModePydSdkPct": "0.1",
+  "ModeSdkAll": "93",
+  "ModeSdkPctAll": "2.0",
+  "RefusalChat": "4",
+  "RefusalResp": "3",
+  "ConvAnth": "35",
+  "ConvGem": "71",
+  "CrossTextAgree": "1{,}118",
+  "CrossTextDisagree": "22",
+  "CrossTextCompared": "1{,}140",
+  "CrossRefusal": "7",
+  "CrossCompaction": "11",
+  "CrossNewline": "4",
+  "CrossToolsDisagree": "9"
+ }
+}

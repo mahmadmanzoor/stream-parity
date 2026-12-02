@@ -1,0 +1,1 @@
+{"max_tokens": 128000, "model": "claude-sonnet-5", "stream": true, "tools": [{"type": "advisor_20260301", "name": "advisor", "model": "claude-opus-5-5", "max_tokens": 1024}]}
