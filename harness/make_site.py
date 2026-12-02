@@ -467,7 +467,8 @@ def build_readme():
     a("This is a preprint and has not been peer reviewed.")
     a("")
     a("Version 1.1 (2 December 2026) corrects the list of causes that were already reported "
-      "upstream: seven, where version 1.0 named three. See `review/UPSTREAM.md`. No measurement changed.")
+      "upstream: seven, where version 1.0 named three. See `review/UPSTREAM.md`. "
+      "Version 1.2 edits the acknowledgment. No measurement changed.")
     a("")
     a("## Main results")
     a("")

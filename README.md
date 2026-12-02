@@ -8,7 +8,7 @@ Applications call language models through SDKs. A provider can send a response a
 
 This is a preprint and has not been peer reviewed.
 
-Version 1.1 (2 December 2026) corrects the list of causes that were already reported upstream: seven, where version 1.0 named three. See `review/UPSTREAM.md`. No measurement changed.
+Version 1.1 (2 December 2026) corrects the list of causes that were already reported upstream: seven, where version 1.0 named three. See `review/UPSTREAM.md`. Version 1.2 edits the acknowledgment. No measurement changed.
 
 ## Main results
 
