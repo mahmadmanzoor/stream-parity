@@ -12,7 +12,7 @@ import shutil
 import sys
 from pathlib import Path
 
-DOI = "10.5281/zenodo.24734124"  # set to the DOI string (for example 10.5281/zenodo.123) to show it
+DOI = "10.5281/zenodo.24734123"  # the DOI of all versions of the record; it resolves to the newest one
 
 ROOT = Path(__file__).resolve().parent.parent
 TITLE = "Same Response, Two Code Paths"
@@ -465,6 +465,9 @@ def build_readme():
     a(" | ".join(links))
     a("")
     a("This is a preprint and has not been peer reviewed.")
+    a("")
+    a("Version 1.1 (2 December 2026) corrects the list of causes that were already reported "
+      "upstream: seven, where version 1.0 named three. See `review/UPSTREAM.md`. No measurement changed.")
     a("")
     a("## Main results")
     a("")
