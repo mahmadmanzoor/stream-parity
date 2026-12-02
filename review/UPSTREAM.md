@@ -4,7 +4,7 @@ Checked on 2 December 2026. States are those shown on GitHub that day.
 
 Version 1.0 of the paper named three causes as already reported (LL-3, LL-11, PA-3). A wider search after its release found four more (LC-2, LC-3, LC-7, GG-1). Version 1.1 corrects the sentence. No measurement changed.
 
-## Already reported: the same behaviour (7)
+## Already reported by others: the same behaviour (7)
 
 | Cause | Report | State |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ Notes:
 - LC-7: the issue describes the streamed side only (arguments cut off when the stream ends are repaired into a valid call). The paper adds that the non-streamed path marks the same call invalid.
 - GG-1 is the cause listed as LC-1 and PA-1 in the per-SDK findings files. It sits in Google's `google-genai` package, upstream of both SDKs.
 
-## Related reports for another route or trigger (3)
+## Related reports by others for another route or trigger (3)
 
 | Cause | Report | State |
 | --- | --- | --- |
@@ -29,8 +29,18 @@ Notes:
 | LL-6 | BerriAI/litellm issues [37039](https://github.com/BerriAI/litellm/issues/37039) and [25429](https://github.com/BerriAI/litellm/issues/25429) | closed; closed |
 | LL-10 | BerriAI/litellm issues [33530](https://github.com/BerriAI/litellm/issues/33530) and [47502](https://github.com/BerriAI/litellm/issues/47502) | closed; open |
 
-## No report found (10)
+## Reported from this study (3)
 
-AI-1, AI-2, AI-3, LL-1, LL-4, LL-7, LL-8, LL-9, LC-5, LC-6.
+Filed by the author on 2 December 2026, after version 1.1 of the paper was published. The paper therefore still counts LL-5 under "related reports" and LL-7 and AI-3 under "none found".
+
+| Cause | Report | State |
+| --- | --- | --- |
+| LL-5 | BerriAI/litellm issue [55699](https://github.com/BerriAI/litellm/issues/55699) | open |
+| LL-7 | BerriAI/litellm issue [55700](https://github.com/BerriAI/litellm/issues/55700) | open |
+| AI-3 | vercel/ai issue [25736](https://github.com/vercel/ai/issues/25736) | open |
+
+## No report found (8)
+
+AI-1, AI-2, LL-1, LL-4, LL-8, LL-9, LC-5, LC-6.
 
 The search was not exhaustive. A report may exist under wording we did not try.
