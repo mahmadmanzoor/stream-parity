@@ -12,7 +12,7 @@ import shutil
 import sys
 from pathlib import Path
 
-DOI = ""  # set to the DOI string (for example 10.5281/zenodo.123) to show it
+DOI = "10.5281/zenodo.24734124"  # set to the DOI string (for example 10.5281/zenodo.123) to show it
 
 ROOT = Path(__file__).resolve().parent.parent
 TITLE = "Same Response, Two Code Paths"
